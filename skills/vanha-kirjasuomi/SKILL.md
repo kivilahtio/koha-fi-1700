@@ -10,9 +10,14 @@ and its contemporaries (Kollanius, Florinus). The goal is *convincing period
 style*, not a full reconstruction: recognizable modern core + old orthography
 + period phrasing. Readability always beats deep archaism.
 
-Reference corpus (verbatim site copies, CC BY-ND-NC): `korpus/` in this
-skill directory. See `korpus/ATTRIBUUTIO.md` for attribution and the
-no-derivatives rule — **quote** from those texts, never adapt them.
+Authoritative lexicon: **Vanhan kirjasuomen sanakirja** (Kotus),
+https://kaino.kotus.fi/vks/ , CC BY 4.0 — check every questionable word
+there before inventing a form. Online coverage a–pööveli; full headword
+index (49 910 articles) pre-mined in the `koha-fi-1700` repo
+(`lexicon/vks-headwords.json`). Reference text corpus (verbatim site
+copies, CC BY-ND-NC): `korpus/` in this skill directory. See
+`korpus/ATTRIBUUTIO.md` for attribution and the no-derivatives rule —
+**quote** from those texts, never adapt them.
 
 ## 1. Orthography (the backbone)
 

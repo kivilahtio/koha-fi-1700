@@ -64,6 +64,23 @@ You are continuing the translation of Koha's OPAC into 17th-century Finnish
 - Dev containers are ephemeral: the *repo* and the IaC are the memory, the
   container is not.
 
+## Sources & verification
+
+- **Vanhan kirjasuomen sanakirja (VKS)** — https://kaino.kotus.fi/vks/ —
+  the authoritative dictionary (Kotus, **CC BY 4.0**, attribution required).
+  The pipeline mines it (`pipeline/vks_mine.py`, `vks_walk.py`,
+  `vks_fetch.py`, `vks_report.py`) and the verification report lives in
+  `lexicon/vks-verification-report.md`. The full headword index
+  (49 910 articles) is `lexicon/vks-headwords.json`.
+- **Coverage caveat**: the online VKS publishes only a–pööveli; words
+  starting with r/s/t/u/v/y/ä/ö are pending publication. The
+  `hakusanat-prefix` endpoint errors for those — use the index walker.
+- When adding new vocabulary, look it up in VKS first; only hand-craft
+  when there is no headword (modern coinages) — and say so in the report.
+- The teaching-text corpus (Vvks, CC BY-ND-NC) is mirrored in the local
+  OpenCode skill `vanha-kirjasuomi` (korpus/) — quote, never adapt, and
+  keep it out of this repository.
+
 ## Updating upstream sources
 
     ssh koha-dev-1 'cat /usr/share/koha/misc/translator/po/fi-FI-opac-bootstrap.po' \
