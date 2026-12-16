@@ -1,0 +1,5531 @@
+# Vanhan kirjasuomen sanakirja (VKS) lexicon extract
+# Source: Kotimaisten kielten keskus (Institute for the Languages of Finland)
+# https://kaino.kotus.fi/vks/ - licence: CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/deed.fi
+# Mined by pipeline/vks_mine.py + pipeline/vks_fetch.py - attribution required.
+kirja:
+- vks_id: VKS_cca59f55777c1295a3b199b38cca4c33
+  tyyppi: H
+  hakusana: kirja
+  sanaluokka: a.
+  headword: kirja
+  pos: a.
+  glosses: []
+  citations:
+  - source: JlisP 160
+    quote: utuntur enim versicoloribus; semper in compositione
+  - source: Lencq 1782 22
+    quote: (
+  - source: Gan 1789 40
+    quote: )
+- vks_id: VKS_2184627cbc627c5d1c6c26add38cb7c9
+  tyyppi: H
+  hakusana: kirja
+  sanaluokka: s.
+  headword: kirja
+  pos: s.
+  glosses:
+  - Tim 4:13
+  - Tss 2:2
+  - Kor 3:2
+  citations:
+  - source: JlisP 153
+    quote: ','
+  - source: Sor 1621 c3b
+    quote: Monicahdat mös owat näinä wuosina kiriasta oppenet lukeman – – ABC kirioista
+  - source: LPet 1644b a3a
+    quote: '[Gutenbergin] ajasta on caickinaisi kirioia – – ruwettu präntämän'
+  - source: Flor 1688 128
+    quote: Nämät Prowastin Actit pitä erinomaiseen Kirjan yhten sidottaman
+  - source: IGHS 1700 2b
+    quote: Kircot caicki Kirjoinensa [venäläiset] Tuotit Tulesa Tuhaxi
+  - source: Weg 1747 259
+    quote: nijn monda caunista hengellistä kirjaa
+- vks_id: VKS_2f9bc99aee29fe5545f2e17a2980c373
+  tyyppi: H
+  hakusana: kirja-arkku
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_6f37a499e0ddcb9c9282af71001e6541
+  tyyppi: V
+  hakusana: kirjabuodi
+  sanaluokka: s.
+- vks_id: VKS_3e208039c904378014da59f91fb25c53
+  tyyppi: V
+  hakusana: kirjadyyny
+  sanaluokka: s.
+- vks_id: VKS_5a5f305793e96b4919e8bedcebcd65f6
+  tyyppi: H
+  hakusana: kirjahuone
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: LPet 1656 D2a
+    quote: menin minä kiria huonesen – – ja luin, cuin ensist eteni joutui
+  - source: Jut 1804 2
+    quote: '[Porthan Turussa] kirjahuonet hywät täytti kaunihilla kappaleilla'
+- vks_id: VKS_29609b7e5cbb814f82b3f5c1aa2535a6
+  tyyppi: V
+  hakusana: kirjainen
+  sanaluokka: s.
+- vks_id: VKS_e06ce034efba60b66fd72f54dacc599b
+  tyyppi: V
+  hakusana: kirjainjuoksu
+  sanaluokka: s.
+- vks_id: VKS_60fffd9efe2c03f5249d0ea2bab06e7a
+  tyyppi: V
+  hakusana: kirjainkantaja
+  sanaluokka: s.
+- vks_id: VKS_e25c7bda9f824b7edb9a55ec51f74d89
+  tyyppi: H
+  hakusana: kirjainkantaminen
+  sanaluokka: s.
+  headword: kirjain
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1768f 4
+    quote: mikä ikänänsä asettaminen kyydin, Kirjaincandamisen ja muun canssa edelläpäin taita itzecusakin
+      paicasa olla tehty
+- vks_id: VKS_772c9c2048f684dcd0512f1cd4331ca9
+  tyyppi: H
+  hakusana: kirjainkuljettaja
+  sanaluokka: s.
+  headword: kirjain
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_c412c4eefcab00beb30e68248b697859
+  tyyppi: H
+  hakusana: kirjainmyyjä
+  sanaluokka: s.
+  headword: kirjain
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_c21c84ae5581ac212d982b4458853ac3
+  tyyppi: V
+  hakusana: kirjainpräntti
+  sanaluokka: s.
+- vks_id: VKS_8760ed97cce5382128f88f419a19691d
+  tyyppi: H
+  hakusana: kirjainpränttäys
+  sanaluokka: s.
+  headword: kirjain
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_1aad7959018ddd8ee5abcd01cdeb0ff1
+  tyyppi: V
+  hakusana: kirjainpränttääjä
+  sanaluokka: s.
+- vks_id: VKS_4aee5d1e9afff174cdc1decc7232f3d7
+  tyyppi: V
+  hakusana: kirjainpäälispaperi
+  sanaluokka: s.
+- vks_id: VKS_c0d78afa9ace18af73a70bf9039adf84
+  tyyppi: H
+  hakusana: kirjainpäällispaperi
+  sanaluokka: s.
+  headword: kirjainpäällis
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1763d A1b
+    quote: kirjain päälispaperista [maksetaan] 20 Äyriä leiwiskäldä
+- vks_id: VKS_ecbb3da4ce94e686d0f2b087c5b97936
+  tyyppi: V
+  hakusana: kirjainsitoja
+  sanaluokka: s.
+- vks_id: VKS_915191455de09731ba6de0d9a1f6958d
+  tyyppi: V
+  hakusana: kirjaintekijä
+  sanaluokka: s.
+- vks_id: VKS_c46952249635221d66e323262f7d7dc5
+  tyyppi: H
+  hakusana: kirjaintutkija
+  sanaluokka: s.
+  headword: kirjain
+  pos: ''
+  glosses: []
+  citations:
+  - source: Gan 1784 3
+    quote: Se suuri ja tarkka kirjain-tutkia Qwintilianus luule – – [että] Hesiodus, eli joku muu semmoinen
+      on näitten [satujen] niekka
+- vks_id: VKS_42c4dfd9f0528f0cc14e61a18d1c6bd0
+  tyyppi: H
+  hakusana: kirjainvaihetus
+  sanaluokka: s.
+  headword: kirjain
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1794d A3a
+    quote: Gustaf Mauritzi yhdesä ystäwällisesä kirjain-waihetuxesa Wenäjän Ambassadeurin [kanssa] – –
+      ilmoitti hänelle petolliset aikoimuxensa
+  - source: Forseen 1738 402
+    quote: Nyt owat rijtaweljet Kirjain waihetuxen päättänet, niisä asioisa, cuin laillisest wedotut [ovat]
+  - source: RWL 1759 303
+    quote: ','
+  - source: RWL 1808 328
+    quote: kirian waihetuxen
+- vks_id: VKS_5f2c863be06faab0a5b3955fc04eb193
+  tyyppi: H
+  hakusana: kirjajuoksu
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1748a C2a
+    quote: Breiwi- eli Kirja-juoxun Ulosteosta
+  - source: As 1748a C2a
+    quote: '[Kuningas kieltää] caiken Ulosteon sen nijn cutzutun kirja-juoxun edestä'
+  - source: As 1748a C2a
+    quote: Kirjain-juoxu Wäster-Norrlandisa Cruunun-Palwelioitten cautta – – mahdetaan toimitetta
+- vks_id: VKS_c20f9fdf342179663c804d7147729c07
+  tyyppi: H
+  hakusana: kirjakamari
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: Andr 1654 A2b
+    quote: Kirioitettu mun Kiriakammarissan Christinan Pappilassa
+- vks_id: VKS_6239b65c28046556cfe97e92dd5a0725
+  tyyppi: H
+  hakusana: kirjakammio
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_48a0ae21069f7fa5c5a0b6a0a0a676da
+  tyyppi: H
+  hakusana: kirjakangas
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 160
+    quote: G I 420b
+  - source: Flor 1702 B7b
+    quote: Kiwi on orjan kirjacangas, saawin tango saumasucka; pätzi orjan pään alainen
+- vks_id: VKS_01dbfd614469bb0497e441245a7bf066
+  tyyppi: V
+  hakusana: kirjakangas
+  sanaluokka: s.
+- vks_id: VKS_6fab012569b1b3fb85050c4de60583bd
+  tyyppi: H
+  hakusana: kirjakansi
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_6e8a81074ef70a62134064b2a73cbfde
+  tyyppi: H
+  hakusana: kirjakauppa
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1770a B2b
+    quote: Kirja-Caupan harjoittajat [takseerataan] – – Colmekymmenestä Sataan Dalerijn
+- vks_id: VKS_cc59f88fa958da11effd6dcaea7eb038
+  tyyppi: H
+  hakusana: kirjakaupunki
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses:
+  - rek. m4b
+  citations: []
+- vks_id: VKS_0770ae0b0f00840a7fb998afa29bacd9
+  tyyppi: H
+  hakusana: kirjakorja
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_b64d6bcd54e3862f31a2d7ba813a3b98
+  tyyppi: H
+  hakusana: kirjakätkö
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: Polon 1790 53
+    quote: pois otti Hän [Venäjän keisarinna] Archivit eli Kirja-kätköt
+- vks_id: VKS_d3d7692d20faf3e782991b203ac86930
+  tyyppi: H
+  hakusana: kirjalaatikko
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_45330e5440fe8a901f98037024d24f1a
+  tyyppi: H
+  hakusana: kirjalauta
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_67e583df981b8baeba8452929ba2b1d1
+  tyyppi: V
+  hakusana: kirjalinen
+  sanaluokka: a.
+- vks_id: VKS_14658c4b5bbdcc0e9ebac34fcaaf713b
+  tyyppi: H
+  hakusana: kirjallinen
+  sanaluokka: a.
+  headword: kirjallinen
+  pos: ''
+  glosses:
+  - rek. n3a
+  citations:
+  - source: Flor 1688 81
+    quote: Ei pidä yhdengän Wieran eli tundemattoman Personan – – sallittaman Sarnata, paitzi – – kirjallista
+      saldimista
+  - source: Flor 1688 133
+    quote: Ei pidä Oeconomuxen sijtä cuin hänen hallusans on, pienindäkän uloslainaman, ilman Pispan ja
+      Capitlumin kirjallista asetusta
+  - source: As 1733b 3
+    quote: Lagmanni ja Regementi Oikeudet. Kirjallinen Citatio [maksaa] 1 Dald
+  - source: Forseen 1738 297
+    quote: Jos kirjallinen lupaus on asetettu, maxetta sille jolla se on
+  - source: RWL 1759 223
+    quote: ','
+  - source: RWL 1808 239
+    quote: käsi-kirjoitus
+- vks_id: VKS_d1798966b7543ef0ccb4719d5f895a73
+  tyyppi: V
+  hakusana: kirjallisesta
+  sanaluokka: adv.
+- vks_id: VKS_daa4940cbf2c70a871d926c97c8cdcfb
+  tyyppi: H
+  hakusana: kirjallisesti
+  sanaluokka: adv.
+  headword: kirjallise|sti, -sta
+  pos: ''
+  glosses: []
+  citations:
+  - source: Forseen 1738 1
+    quote: (
+  - source: RWL 1759 1
+    quote: ','
+  - source: RWL 1808 1
+    quote: )
+  - source: Forseen 1738 185
+    quote: Tahto jocu tehdä toisen cansa cauppaseura – – nijn pitä lijtto sijtä kirjallisest tapahtuman
+  - source: RWL 1759 142
+    quote: ','
+  - source: RWL 1808 151
+    quote: kirjallisesti
+- vks_id: VKS_dcda8dbc540b19d38a217a9ddc626486
+  tyyppi: H
+  hakusana: kirjaluku
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_af8ce484e2f07799941e8d61b5ff72cd
+  tyyppi: H
+  hakusana: kirjaläjä
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses:
+  - Mkk 2:13
+  citations: []
+- vks_id: VKS_c1ee2ae5ef62f8403dce31aada11b2a6
+  tyyppi: H
+  hakusana: kirjamato
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_428f414e7b19777290d5c75b45ab1fdb
+  tyyppi: H
+  hakusana: kirjamies
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: Ika 1659 121
+    quote: Kiriamies vsiammast vnexu kirioista, Sotamies Sodista
+  - source: Salam 1690a 8
+    quote: Sawat Tietäjät totuden Tietä cautta Kirjamiesten, Jotca cutzutti cocohon Herodes
+  - source: Salam 1690a 58
+    quote: Papit paliolda häwäisit, Kirjamiehet kyllixensä [Jeesusta ristillä]
+  - source: Alm 1727 A16a
+    quote: ymmärtewäisiä ja ahkeroita – – kirjamiehiä
+  - source: Polon 1790 100
+    quote: '[Keisarinna] oli wieteldy kielitteliöildänsä, ystäwildänsä ja kirja-miehildä'
+  - source: Gan 1783 3
+    quote: että nekin jotka on hitaammat älyämään, ja kehnot kirjamiehet ja huonot lukiat – – tulisit
+      haukutelluxi ja yllytetyxi – – haluisemmasti lukemaan
+- vks_id: VKS_27b3869340c3c9af0baadcf2cc7b8870
+  tyyppi: H
+  hakusana: kirjanen
+  sanaluokka: s.
+  headword: kirjanen
+  pos: ''
+  glosses: []
+  citations:
+  - source: Petraeus 1649 A6b
+    quote: kirjainen libellus
+  - source: Pacch 1667 05
+    quote: olen syyn saanut, tämän kirjaisen – – Suomexi kirjoitta
+  - source: Alm 1777 B8a
+    quote: cuin hän kirjaisesansa on edespannut
+  - source: Alm 1784 B1b
+    quote: täsä Kirjaisesa erinomattain mielitään tutkisteldaa
+- vks_id: VKS_b20b4ebc5bb6f635b6363819537f1165
+  tyyppi: H
+  hakusana: kirjanharjoitus
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_34a844e2a335516365282067d2282e4f
+  tyyppi: H
+  hakusana: kirjaniekka
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_73b549f540eed3fd581130fc98e4e413
+  tyyppi: H
+  hakusana: kirjankansi
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_ad1338759e71502a92c5be17f8988b85
+  tyyppi: H
+  hakusana: kirjankantaja
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1584 1
+    quote: meiden omat kiriankandaiat iotca taicka mäildä eli meiden tyen lähetethän
+  - source: As 1615 A1b
+    quote: Jos mö jongun kiriancandajan vloslähetem – – nijllen mö ynnä meiden tiekiriam cansa, tahdom
+      Postmerkin toimitta
+  - source: Koll 1648 227
+    quote: '[Aseenkantokielto ei koske] wapaiten Isänditen palwelioita – – eli Kirjancandaita, jotca heitä
+      palwelewat'
+  - source: Martti 169
+    quote: cansauaeldaiat,
+  - source: Lju 1601 130
+    quote: asia miehiä
+  - source: Koll 1648 500
+    quote: Postit ja kirjain candajat, jotca – – taitawat maelle cuhdhumus ja muidhen kirjain cansa lähetetyxi
+      tulla
+- vks_id: VKS_a7dcc2b9ba7e6dd251b455c640e7a27b
+  tyyppi: H
+  hakusana: kirjankauppaaja
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1762d D1b
+    quote: Kirjan Cauppajat Stockholmisa maxawat Caxikymmendä Talaria Hopiarahaa
+- vks_id: VKS_2f0251241ffbcbb920a85e278ba5ee28
+  tyyppi: H
+  hakusana: kirjankauppias
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1762j D1b
+    quote: kirjoitus hampun ja pellawan istuttamisesta ja walmistamisesta tulee tehdyxi ja prändätyxi
+      jongun Kirjan-Cauppian cululla
+- vks_id: VKS_4fd7dbc34b1dc548855f28a6c2367421
+  tyyppi: H
+  hakusana: kirjankoi
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_adaaed5b5ec009607efebbd739ccb9ee
+  tyyppi: H
+  hakusana: kirjankonsti
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: Salam 1690b H1b
+    quote: Moni tundewa Studenti, Kirjan constisa corja
+  - source: Salam 1690b I1b
+    quote: Cucoistapi caunihista – – Suuri Herran Seuracunda – – Opin tunnosa totisen, Kirjan konstisa
+      jalosti
+- vks_id: VKS_1250abbe9bc2df1eb6698b2f8fde3113
+  tyyppi: H
+  hakusana: kirjanlappu
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_5bb026cf25cc77d8a635be922418828d
+  tyyppi: H
+  hakusana: kirjanlastu
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1756m A4b
+    quote: '[Maahantuontikiellossa ovat mm.] Kirjan- ja Suutarin-Lastut'
+- vks_id: VKS_95ce8b9036862f1e324f60ca587f1246
+  tyyppi: H
+  hakusana: kirjanlehti
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: STS 1775 3b
+    quote: tarkempi tieto, tästälähin, seurawaisisa kirjan lehdeisä, annetan
+  - source: Liz 1780 242
+    quote: he kirjoitit vähiä kirjan lehtiä, joisa oli kirjoitettu, että ne kuin nijtä ostit, sait – –
+      syntinsä antexi
+- vks_id: VKS_f744f884ea5688c80c7443b525be1d6c
+  tyyppi: H
+  hakusana: kirjanlukija
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 702
+    quote: '[Ulkokullattu] voi olla wiriä Kirkon käwjä – – Rucoilja ja kirjan lukia'
+  - source: God 1774 3
+    quote: '[Jos eivät] itze wanhemmat ole kirjan kukiat [!] – – nijn se [lasten opettaminen] autettaa
+      taitaan jonkun muun personan kautta taloisa, joka kirjan lukia on, nijnkuin, wanhemman lapsen'
+- vks_id: VKS_001c611e995cd3a69619960362c32488
+  tyyppi: V
+  hakusana: kirjanluku
+  sanaluokka: s.
+- vks_id: VKS_59735512b3fdbcd208d634df2899f529
+  tyyppi: V
+  hakusana: kirjanoppe-
+  sanaluokka: ''
+- vks_id: VKS_830994c771906abb3bc571e3f84f9fd1
+  tyyppi: H
+  hakusana: kirjanoppi
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: HLyra 1766 141
+    quote: '[Stenius] Kaicki lujasti luetti, Kirjan oppihin kiwotti – – Tästä tarkahan tawoitit Pielisen
+      Pitäjän miehet Kirjan opin kiruhusti, Kaswoit tunnosa Jumalan'
+- vks_id: VKS_b4a6c6fd1e4ef6af539106a093e42463
+  tyyppi: H
+  hakusana: kirjanoppimaton
+  sanaluokka: a.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: AHF 1597 36
+    quote: '[Niin] kirianoppemattomat kuin kirianoppeneet – – nautisisit heidhen hyvin saadhut Priuilegia
+      ia oikeudhet'
+- vks_id: VKS_c62bac538b339500fea47178334a3931
+  tyyppi: H
+  hakusana: kirjanoppinut
+  sanaluokka: a., s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: AHF 1597 36
+    quote: '[Niin] kirianoppemattomat kuin kirianoppeneet'
+  - source: Juus 1575 O3b
+    quote: Kirianoppenedhen,
+  - source: Sor 1621 354
+    quote: Phariseuxet, Kirianoppenet ia coco Juuttan cansa
+  - source: Weg 1749 351
+    quote: Judalaisten Päämiehiä ja oppineita Phariseuxia ja kirjan oppeneita
+- vks_id: VKS_49e08b4301280a8e9bd28f2b0ca914f3
+  tyyppi: H
+  hakusana: kirjanpainaja
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: 'As 1673e nimiö:'
+    quote: Cuningalinen Kirjanpainaja Ricolaus Wankif
+  - source: 'Man 1685 nimiö:'
+    quote: Präntätty Hendrich Keijsarin Cuningalisen Kirjanpainajan waiwal ja culutoxel
+- vks_id: VKS_e2a24e40c706262be5a7832119e3c94f
+  tyyppi: H
+  hakusana: kirjanpainaminen
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: STS 1775 2a
+    quote: Näitä Tieto-Sanomita annetan ulos, Kirjan-painamisen kautta, kahdesti Kuukautesa
+- vks_id: VKS_bd4db836687fcd28fc0d0a0ff1fc1bea
+  tyyppi: V
+  hakusana: kirjanpräntti
+  sanaluokka: s.
+- vks_id: VKS_7ebcf9423b61b43f4712e3dab5b603ba
+  tyyppi: H
+  hakusana: kirjanpränttisosieteetti
+  sanaluokka: s.
+  headword: kirjanpräntti
+  pos: ''
+  glosses: []
+  citations:
+  - source: RWL 1759 6b
+    quote: tule hänen tämän Wapaus-Kirjan Kirjan-Pränti Societetisä ylösnäyttä
+- vks_id: VKS_0e1abc96e20c29e0225faf97c391a9dd
+  tyyppi: H
+  hakusana: kirjanpränttääjä
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: LPet 1644b a3b
+    quote: on nyt myös – – kirjain Präntäjä Turcuun joutunut
+  - source: LPet 1658 A6a
+    quote: '[Rothovius] Kirjain pränttäjän Turcuun tuotti'
+  - source: Flor 1688 01
+    quote: Präntätty Johan Winterildä, Cuningalliselda Kirjain Pränttäjäldä
+  - source: RWL 1759 6a
+    quote: suomme wapan ehdon sopia sen Kirjan-Pränttäjän canssa Präntämisestä
+  - source: As 1768a 1b
+    quote: '[Asianomaisten pitää] andaman tästä tiedon Kirjan Pränttäille ja Kirjansitoille'
+  - source: As 1774c A3a
+    quote: Kirjanpränttäjä pane Titulpladin päälle Kirjantekiän nimen
+- vks_id: VKS_9c098657d8f9d311555f136430b79b46
+  tyyppi: H
+  hakusana: kirjanpränttääminen
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: WK 1701 10b
+    quote: W. 1440. Ylös ajatteli Johannes Guttenberg Kirjan Präntämisen konstin
+  - source: Weg 1747 566
+    quote: '[Jumala] on sen callijn Kirjan-pränttämisen Konstin cautta – – andanut tulla ulos lewitetyxi
+      tämän ihanan Taiwan Siemenen'
+- vks_id: VKS_be1893529f6c051408dec1ca25c793ed
+  tyyppi: H
+  hakusana: kirjanrahtu
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_3e69571f9db4eb8f6b3ca32bbb09a4be
+  tyyppi: H
+  hakusana: kirjansauva
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: STS 1776 32
+    quote: Erik Österberg, on – – Waskeen kauniisti ja tarkasti piirustanut – – Latinan-kieliset kirjan-sauwat
+      eli A.b.c
+- vks_id: VKS_896f24e2c4c1b3633e69262591391287
+  tyyppi: H
+  hakusana: kirjansitoja
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: 'Man 1684 nimiö:'
+    quote: Präntätty Stockholmis, M:r Thomas Bergmannin Kirjansitoian weiwal [!] ia culutuxel
+  - source: As 1768a 1b
+    quote: '[Asianomaiset antakoot] tästä tiedon Kirjan Pränttäille ja Kirjansitoille'
+  - source: Wirz 1768 945
+    quote: Kirjan-sitoja taita kirjan kappale kappaleelda hajaalle otta, ja sen taas kaunemin sitoa
+  - source: Alm 1806 B8b
+    quote: Almanakat myydään – – Kirjan Sitojain tykönä Suomesa
+- vks_id: VKS_bf4ffd92d500c555bd71a79b7435c802
+  tyyppi: H
+  hakusana: kirjantaitamaton
+  sanaluokka: a.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 1155
+    quote: '[Apostolit] sait candaa nimee oppimattomista ja kirjan taitamattomista miehistä'
+- vks_id: VKS_907ed9630eb8bf0aaae5f39edbe47f27
+  tyyppi: H
+  hakusana: kirjantaitava
+  sanaluokka: a.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1688 124
+    quote: '[Lukkarin] pitä oleman – – Kirjantaitawan, ja taitaman weisata ja kirjoitta'
+- vks_id: VKS_4468c2f2360c6b827516c10c37b165ac
+  tyyppi: V
+  hakusana: kirjantaitavainen
+  sanaluokka: a.
+- vks_id: VKS_aa057d620346a74fcb4a0ae43631fa3a
+  tyyppi: H
+  hakusana: kirjantekijä
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 377
+    quote: kirjain tekiä
+  - source: Elgf 1763 111
+    quote: Auctor eli Kirjantekiä puhu täsä sijtä, cuin tapahtu Saxan maalla
+  - source: As 1767g 2b
+    quote: Jos Kirjoitus on ilman nimeä – – seisokon [kirjanpainaja] itze sijnä edeswastauxesa, josa Kirjantekiän
+      olis pitänyt seisoman
+  - source: As 1774c 5
+    quote: Kirjanpränttäjä pane Titulpladin päälle Kirjantekiän nimen
+  - source: Polon 1790 100
+    quote: yxi suuri joukko sywän-taitoisista Kirjain-tekiöistä
+  - source: As 1768g 3
+    quote: joca ei woi – – edesanda asianajajansa, eli sen, joca hänen edestäns on ylöspannut kirjan – –
+      täyty itze maxa sitä Asianjajan [!] eli kirjan tekiän päälle pandua sackoa
+- vks_id: VKS_e1144e66d859e8c85b8a0fa83d141c71
+  tyyppi: H
+  hakusana: kirjantrykkäys
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1802d 5
+    quote: Kirjantrykkäysten, Manufaktoritten ja Fabrikein tarpellisia työntekiöitä
+- vks_id: VKS_ab93d13a1c9fe7d5854f04e29b08a406
+  tyyppi: H
+  hakusana: kirjantyö
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations:
+  - source: Varia 1754 2a
+    quote: Wielä nuorna nuorucaisna, Tartui kijni kirjan töihin, Alcoi – – Etziä etuisten miesten, Oppeinutten
+      opetusta
+- vks_id: VKS_0504664fa6c4f4ee4bd0f235c256e683
+  tyyppi: V
+  hakusana: kirjanvaihetus
+  sanaluokka: s.
+- vks_id: VKS_a45741dfc5b7f4213741b16446088ce9
+  tyyppi: H
+  hakusana: kirjanviitta
+  sanaluokka: s.
+  headword: kirjan
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_f0291bb9101a2e0190a4872ebdcf8af2
+  tyyppi: H
+  hakusana: kirjaporto
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1767d 2
+    quote: se Kirja-Porto, kuin Hamburgisa edelläkättä annetan, Kirjain-Omistailda
+- vks_id: VKS_8b518f5c0f5ef1ca8b09bf54ace4a4b5
+  tyyppi: H
+  hakusana: kirjaposti
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1786e A3b
+    quote: Talonpojan Sääty pyytää – – sen Kirja-postia kuljettawaisen Yhteisen Kansan puolesta, postin
+      kuljetus-palkan kahden kertaista korotusta
+- vks_id: VKS_72051084d5bc7ffde5a5a92a6a967615
+  tyyppi: H
+  hakusana: kirjapräntti
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: Varia 1724 1
+    quote: Prändätty Cuning:sen Academian Kirjanpräntis
+  - source: 'As 1731d nimiö:'
+    quote: '[Asetus] Cuningallises Kirjain präntis ylöspandu'
+  - source: 'Pipp 1798 nimiö:'
+    quote: Prändätty Frenckellin Kirjan-Prändisä
+  - source: Alm 1800b 28
+    quote: '[Vuonna 1800 on kulunut] Kirja-Präntin ylöstulemisesta – – 360 ajastaikaa'
+- vks_id: VKS_d43f5adff23b171fa3c39b88285dea88
+  tyyppi: H
+  hakusana: kirjapuoti
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1767g 1b
+    quote: wahingollisten Kirjain sisälletuomiseen ja myymiseen Kirjapuodeisa
+- vks_id: VKS_d6cc20be97bdf02e843ae7035644162b
+  tyyppi: H
+  hakusana: kirjas
+  sanaluokka: s.
+  headword: kirjas
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_b88a7aeb4b9a275eefd0e6822670b3e1
+  tyyppi: H
+  hakusana: kirjata
+  sanaluokka: v.
+  headword: kirjata
+  pos: v.
+  glosses: []
+  citations:
+  - source: JAFro 1791 56
+    quote: '[Toukat] on Jumala kaunistanut moninaisella tawalla, muutamat kuldaisella eli hopiaisella
+      karwalla, toiset owat jällensä muutoin koristetut ja kirjatut'
+- vks_id: VKS_8833efe6caa60af06ec0f1f791666be1
+  tyyppi: V
+  hakusana: kirjatoin
+  sanaluokka: a.
+- vks_id: VKS_6098b0118b9f9e4d0b6796bc4deb0888
+  tyyppi: H
+  hakusana: kirjatoinen
+  sanaluokka: a.
+  headword: kirjatoinen
+  pos: a.
+  glosses: []
+  citations:
+  - source: Procop 1690 42
+    quote: Hänbä Suomest surun piti, Händä Kirjatoinengin kijti
+  - source: LPet 1658 A6a
+    quote: kirjatoingin
+- vks_id: VKS_9a13b1f1cbfc4b8d3adc68fbfd89dc69
+  tyyppi: H
+  hakusana: kirjaton
+  sanaluokka: a.
+  headword: kirja|ton, -toin
+  pos: a.
+  glosses: []
+  citations:
+  - source: LPet 1658 A6a
+    quote: '[Rothovius] Suomest surun piti, Sitä kirjatoingin kijtti'
+  - source: As 1667a A4b
+    quote: Kiriattomat miehet, jotca ositain Sotapalweluxis – – täsä idzens ylöspitäwät
+  - source: Weg 1747 esip. 3
+    quote: '[Monet kristityt] ej taida selittä heidän – – wastan otettua oppians – – nijtä kirjattomia
+      ja opimattomia Cansoja, Turckeja ja Pacanoitakan wastan'
+- vks_id: VKS_74a168731cac8a443009ec55967441da
+  tyyppi: H
+  hakusana: kirjatyyny
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 160
+    quote: kirja-dyynyt
+  - source: SKVR 1760–87 XII
+    quote: '1'
+- vks_id: VKS_7e70a4a1ed342e5795ffdcde7f37697f
+  tyyppi: H
+  hakusana: kirjava
+  sanaluokka: a.
+  headword: kirjava
+  pos: a.
+  glosses: []
+  citations:
+  - source: Hemm 1616 123
+    quote: Maa on kirjava cuckaisist
+  - source: Sor 1625 795
+    quote: Kärmet owat kiriawat heidän Rwmisans
+  - source: Eras 1670 160
+    quote: malatuita ja kirjawita [vaatteita] brucata, on Narrein ja Marcattein Tapa
+  - source: Flor 1702 B7b
+    quote: Kirjawasta carja caunis
+  - source: SAchr 1766 46
+    quote: Kircon kirjawan tywehen Sala laudan lappehesen
+  - source: STS 1776 191
+    quote: jota kirjawammaxi he [intiaanit] sen [kasvonsa] saawat, sitä kaunemmaxi he sen lukewat
+- vks_id: VKS_866690959118bd52d95252d92fab5ddf
+  tyyppi: H
+  hakusana: kirjavaate
+  sanaluokka: s.
+  headword: kirja
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 160
+    quote: kirja-vaatte
+- vks_id: VKS_bbb22e391f8363d9b157b4b8a9c2ea75
+  tyyppi: H
+  hakusana: kirjavakärki
+  sanaluokka: s.
+  headword: kirjava
+  pos: ''
+  glosses: []
+  citations: []
+kirjasto: []
+laina:
+- vks_id: VKS_7c2d85725a03b30ad1722f5c0b88ee7e
+  tyyppi: H
+  hakusana: laina
+  sanaluokka: s.
+  headword: lain|a, -o
+  pos: ''
+  glosses:
+  - Ms 28:12
+  - Ms 22 summ.
+  citations:
+  - source: Martti 103
+    quote: tule mies muille welcapääxi penningit eli tauara – – lainnast eli kaupast
+  - source: Lju 1601 84
+    quote: lainasa,
+  - source: Koll 1648 139
+    quote: lainatusta
+  - source: Lju 1601 74
+    quote: Ei hän mahda yhdellengä
+  - source: Koll 1648 123
+    quote: lainata
+  - source: Hemm 1616 89
+    quote: Corco, casvo, lainan odhotus
+- vks_id: VKS_2b93d483bf05a8f63ebe73ed324329b4
+  tyyppi: V
+  hakusana: lainaa
+  sanaluokka: v.
+- vks_id: VKS_68bb61b633c0f527a38722ef54344fbe
+  tyyppi: H
+  hakusana: laina-aika
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1770o 2
+    quote: mitä Laina-aicaan tulee
+- vks_id: VKS_bd050cbd14e88f8f689f989c33d8fdbb
+  tyyppi: H
+  hakusana: lainaaja
+  sanaluokka: s.
+  headword: lainaaja
+  pos: ''
+  glosses: []
+  citations:
+  - source: Koll 1648 136
+    quote: Lainan pitä [maksettaessa] lainajan cotia wietämän
+  - source: As 1748h B1a
+    quote: olcoon se Lainnajan oma waara, cuinga hän sen jälleens ulossaa
+  - source: As 1752c 4
+    quote: Welcamiesten ja Lainaitten parhaxi
+  - source: Salam 1690a 96
+    quote: Toiwon lainnaja totinen, Sanas tundohon totuta
+- vks_id: VKS_d164ab45a78d9fc545b3a5654fda0f29
+  tyyppi: H
+  hakusana: lainaajamies
+  sanaluokka: s.
+  headword: lainaaja
+  pos: ''
+  glosses: []
+  citations:
+  - source: Lju 1609 153
+    quote: tehkän sis lainnaia mies, häne
+  - source: Koll 1648 268
+    quote: hänen tacaus miehensä;
+- vks_id: VKS_b8ab9f28efb4ef18d1c4a20152d13bfb
+  tyyppi: V
+  hakusana: lainaamatoin
+  sanaluokka: a.
+- vks_id: VKS_644ad523be205bca582ffeed2825d9dd
+  tyyppi: H
+  hakusana: lainaamaton
+  sanaluokka: a.
+  headword: lainaamaton
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1615 A3b
+    quote: ei pidhä yhdengän ychteisest cansast, wapa oleman – – [maksusta] olcohon ne wero, Cronon eli
+      wapahat, olcon ne länätyt eli lainamattomat – – paidzi ne wapahat taloinpojat, jotca penincolma
+  - source: As 1763c A3b
+    quote: laillista mittaa- ja weronlaskemista – – cuin asetettu on Crunun lainnamattomista maista
+- vks_id: VKS_fa705e8fa0edbb2451cb88737676155d
+  tyyppi: H
+  hakusana: lainaaminen
+  sanaluokka: s.
+  headword: lainaaminen
+  pos: s.
+  glosses: []
+  citations:
+  - source: AHF 1600-luvun lopulta 133
+    quote: Joka corgon otta lainamisestans
+  - source: RWL 1759 365
+    quote: (
+  - source: RWL 1808 447
+    quote: )
+  - source: IGrape 1779 247
+    quote: minun [on] täytynyt itzeni ylöspitä lainamisella
+  - source: As 1757aa A2b
+    quote: En Me tahdo Waldacunnasta pois andaa – – yhtäkän Ruhtinanmaata, Maacundaa, Lääniä – – Perinnön-jacamisen,
+      Lahjoittamisten eli Lainamisten cautta
+- vks_id: VKS_b15da9be2d91fff9ff43a62b79c1efc2
+  tyyppi: V
+  hakusana: lainabankki
+  sanaluokka: s.
+- vks_id: VKS_480c2f133a263ffcd435022b754cc790
+  tyyppi: V
+  hakusana: lainabankkoo
+  sanaluokka: s.
+- vks_id: VKS_c5996ab2836bb7ab45c051a7660bc3cd
+  tyyppi: V
+  hakusana: lainabanko-
+  sanaluokka: ''
+- vks_id: VKS_2f89a4a90e92b667af2ac9fe12df5c9d
+  tyyppi: H
+  hakusana: lainadokumentti
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1770r 4
+    quote: Lainan-anomus, joca ei ole caickein edellämainittuin Laina-Documentein canssa johdatettu
+- vks_id: VKS_2a81894a269687a237288f4b50cb46fa
+  tyyppi: H
+  hakusana: lainaeläin
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: Koll 1648 131
+    quote: Palca ja laina eläin, pitä ilman wahingota jällensä annettaman
+- vks_id: VKS_fb5044ea1b3d433f6f4129059ff7b460
+  tyyppi: H
+  hakusana: lainakalu
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: Koll 1648 270
+    quote: joilla cahdhenkymmenen marcan werta oma eli laina calua ombi
+  - source: Lju 1609 154
+    quote: woitton calu
+  - source: Koll 1648 333
+    quote: joilla wähembi cahtakymmendä marca on oma eli laina calua
+  - source: Lju 1609 189
+    quote: woitto cauppa
+  - source: RWL 1759 136
+    quote: (
+  - source: RWL 1808 144
+    quote: )
+- vks_id: VKS_a422008081230eaf22b272bb25905ca6
+  tyyppi: H
+  hakusana: lainakapitaali
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1756h B1b
+    quote: nijllä, joiden sencaldaiset [käytöstä poistetut] Laina Capitalit omat owat [on mahdollista
+      sijoittaa] ne samat muusa käypäsä rahasa Bancoseen
+- vks_id: VKS_07bbc576f25bada76abeed259e542ec5
+  tyyppi: H
+  hakusana: lainaksiottaja
+  sanaluokka: s.
+  headword: lainaksi
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757e 3
+    quote: Laina-Summiaa [ei] mahdeta aiwan paljo sisällewedettä esteexi Lainaxi-ottajan lijcutuxesa ja
+      wähendämisexi Bancon sisälletuloisa
+- vks_id: VKS_095f8d00d49f327b74437a443a698603
+  tyyppi: H
+  hakusana: lainalainen
+  sanaluokka: a.
+  headword: lain
+  pos: ''
+  glosses: []
+  citations:
+  - source: Zieg 1793 17
+    quote: joka on koetellut molemmat nämät asiat, yhden lainalaisen ja armoitetun sielun tilan
+- vks_id: VKS_cd1a4f0da8aeefc4f147f4a924abf7f0
+  tyyppi: H
+  hakusana: lainamies
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1762c B3b
+    quote: olcot Calanpydön-Pitäjät yhteisesti ja Calanpydön-Seurat erinomaisesti wapaat kellengän – –
+      ulcona Seurasta – – ylösandamasta osa-cumpaneitansa ja Lainnamiehiänsä, heidän halaitesansa olla
+      tundemattom
+- vks_id: VKS_ac23c13d3b0b3e8295c89822f88a0644
+  tyyppi: H
+  hakusana: lainananoja
+  sanaluokka: s.
+  headword: lainan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1770r 4
+    quote: cosca Lainan-anojat Kirjans ja Todistuxens sekä yhdesä että toisesa osasa owat sisälle-andanet
+- vks_id: VKS_d96607bcb8b3e63c47bd481663d36e94
+  tyyppi: H
+  hakusana: lainananomus
+  sanaluokka: s.
+  headword: lainan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1770r 4
+    quote: Bancohon nyt edelläpäin sisälle-annettu Lainan-anomus
+- vks_id: VKS_7347644fa49e310f92ca3795b3e2e678
+  tyyppi: H
+  hakusana: lainanantaja
+  sanaluokka: s.
+  headword: lainan
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1734f E1a
+    quote: cosca Lainan andaja maxon wijwytyxen tähden wuocra waati
+  - source: Forseen 1738 80
+    quote: (
+  - source: RWL 1759 63
+    quote: ','
+  - source: RWL 1808 65
+    quote: )
+  - source: RWL 1759 136
+    quote: (
+  - source: RWL 1808 145
+    quote: )
+- vks_id: VKS_6ac0ecc375130fa53dda60f32238b5ba
+  tyyppi: H
+  hakusana: lainanottaja
+  sanaluokka: s.
+  headword: lainan
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 A6b
+    quote: Ei lainan ottaja calua puutu
+  - source: Forseen 1738 80
+    quote: (
+  - source: RWL 1759 63
+    quote: ','
+  - source: RWL 1808 65
+    quote: )
+  - source: As 1768k A3b
+    quote: Käsi-kirjoituxet, jotka näildä yxinpuolisilda Lainanottailda saatawain Lainain päälle annetan
+  - source: As 1800j 2b
+    quote: niistä wälipuheista, joihin Lainan ottajat owat tainneet itsens sitoa
+- vks_id: VKS_2c00a342e681a7a39959fc423d943349
+  tyyppi: H
+  hakusana: lainantaja
+  sanaluokka: s.
+  headword: lain
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 878
+    quote: '[Laki] saatta ihmisen tykönä – – haluttomuden itze Lain Andajan tygö'
+  - source: Weg 1749 278
+    quote: Lainandajan Jumalan Pojan erinomainen päälle tarcoitus armon ja Ewangeliumin päälle
+  - source: As 1809 6
+    quote: pelwottomain Sotamiesten yhdistettyin miekkain pitä sitte Ruotsalaisten Lainandajain neuwottelemus
+      huonein ymbärillä oleman yxi suojelus muuri
+  - source: Sand 1770 41
+    quote: '[Synti] ei ainoastans lainandajana; waan myös sekä böwelinä, että tyrannina'
+- vks_id: VKS_5f1e9d1a21091f49f5558f6de41b85fa
+  tyyppi: H
+  hakusana: lainantaminen
+  sanaluokka: s.
+  headword: lain
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 427
+    quote: '[Jumala Siinain vuorella] taisi meitä enämbi Lain andamisella ja jylinällä peljättä'
+  - source: Weg 1747 427
+    quote: '[Juutalaisten lait] jotca suuren osan tulit tähän Sinain Lainantamiseen'
+- vks_id: VKS_8ab449bd10e49cc016039d94b7aca14e
+  tyyppi: H
+  hakusana: lainaoikeus
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1756t 3
+    quote: mahtawat ne, jotca mainitun maxon laimilyöwät, mistata heidän Laina-oikeudensa
+- vks_id: VKS_ea4412cc2868ccab217c9e2b28f62a1c
+  tyyppi: H
+  hakusana: lainapankki
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1773e 1
+    quote: Laina-Bancki nyt on suljettu, niin ettei se yhtään rahaa kaswon päälle wastanota
+  - source: AHF 1808 298
+    quote: Hänen Keissarillisen Majestätinsä Käskyn jälken, [tulee] awetuxi yxi Laina-Banki Omaisutten
+      Haldioille hywäxi
+- vks_id: VKS_d442861272622092d5ed595517cea0fd
+  tyyppi: H
+  hakusana: lainapankko
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1712a B3b
+    quote: '[Varojen ylijäämä] pannan Laina Bancoseen Interessin päälle – – nijn jääpi tämä lijaxi olewa
+      Laina Banckoseen seisomaan'
+  - source: As 1747c 3
+    quote: '[Jos joku väärentää] jongun Banco-Sedelin, joco se on Laina-Bancon-Attesti – – eli Laina-Bancon
+      Bokhålleri-Sedeli'
+  - source: As 1747g 3
+    quote: Lainna-Bancon Attesteistä eli Todistus-Kirjoista
+  - source: As 1756e 3
+    quote: Waldacunnan Säätyin Laina-Banco [aikoo maksaa takaisin] – – sisälle pandut yhteiset Rahat
+  - source: As 1770r 2
+    quote: Laina-Banco – – on ollut jongun ajan lukittu nijn ettei Lainoja ole saatu
+- vks_id: VKS_b41dcb8b1bee325185cd19069598d5fd
+  tyyppi: H
+  hakusana: lainapankkokapitaali
+  sanaluokka: s.
+  headword: lainapankko
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1756e 1
+    quote: Laina-Banco Capitalein wastauudesta sisälle panemisesta
+  - source: As 1756h B1b
+    quote: '[Säädyt päättivät] andaa poismaxaa sen wijmmeisen colmannen osan Laina-Bancon Capitaleista
+      Carolineisa'
+- vks_id: VKS_9e4894f76a49d1bf7b165dac68ec2d11
+  tyyppi: H
+  hakusana: lainapannu
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 C1b
+    quote: Lastu-walkia, laina pannu, pian culu
+- vks_id: VKS_20787f21f3b3e6249019cb86c2a069f2
+  tyyppi: H
+  hakusana: lainarikas
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1749 71
+    quote: ne muut laina-Rickaat enimmitten owat Jumalan Rickauden turmeljat
+- vks_id: VKS_e252249e8955fe75d15bcdcffc975973
+  tyyppi: H
+  hakusana: lainasettaja
+  sanaluokka: s.
+  headword: lain
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1756b 6
+    quote: Lain-asettajat mahtawat ojeta caicki secannuxet
+  - source: Polon 1790 22
+    quote: '[Pietari III] oli asettanut Pietarin sen suuren esikuwaxensa, ja tahdoi päättä tämän Lainasettajan
+      tarkoituxet'
+- vks_id: VKS_36f9ae367d838c596a581b3bba0f2867
+  tyyppi: H
+  hakusana: lainasumma
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757e 3
+    quote: '[Pantit arvioidaan] perustuxexi Laina-Summain wahwistamisesa'
+  - source: As 1757e 3
+    quote: Laina-Summiaa [!] [ei] mahdeta aiwan paljo sisällewedettä esteexi Lainaxi-ottajan lijcutuxesa
+      ja wähendämisexi Bancon sisälletuloisa
+- vks_id: VKS_d15d6302539defd0e7db8823885492b4
+  tyyppi: H
+  hakusana: lainata
+  sanaluokka: v.
+  headword: laina|ta
+  pos: ''
+  glosses: []
+  citations:
+  - source: Ps 112:5
+    quote: laina
+  - source: Lju 1601 46
+    quote: )
+  - source: Martti 116
+    quote: (
+  - source: Lju 1601 92
+    quote: )
+  - source: Koll 1648 157
+    quote: lainattut
+  - source: Lju 1609 170
+    quote: ioca rahan sen pälle lainasi
+- vks_id: VKS_713d7e69d1f9b78568cd5da3e4b25f8a
+  tyyppi: V
+  hakusana: lainata
+  sanaluokka: v.
+- vks_id: VKS_50c166c34a59113a81b7e7471871f193
+  tyyppi: H
+  hakusana: lainaus
+  sanaluokka: s.
+  headword: lainaus
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1763c A2b
+    quote: Hospitalit ja Lastenhuonet muutamisa Maanpaicoisa owat saanet suuria ja ulottuwaisia lainnauxia
+  - source: As 1763c A3a
+    quote: Hospitalein ja Lastenhuonetten sisälletuloin ja lainnausten hallitzemisesta
+- vks_id: VKS_db76910238c41a4c5a34fc9c9d16ad12
+  tyyppi: H
+  hakusana: lainavakka
+  sanaluokka: s.
+  headword: laina
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 C4b
+    quote: rajakengäd sutarilla; laina wacka wackurilla
+lainata:
+- vks_id: VKS_d15d6302539defd0e7db8823885492b4
+  tyyppi: H
+  hakusana: lainata
+  sanaluokka: v.
+  headword: laina|ta
+  pos: ''
+  glosses: []
+  citations:
+  - source: Ps 112:5
+    quote: laina
+  - source: Lju 1601 46
+    quote: )
+  - source: Martti 116
+    quote: (
+  - source: Lju 1601 92
+    quote: )
+  - source: Koll 1648 157
+    quote: lainattut
+  - source: Lju 1609 170
+    quote: ioca rahan sen pälle lainasi
+- vks_id: VKS_713d7e69d1f9b78568cd5da3e4b25f8a
+  tyyppi: V
+  hakusana: lainata
+  sanaluokka: v.
+palautus: []
+palauttaa:
+- vks_id: VKS_c9d4eed1d340ebc7dd3adff4d09255e3
+  tyyppi: H
+  hakusana: palauttaa
+  sanaluokka: v.
+  headword: palauttaa
+  pos: ''
+  glosses: []
+  citations:
+  - source: VT 1933
+    quote: käänsit meidät – – pakoon
+  - source: Weg 1749 1051
+    quote: itze Jumalan pitä meitä wetämän, palauttaman, kändämän ja Parandaman
+  - source: Äjm 1779 15
+    quote: pahastuisko hän mitä hän kärsei, ja wihais sitä, joka händä senkallaisella kijwaudella palautta
+      pyysi
+  - source: VT 1933
+    quote: ','
+  - source: VT 1992
+    quote: torjumaan
+  - source: Cygn 1774 266
+    quote: Yhdesä wähäsä silmän räpäyxesä teke Hän julmasta wainojasta uskollisen palwelian. Niin taita
+      Hän myös sinun palautta
+- vks_id: VKS_7be448991a80d0c02df129b29f87bf4e
+  tyyppi: H
+  hakusana: palauttaminen
+  sanaluokka: s.
+  headword: palauttaminen
+  pos: s.
+  glosses: []
+  citations:
+  - source: Weg 1747 163
+    quote: jos ej yxi saarnamies tee oikein welwollisuttans yhden syndisen kändymisesä ja palauttamisesa
+      pois synnin tieldä, nijn Jumala tahto waatia hänen werens wartian kädestä
+  - source: Weg 1747 918
+    quote: syndisen palauttamiseen aiwan paljon tekewät ne Christilliset puhet – – jotca rackaudesta uloswuotawat
+  - source: Björk 1801b 127
+    quote: hänen tarkoituxens' on synneisen palauttaminen, tiensä exytyxestä
+varaus: []
+varata: []
+haku:
+- vks_id: VKS_50b9cf2ee06c10557c5b188cc7e33e21
+  tyyppi: H
+  hakusana: haku
+  sanaluokka: s.
+  headword: hak|u, -o
+  pos: s.
+  glosses: []
+  citations:
+  - source: Hemm 1605 R12a
+    quote: (
+  - source: WK 1701 349:7
+    quote: )
+  - source: STS 1776 36
+    quote: '[Kerjäläisten] on myös hawaittu, walhella – – eli muilla petos juonilla elatuxen hawusa kuljeskellen'
+  - source: JEFro 1788 22
+    quote: Milläs luulet meitä [isä] autti Ollesa opin hausa
+  - source: HAchr 1777a 36
+    quote: '[Kaljupäillä] on haiwale haossa Puutos tullunna tukasta'
+  - source: Asch 1702 10
+    quote: Carl Cuningas joudui jo miehullisest Cosc Morsen ol' suures hawus
+- vks_id: VKS_33c4b2821411dc990562e766509fdcb9
+  tyyppi: H
+  hakusana: hakuli
+  sanaluokka: s.
+  headword: hakuli
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_881fc1944785f797a38e65ee6aa81dc6
+  tyyppi: H
+  hakusana: hakulisarvi
+  sanaluokka: a.
+  headword: hakuli
+  pos: ''
+  glosses: []
+  citations:
+  - source: Gan 1783 40
+    quote: Hanhikki hakuli sarwi sini willa wipsi karwa ei poji polwenaan, sikiä sinä ikänä? Wast. Wanha
+      kuiwa honka puu
+- vks_id: VKS_0e3c6c86a388f2570cc22444d455a118
+  tyyppi: H
+  hakusana: hakusaalis
+  sanaluokka: s.
+  headword: haku
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_9b6a836aff130011d01b694e196349fb
+  tyyppi: H
+  hakusana: hakusalla
+  sanaluokka: adv.
+  headword: hakusalla
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_5c17dd1d10e86d24aa8eda10770f7982
+  tyyppi: V
+  hakusana: hakuta
+  sanaluokka: v.
+- vks_id: VKS_40d7ab32ca1d9f67b5a922d5f91078ef
+  tyyppi: V
+  hakusana: hakuus
+  sanaluokka: s.
+hakea:
+- vks_id: VKS_ad18268bb32fbfdd9e9724e67072891d
+  tyyppi: H
+  hakusana: hakea
+  sanaluokka: v.
+  headword: hak|ea, -ee, -ia
+  pos: v.
+  glosses:
+  - Mkk 2:14
+  citations:
+  - source: Hemm 1630 131a
+    quote: ','
+  - source: WK 1701 220:4
+    quote: )
+  - source: Ika 1671 A2a
+    quote: Esimerkiä usembia, eij meidän tarwita tämän asian päälle cauka hakeman
+  - source: WK 1701 321:4
+    quote: nimes Cunniata, Cuin Christit kijwast hajen
+  - source: Arndt 1732 235
+    quote: Jalcas pyhät, nopiat, Jotc' cadonneita hakewat
+  - source: As 1770a A1b
+    quote: ahkerasti olemme hakenet ja ottanet caickia sowelioita wälicappaleita, Waldacunnan – – Rahan-tarwetten
+      wähendämisexi ja auttamisexi
+hylly:
+- vks_id: VKS_611b3e87e741dcf8ec92cb33f0f1df36
+  tyyppi: H
+  hakusana: hylly
+  sanaluokka: s.
+  headword: hylly
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1753 B4b
+    quote: usioista kylmistä lähteistä ja hyllyistä eli lammicoista ylösnousewat sumut owat Wiljan oikiat
+      ja totiset wiholliset
+  - source: Alm 1754 A15b
+    quote: Jos Nijttu eli suo on aiwan wetelä (cuitengin nijn, ettei se ole hyllynä – – josa uloscaiwamisen
+      cautta ei saada jotakin wahwaa perustusta)
+- vks_id: VKS_48c9069fb2d06eeb191e99b80bde18ca
+  tyyppi: H
+  hakusana: hylly
+  sanaluokka: s.
+  headword: hylly
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 B3b
+    quote: Hywä hyllyldä puhua; aitan pääldä ammotella. Hyllyldä, se on corkiald laudalda
+  - source: Gan 1784 76
+    quote: äkkäisit he [hiiret] yhden kissan hyllyllä
+- vks_id: VKS_1ce9b6d8b99e12c13efb78327d497291
+  tyyppi: H
+  hakusana: hyllyinen
+  sanaluokka: a.
+  headword: hyllyinen
+  pos: a.
+  glosses: []
+  citations: []
+- vks_id: VKS_6c67db8b4b29d6a07a7896a4a2ed6440
+  tyyppi: H
+  hakusana: hyllymäinen
+  sanaluokka: a.
+  headword: hyllymäinen
+  pos: a.
+  glosses: []
+  citations: []
+- vks_id: VKS_40ca6d6160189186ae9fe1ec8a22d6fd
+  tyyppi: H
+  hakusana: hyllyä
+  sanaluokka: v.
+  headword: hyllyä
+  pos: v.
+  glosses: []
+  citations:
+  - source: Ragv 1763b 26
+    quote: weri sylisän Hyllyi, hyydyi, seisahti
+  - source: Alm 1768 B3a
+    quote: '[Vetinen savimaa] hyllyy monesa paicasa, nijncuin wisseillä soilla'
+maksu:
+- vks_id: VKS_a7c9f216c1b77c823213e4e2d6a2e0b0
+  tyyppi: H
+  hakusana: maksu
+  sanaluokka: s.
+  headword: maks|u, -o
+  pos: s.
+  glosses:
+  - Kor 9:7
+  - Ms 26 summ.
+  citations:
+  - source: Lju 1601 22
+    quote: )
+  - source: Koll 1648 32
+    quote: maxolla päästä
+  - source: As 1671a B3a
+    quote: ettei Meidän käskyläisilläm heildä ostawitten wijwitöxen tähden maxon cansa, pidäis wahingota
+      oleman
+  - source: As 1681a 4a
+    quote: jos jongun tykönä wielä puuttu hänen Welgollisudens Maxo [kirkollisissa toimituksissa]
+  - source: As 1712b 1
+    quote: '[Asetus] Asioista, jotca – – owat edeswedetyt, Contributionin laskemuxen ja maxon tiloisa'
+  - source: As 1738c 6
+    quote: '[Komissionäärin] tygö Cattilacunnat – – Riewut taitawat heittä, sen määrätyn hinnan maxon
+      edestä'
+- vks_id: VKS_0332e7ddf2ed0db4ee4ad683d77ec0e9
+  tyyppi: H
+  hakusana: maksufondi
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1810a A2b
+    quote: yxi Maxo-Fondi muutamain Millionein päälle luetun edeswastaus kapitalin edestä, ei taida olla
+      ulottuwainen yhdelle monta wertaa suuremmalle edeswastaus summalle
+- vks_id: VKS_5244117ac1849fbb711ca5600c83be60
+  tyyppi: H
+  hakusana: maksukirja
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: Lju 1609 147
+    quote: Jollej se welka tunnusta, ionga päälle cannethan, Nin warielkon idzens maxo kirialla eli täysillä
+      todistoxilla, että hän se
+  - source: Koll 1648 259
+    quote: Cuitti kirjallansa
+- vks_id: VKS_6718ba81c9ca53c198abaca74bb11d55
+  tyyppi: H
+  hakusana: maksunaika
+  sanaluokka: s.
+  headword: maksun
+  pos: ''
+  glosses: []
+  citations:
+  - source: Forseen 1738 175
+    quote: (
+  - source: RWL 1759 135
+    quote: ','
+  - source: RWL 1808 143
+    quote: )
+  - source: RWL 1759 223
+    quote: (
+  - source: RWL 1808 240
+    quote: )
+  - source: Forseen 1738 298
+    quote: estelemättömäxi
+- vks_id: VKS_cf30200326d2eeec5eadf4b3ab0a5b10
+  tyyppi: H
+  hakusana: maksunmuoto
+  sanaluokka: s.
+  headword: maksun
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1776g 2
+    quote: Tämä maxon muoto on ollut tawallinen Kaxi Neljättäkymmendä ajastaikaa
+  - source: As 1776g 7
+    quote: tämä maxon muoto ei taida muuta kuin langeta nijn mahdollisexi kuin kohtullesexi [!]
+- vks_id: VKS_0219f37f7f73537af29973822073b2ad
+  tyyppi: H
+  hakusana: maksunsaaminen
+  sanaluokka: s.
+  headword: maksun
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752m 3
+    quote: jos ei hän ole nautinut sitä Asetuxesa myödenannettua työstä maxonsaamisen oikeuden aicaa hywäxens
+  - source: As 1752m 4
+    quote: ettei Edelläkätten-maxailla ole yhtäkän työstä maxon-samisen oikeutta
+- vks_id: VKS_e8dbda922cdbd00b93bc76fc9801b53a
+  tyyppi: H
+  hakusana: maksuntapa
+  sanaluokka: s.
+  headword: maksun
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752j C2a
+    quote: sen Boställin-Haldian, joca hänen asundo wuottens edestä ei ole rakendanut nijtä Boställisä
+      laillisesti tarpellisia huoneita, ei pidä saaman hywäxens nautita sencaldaista maxontapaa
+- vks_id: VKS_c301d1b330ed33ebe389e0018133313d
+  tyyppi: H
+  hakusana: maksupäivä
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: Forseen 1738 78
+    quote: (
+  - source: RWL 1759 61
+    quote: ','
+  - source: RWL 1808 64
+    quote: )
+  - source: As 1756t 3
+    quote: Näitä tacaisinmaxoja ei pidä tehtämän sen wielä maxamattoman lainan jälkeen jocaitzena maxo-päiwänä
+  - source: RWL 1759 223
+    quote: (
+  - source: RWL 1808 240
+    quote: )
+- vks_id: VKS_da0be5f69e0bb56a2f50161c96f49acf
+  tyyppi: H
+  hakusana: maksuraha
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hamm 1683 B1a
+    quote: Jesuxen Christuxen wijsi weristä awoinda haawa, owat Lunastus Ropoit ja Maxorahat Mailman Syndein
+      edestä
+- vks_id: VKS_8f01469f72f7b499892056d661e27830
+  tyyppi: H
+  hakusana: maksusumma
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1806a C1b
+    quote: '[Metsänvartijoiden pitää] Öfwer-Hof-Jägmestarille, Tjedon – – kuinga korkialle maxon-summa
+      nouse, oikialla ajalla andaman'
+  - source: As 1810a A2b
+    quote: palowahingoin maxo summasta, sekä kaupungin että maan omaisuutten edestä
+- vks_id: VKS_61223a6c82fcfddde8dff1b3ea94a27a
+  tyyppi: H
+  hakusana: maksutabelli
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798a B1a
+    quote: yhden uuden paratun, Taxan ynnä sen jälken uloslasketun Maxo-Tabellin
+- vks_id: VKS_2981b28979f20df29cf599f463089526
+  tyyppi: H
+  hakusana: maksu-ulosteko
+  sanaluokka: s.
+  headword: maksu
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1747n B1a
+    quote: wielä edespäin continuerata eli pysyä Palcan- ja Maxon-Ulosteon andamisesa
+  - source: As 1756h A4b
+    quote: olemma me myös löytäneet tarpeellisuden waatiwan, että Palcka- ja Maxo-Ulostecoa wieläkin edespäin
+      maxaa
+  - source: As 1776g 7
+    quote: Raha-Werot, nijnkuin Linnan-apu, Palkan- ja Maxon-Ulosteko, Herrainpäiwäin Bewillningit
+maksaa:
+- vks_id: VKS_17038f4fe553d8da619e2452c96d6441
+  tyyppi: H
+  hakusana: maksaa
+  sanaluokka: v.
+  headword: maksa|a, -ta
+  pos: ''
+  glosses:
+  - Ms 24:18
+  - Kn 4:7
+  - Sm 22:21, Ps 18:21
+  - Sm 22:21
+  - Tss 3:9
+  - Sm 16:12
+  - Ms 32:6
+  - Tss 1:8
+  citations:
+  - source: Koll 1648 40
+    quote: )
+  - source: Lju 1601 27
+    quote: maxakon
+  - source: AHF 1572 9
+    quote: pitae henen maxaman sata dalarita
+  - source: Lju 1609 183
+    quote: (
+  - source: Koll 1648 323
+    quote: )
+  - source: As 1655d A4b
+    quote: pitä hänen ja heidän maxaman nijn suuren sakon cuin sanottu on
+- vks_id: VKS_5157f5d34a3a1ca9f4240252d1b9a95b
+  tyyppi: V
+  hakusana: maksaat
+  sanaluokka: v.
+tili: []
+sivu: []
+tekijä: []
+nimeke: []
+kappale:
+- vks_id: VKS_d35f54c900f90bf953fbbf557894f413
+  tyyppi: H
+  hakusana: kappale
+  sanaluokka: s.
+  headword: kappal|e, -a
+  pos: ''
+  glosses:
+  - Ms 15 jälk.
+  - Kn 5:20
+  - Tim 6:13
+  - Kor 11:2
+  citations:
+  - source: Lju 1601 62
+    quote: sudhen werko cappaletta,
+  - source: Koll 1648 104
+    quote: Sudhen werco
+  - source: Sor 1625 770
+    quote: sarwet Naudoisa ia Eläimisä on caiken wäkevämmät Cappalet
+  - source: Procop 1690 16
+    quote: reweldin hänen Waatens cappalix
+  - source: Flor 1702 A6b
+    quote: Ei lapsen täydy iso cappalda leipä
+  - source: As 1757p A4a
+    quote: '[Saappaiden] warret yhdesä cappaleesa leicatut'
+- vks_id: VKS_16023249821083878f86693f3b530120
+  tyyppi: V
+  hakusana: kappaleellinen
+  sanaluokka: a.
+- vks_id: VKS_8f92aae4f0e6a70fad11eb21a306fb10
+  tyyppi: V
+  hakusana: kappaleematon
+  sanaluokka: a.
+- vks_id: VKS_4a907f5f38e54c3e545f2f28edd85720
+  tyyppi: V
+  hakusana: kappaleettomasti
+  sanaluokka: adv.
+- vks_id: VKS_0003664d4d723c8b3d472610fe3277b5
+  tyyppi: V
+  hakusana: kappaleh
+  sanaluokka: s.
+- vks_id: VKS_021a1309d84920b58b092375b3d852b6
+  tyyppi: H
+  hakusana: kappalekalu
+  sanaluokka: s.
+  headword: kappale
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757c 6
+    quote: Hahdenhaldiain ja Peränpitäjäin pitä, Cappale-Caluja edesandaisa, jocaitzen cappaleen – – yynnä
+      Merckirullan cansa, ylösandaman
+- vks_id: VKS_3ae5d076cc4513c14178bffd0f3553aa
+  tyyppi: H
+  hakusana: kappaleluku
+  sanaluokka: s.
+  headword: kappale
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757m B3a
+    quote: '[Sotilaan vaatetuksesta:] cosca ei nijsä samoisa ole mitäkän muistuttamista, eikä Kyynnärä-
+      eli cappale-lugun, eli hinnan ja hywyden puolesta'
+  - source: As 1757p B4b
+    quote: Monderingin ja muut persedelit – – owat myös täydellisesti cappale-lugun puolesta Compagnian
+      päälle ulosjaetut
+- vks_id: VKS_feee0396be461ac4bbccecff8044c742
+  tyyppi: V
+  hakusana: kappales
+  sanaluokka: s.
+- vks_id: VKS_2e9f595ba26abfeae3415d2c3d6a9752
+  tyyppi: V
+  hakusana: kappalet
+  sanaluokka: s.
+- vks_id: VKS_f7977bcb8bdf003f416337080b77e055
+  tyyppi: H
+  hakusana: kappalettain
+  sanaluokka: adv.
+  headword: kappalettain
+  pos: ''
+  glosses: []
+  citations:
+  - source: Wirz 1764 A3a
+    quote: luomisesa se [Jumalan laki] jo ihmisen sydämmeheen istutettin, mutta sen jälken kappalettain
+      kerrottin
+  - source: As 1766i A2a
+    quote: Cuiwattu Cala eli Capa taita myös cappalittain myytä
+- vks_id: VKS_ebc4c74fa49e27f91d4c185bfdf55cb8
+  tyyppi: H
+  hakusana: kappalettaisin
+  sanaluokka: adv.
+  headword: kappalettaisin
+  pos: ''
+  glosses: []
+  citations:
+  - source: STS 1776 32
+    quote: yxittäisin eli kappalettaisin ne [kirjat] maxawat 3. Talaria
+asiakas: []
+käyttäjä:
+- vks_id: VKS_3282c7156f40e5895310d05a8eca12d9
+  tyyppi: H
+  hakusana: käyttäjä
+  sanaluokka: s.
+  headword: käyttäjä
+  pos: s.
+  glosses: []
+  citations: []
+salasana: []
+tieto: []
+tietue: []
+luettelo: []
+luokka:
+- vks_id: VKS_5f2a9735bb64a9db82bcf20f55e1d5fd
+  tyyppi: H
+  hakusana: luokka
+  sanaluokka: s.
+  headword: luokka
+  pos: ''
+  glosses: []
+  citations:
+  - source: Menn 1699 A5a
+    quote: Ranget teke pahoist Puista Aisat paicka Poluxilläns, Luockans kijnni niwo Wyölläns
+  - source: Flor 1702 D3b
+    quote: Tuomi wahwa wandeixi (astiain witzaxi) wahder warsan wembelexi (luocaxi)
+  - source: Alm 1766 B6a
+    quote: '[Tuomi] on aiwan soweljas wandeixi ja Luokixi'
+  - source: Gan 1783 35
+    quote: (1) Hewonen, (2) reki – – (5) aisat, (6) luokka, (7) harjus
+- vks_id: VKS_d1051830dd20e6fd295dcfdf7fdc0e41
+  tyyppi: H
+  hakusana: luokka
+  sanaluokka: s.
+  headword: luokka
+  pos: ''
+  glosses: []
+  citations:
+  - source: AHF 1769 204
+    quote: Caicki Schoulun alle luvettavat lapset taitan jaetta vitehen luockaan eli läxyhyn. Se ensim
+  - source: AHF 1769 206
+    quote: nijn taita joca lapsen edustus olla merkitty hänen omasa (otollisesa) luokasa eli läxysäns
+  - source: Polv 1700 1
+    quote: Laiscain luocast – – suista idzens
+  - source: Varia 1759 409
+    quote: owat wielä ne tähän yhteen ja samaan warcain luocaan luettawat, jotca – – spelamisella, pyytäwät
+      tygöns wetä lähimmäisens raha
+  - source: AAchr 1761b 28
+    quote: Engelitten jouckoon Ja wanhurscain parijn sinn' Autuitten luockaan
+  - source: Elgf 1763 93
+    quote: Ensimmäinen Luokka. Mahdottomista Ehtollisen wieraista
+lista:
+- vks_id: VKS_8ec45935fe54058d31d683f74490cd28
+  tyyppi: H
+  hakusana: lista
+  sanaluokka: s.
+  headword: lista
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1695b C1a
+    quote: Nijden jotca tahtowat waatia cuulutuxia Rijtawelildäns, pitä – – edesandaman yhden Listan,
+      josa caicki Custanoxet kirjoitettut owat
+  - source: As 1710b 5
+    quote: '[Ruotumestari antaa] yhden selkiän Listan: caickein nijden päälle, jotca – – pois cuollet
+      owat'
+  - source: As 1723c C1b
+    quote: annetaan Lista eli ylöskirjoitus Säätyyn nijstä uloswalituista
+  - source: AAchr 1756a 1:79
+    quote: tapetuist ei ol' wiel wissi lista
+  - source: Liz 1766 72
+    quote: '[Kokouksessa] pidetty muisto kirjoitus ja lista näyttä, että paljo enämbi osa langesi Norrin
+      kuin Pijmmäisen puolelle'
+  - source: As 1769a 92
+    quote: '[Muistio] Justitiae-Diwisionin edeswetämisen listain päälle'
+- vks_id: VKS_37cf702c3f9f4f8cdf530a1d276ad8dc
+  tyyppi: V
+  hakusana: lista
+  sanaluokka: s.
+- vks_id: VKS_9f545a858f997aaa713725e8db20ee0f
+  tyyppi: H
+  hakusana: listakko
+  sanaluokka: s.
+  headword: listakko
+  pos: s.
+  glosses: []
+  citations: []
+uusinta: []
+uusia: []
+myöhässä:
+- vks_id: VKS_bc624f52f24695784ffb8c1b011c88a6
+  tyyppi: H
+  hakusana: myöhä
+  sanaluokka: a.
+  headword: myöhä
+  pos: a.
+  glosses: []
+  citations:
+  - source: WK 1701 205:10
+    quote: )
+  - source: Hemm 1605 F7a
+    quote: myödhäx [!]
+  - source: Dent 1732 46
+    quote: Myöhäxi tahto tulla tämän Elämän perästä huuta Armoa
+  - source: As 1769a 44
+    quote: jollei myöhemmät Säättämiset olis osottanet sen luulon olewan juurtunen, että Cuningan läsnäoleminen
+      Neuwo-Cammarisa oli wähemmin tarpellinen
+  - source: As 1769c 1
+    quote: senkaltaiset orjat sitte heidän aiwan myöhäsä katumuxesansa saawat kuulla, nämät [tuomitsevat]
+      sanat
+  - source: Alm 1781 B2b
+    quote: annetaan [heinän] olla coskemata myöhään Syxyyn
+- vks_id: VKS_94bd7d4954af222ea49f9c6183da39cc
+  tyyppi: V
+  hakusana: myöhä
+  sanaluokka: adv.
+- vks_id: VKS_a7b5d9444be37526ea7129ed1853be51
+  tyyppi: V
+  hakusana: myöhä
+  sanaluokka: konj.
+- vks_id: VKS_d922b1c33e5a3cee3e0eb1cecc1e08d3
+  tyyppi: H
+  hakusana: myöhäinen
+  sanaluokka: a.
+  headword: myöhä|inen, -nen
+  pos: a.
+  glosses: []
+  citations:
+  - source: Flor 1702 B3a
+    quote: Hiljainen (myöhäinen) Herrain meno
+  - source: Alm 1763 B2b
+    quote: se on jo silloin hiljanen eli myöhänen, että toimitta parannusta sitä [juurimatojen aiheuttamaa
+      vahinkoa] wastaan
+  - source: As 1771r 27
+    quote: Se olis meille sitä enämmin raskas alkaa sotaa, kuin se jo wuodesta on myöhäinen, ja me kokonans
+      ilman lijtto kumpaneita
+  - source: Alm 1794 B4b
+    quote: Wahingoitetaanko myös nijtut aikaisen [karjan] syöttämisen kautta kewäällä ja myöhäisen syxyllä
+  - source: Varia 1802 38
+    quote: jos sade ilma on wiiwyttänyt polttamisen myöhäisemmäxi, niin wielä Elo kuusakin, kylwetän siihen
+      poldettuun suohon juurehista
+  - source: Gadd 1768 16
+    quote: Fänkåli on myöhäisembi, ja anda sjemenensä wasta toisena wuonna
+- vks_id: VKS_a422bf57bd4140d0ef212ef81dfb41bf
+  tyyppi: H
+  hakusana: myöhäiseltä
+  sanaluokka: adv.
+  headword: myöhäiseltä
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_8f9c1f3b91ea3a18457ccdf6027baa8b
+  tyyppi: H
+  hakusana: myöhäisesti
+  sanaluokka: adv.
+  headword: myöhäise|sti, -stä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1747o A2b
+    quote: '[Maaomaisuutta verottavien hallitsijoiden] esimerckiä me täsä asiasa aiwan myöhäisest seuramme'
+  - source: As 1757o D3a
+    quote: wapaus-wuodet pian eli myöhäsemin loppuwat
+  - source: Liz 1780 241
+    quote: '[Moni sairaus] monikahdat heikommista, pikaisemmin, ja wahvimmista myöhäisemmästi saatta tuonelaisten
+      parvehen kaimattavaxi'
+  - source: Lag 1782 97
+    quote: Silloin he äsken hawaitsit kuinga häjysti he olit itsens pettänet, waan ylön myöhäisesti
+- vks_id: VKS_939811ace577b87b01154d1f372774e3
+  tyyppi: V
+  hakusana: myöhäisestä
+  sanaluokka: adv.
+- vks_id: VKS_04d928a82f7cc4b31408c15f087d5553
+  tyyppi: H
+  hakusana: myöhäksyä
+  sanaluokka: v.
+  headword: myöhäksyä
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_93f62ede6cb750bce2e412429218c5ce
+  tyyppi: V
+  hakusana: myöhämmin
+  sanaluokka: adv.
+- vks_id: VKS_a318e2794d7612a7a0ad6d38e2e6515a
+  tyyppi: V
+  hakusana: myöhän
+  sanaluokka: adv.
+- vks_id: VKS_9a48d8937224bb345c36d7a7c087294b
+  tyyppi: V
+  hakusana: myöhänen
+  sanaluokka: a.
+- vks_id: VKS_dee368dc5ed27f14a2adf4a8ca9b4b93
+  tyyppi: V
+  hakusana: myöhäsemin
+  sanaluokka: adv.
+- vks_id: VKS_c01ce0d99f7ad2a3847c118c5752d894
+  tyyppi: H
+  hakusana: myöhästi
+  sanaluokka: adv.
+  headword: myöhästi
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1684a A2b
+    quote: Nyt tule Foudi elikä hänen palwelians hillian ja myöhäst sencaldaisin Cocouxin nijn että Cansa
+      händ odotta
+- vks_id: VKS_28e03db44de0e521521ac6e8f019561c
+  tyyppi: H
+  hakusana: myöhästyä
+  sanaluokka: v.
+  headword: myöhästyä
+  pos: v.
+  glosses: []
+  citations:
+  - source: JAFro 1791 26
+    quote: '[Hallaa estävästä sateesta] ihastuwat pohjaisen maan asuwaiset heidän pelwosansa, koska wuoden
+      tuloxet rupiawat myöhästymän'
+- vks_id: VKS_a6e29c88a918f2ef8918b2abbe14ce69
+  tyyppi: V
+  hakusana: myöhästä
+  sanaluokka: adv.
+- vks_id: VKS_8b1ca81830adeefe2541e1b20c9f82be
+  tyyppi: H
+  hakusana: myöhäsyksy
+  sanaluokka: s.
+  headword: myöhä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Laur 1773 9
+    quote: '[Perunoiden] annetaan maasa kaswosansa maata myöhä syxyyn'
+  - source: Alm 1779 B2a
+    quote: Eläimiä lasketaan ennen aicoja sisällen kewäillä ja myöhä-syxyillä
+- vks_id: VKS_4478df4abb68e0caca5d5a41587384ba
+  tyyppi: H
+  hakusana: myöhään
+  sanaluokka: adv.
+  headword: myöhään
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 221
+    quote: myöhän tehty peldo, hamppu etc.
+  - source: Petraeus 1649 B8b
+    quote: hiljan, sero, myöhän, idem
+  - source: Martin 1689 60
+    quote: Hiljan, myöhän, sent
+  - source: Moll 1749 22
+    quote: Ikäs ilda ilmahasa Myöhön meitä cohdatcohon
+  - source: Alm 1758 B7b
+    quote: Syxyllä, ja kewäillä [posti tulee] Biörneborin wirran tähden myöhemmin, cuin tawallinen on
+  - source: Alm 1750 B7a
+    quote: myöhem
+eräpäivä:
+- vks_id: VKS_a56f07feca73830dcb988367fe9e020f
+  tyyppi: H
+  hakusana: päivä
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Tss 5:8
+  - Pt 2:12
+  - Ms 20:10
+  - Ms 18:14
+  - Kor 1:8
+  - rek. C8a
+  - rek. C2b
+  - Pt 3:3
+  citations:
+  - source: JlisP 264
+    quote: päivä nousee, paistaa, laskee
+  - source: JlisK 145
+    quote: Tidsord – –
+  - source: Ps 121:6
+    quote: )
+  - source: Martti 145
+    quote: '[Jos jotkut] reuäiseuätt hänen [tappajan] wlos fangiuxest yöllä taicka päiuällä kuningan Raudhoist'
+  - source: WK 1701 144:6
+    quote: )
+  - source: Hemm 1605 M4b
+    quote: Päeväll
+- vks_id: VKS_32a60b8343b8d4098c984818d7c0355d
+  tyyppi: H
+  hakusana: päiväaskar
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Tamm 1688 511
+    quote: Olengo minä sen ja sen (ensimäisen Päiwä ascareni) caikella wireydellä ja Ahkerudella toimittanut
+- vks_id: VKS_a191bc909fac588b0cd2a9c6bc81d5e2
+  tyyppi: H
+  hakusana: päivähuove
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_1cd624ce3478872a48bf5232ff1fedb6
+  tyyppi: V
+  hakusana: päivähuovet
+  sanaluokka: s.
+- vks_id: VKS_a4a1c0f2875d2150c2afbe872707b486
+  tyyppi: H
+  hakusana: päiväinen
+  sanaluokka: a., s.
+  headword: päiväinen
+  pos: a.
+  glosses: []
+  citations:
+  - source: VT 1933
+    quote: käsky, joka vakuutti veisaajille heidän jokapäiväiset tarpeensa,
+  - source: VT 1992
+    quote: säädöksen, joka määräsi laulajien päivittäiset vuorot
+  - source: Björk 1801a 117
+    quote: olemma me Jesuxesa walitut yhdexi eläwäxi seurakunnaxi, joka päiwäisesä Evangeliumisa kutzutan
+      taiwan waldakunnaxi ja wiinamäexi
+  - source: Björk 1801a 135
+    quote: Se sokia mies, josta päiwäisesä Evangeliumisa puhutan, tunsi hänen sokeudensa
+  - source: LPet 1644b F2a
+    quote: Ehto rucouxet parandacon päiwäiset synnin tegot
+  - source: STS 1776 108
+    quote: '[Sateen enteitä:] Kuin onki-madot päiwäiseen aikaan maasta koolta hairawat eli nousewat'
+- vks_id: VKS_7a1d8520641a287262e836a0e8b40399
+  tyyppi: V
+  hakusana: päiväisesti
+  sanaluokka: adv.
+- vks_id: VKS_96e29fb74f89e27e7c551beb6da0fc0e
+  tyyppi: H
+  hakusana: päiväkausi
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Lju 1601 79
+    quote: otta mies toisen miehen äkehen – – ia äiestä päiuä caudhen
+  - source: Martti 120
+    quote: päiwän;
+  - source: Alm 1762 B1b
+    quote: näitä halastuita juuria on juuri hywin keitetty Päiwäcausi
+  - source: Alm 1772 B7a
+    quote: aiwan harwoin saapi [edeltävä ohje] jotacuta päiwäcautta ajatutta, cosca [pellavan] lijotusta
+      pitää lopetettaman
+  - source: Gan 1789 10
+    quote: Päiwä kauden pääsky lensi Häpeheldä hännän päähän
+- vks_id: VKS_48ba1ca6bc385d356b983ddfb51d2eee
+  tyyppi: H
+  hakusana: päiväkirja
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752l 3b
+    quote: Mitä tulee itze muotoon – – Päiwäkirjan pitämisesä stämpelöitzemisen ylitze
+  - source: As 1762f A3a
+    quote: Jos Hållimies on häpemätöin sanoisa matcustawaista wastaan – – nijn kirjoittacoon se matcustawainen
+      sen Päiwäkirjaan
+  - source: As 1762l 4
+    quote: pitä Directeurin welwollisuden oleman, Meidän Käskyläisillemme joca wuosi lähettää lyhykäisen
+      Diariumin eli päiwäkirjan hänen istuttamisin tulewista toimituxistansa, ja cuinga hän on täsä welwollisude
+  - source: As 1766d A3a
+    quote: pitä tästälähin kaikisa Maan-Tulleisa löytymän yxi – – Maan-Tullin Pää-Contoirilda seilattu
+      Annotationin Journal – – jotka Päiwäkirjat joka Kuusa pitä lähetettämän Maan-Tulli-Contoirihin
+  - source: As 1768h 4a
+    quote: Tulli Palweliain pitä – – erinäiseen päiwäkirjaan Alphabetin jälken ylöskirjoittaman matcustawaisten
+      nimet ja cotopaicat
+  - source: Laih 1768 16
+    quote: Euran Emä-kirkon ja sen alla olewaisten Cappelein päiwä-kirjat, cuolluitten ylitze – – osottawat,
+      millä tawalla ne mainitut 52 sielua owat tääldä poiscutzutuxi tulleet
+- vks_id: VKS_fa711810369422906495bb391ab20e08
+  tyyppi: H
+  hakusana: päiväkukko
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 D7a
+    quote: Yö-cuckoi woitta päiwä-cucoin laulamas
+- vks_id: VKS_30a68145e3366749b9f543ebbdf900bb
+  tyyppi: V
+  hakusana: päiväkukkoi
+  sanaluokka: s.
+- vks_id: VKS_b4a5d5d326288450efb3028e0aea59f7
+  tyyppi: V
+  hakusana: päiväkunnainen
+  sanaluokka: s.
+- vks_id: VKS_277a9f9d6117b686fa6f0447fd0232d7
+  tyyppi: H
+  hakusana: päiväkunnittain
+  sanaluokka: adv.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_ca12d9096442a4d4a1acae22d6b53c47
+  tyyppi: H
+  hakusana: päiväkunta
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 30:36
+  - Ms 17:1
+  - Ms 11:31
+  - Kn 19 reun.
+  - Kn 19 summ.
+  citations:
+  - source: VT 1992
+    quote: laidasta laitaan kolme päivänmatkaa
+  - source: Sor 1625 440
+    quote: Capernaumista oli sijhen saman Nain Caupungin yhden päiwäcunnan matka
+  - source: VT 1992
+    quote: siirsi tämän [vuohi- ja lammas]lauman kolmen päivämatkan päähän
+  - source: VT 1992
+    quote: siirtyi pysähdyspaikasta toiseen
+  - source: VT 1992
+    quote: tänään
+  - source: Flor 1702 D6a
+    quote: Wuo tiesi calan elämän; tuuli linnun päiwä cunnat
+- vks_id: VKS_a73cd089ff81925874a4f77b61333bc6
+  tyyppi: H
+  hakusana: päiväkuntainen
+  sanaluokka: a., s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: CCar 1628 H3b
+    quote: Palvelioiten, Palcapijcain, Päiväcunnaisten ia Tömiesten Oppi
+  - source: Tamm 1688 243
+    quote: Taiwasa on meillä Isänmaa, Mailmasa wierasten Maja; älä nijn suostu tähän päiwäcundaiseen Majaan,
+      ettäs tulet poiskäätyxi Taiwallisen Isänmaan Halusta
+- vks_id: VKS_2b0be888cb841ae7e3fbab28b7ef4dd2
+  tyyppi: V
+  hakusana: päivälinen
+  sanaluokka: s., a.
+- vks_id: VKS_e585d98b57d707cb597a6cc2ad8dfd54
+  tyyppi: H
+  hakusana: päivällinen
+  sanaluokka: s., a.
+  headword: päivällinen
+  pos: ''
+  glosses:
+  - Ms 43:25
+  citations:
+  - source: Lju 1609 159
+    quote: Lapsen oluet mahta pidhetä yhdelle atrialle eli päiuälliselle
+  - source: Koll 1648 278
+    quote: yxi – – päewallisen aica
+  - source: Varia 1644 K1a
+    quote: Ongo aica päiwällist pitä
+  - source: Varia 1644 K7a
+    quote: Cusas eilen olit – – Cohta jälken päiwällisen
+  - source: Flor 1702 D1b
+    quote: '[Köyhällä on] murhe murkinasta, poru päiwälisest, itcu illalisest'
+  - source: Wirz 1778 48
+    quote: että päiwällisen aika on lähestynyt, niin käykäm me ensin ruaalle
+- vks_id: VKS_a53ef2e7a7280a94405c0013e691743c
+  tyyppi: H
+  hakusana: päivällisesti
+  sanaluokka: adv.
+  headword: päivällisesti
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1804e A2b
+    quote: Tapauxisa, että Julkinen työmjes tainkaltaisten töidän edästä ansaitis suurembata päiwän-palckaa
+      kuin tawallinen on – – ulosmäärätään kuinga paljon hän päiwällisesti saapi nautita, jota ynnä sen
+      tawal
+- vks_id: VKS_953189cde0ab778ef69260167d422c2b
+  tyyppi: H
+  hakusana: päivällistää
+  sanaluokka: v.
+  headword: päivällistää
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_e2e424e4cc9b93a8f242cc2407275ac8
+  tyyppi: H
+  hakusana: päiväluku
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 14:34
+  - eli wähimmäxikin 12 wuorocautta tarwitaan liotta pellawia cohti lämbymäsä järwiwedesä – – Yxi ymmärtäwäinen
+    huoneen-haldia otta cuitengin waarin weden lämbeydestä eli kylmydestä – – lisäten eli wäheten sen
+    jälkeen päiwä-lugun
+  citations:
+  - source: Forseen 1738 376
+    quote: uloswedetän lyhykäisesti sisällepito, nijstä kirjallisista syistä ja todistuxeista, cuin he
+      heidän sisällepanoins siwusa edestuonet owat, jocainen heidän wuosi ja päiwä luguns jälken
+  - source: RWL 1759 282
+    quote: ','
+  - source: RWL 1808 305
+    quote: päiwä-lucuns;
+  - source: Alm 1749 B3b
+    quote: 14 eli wähimmäxikin 12 wuorocautta tarwitaan liotta pellawia cohti lämbymäsä järwiwedesä – –
+      Yxi ymmärtäwäinen huoneen-haldia otta cuitengin waarin weden lämbeydestä eli kylmydestä – – lisäten
+      eli wäh
+  - source: As 1798c 10
+    quote: taitawat kaikki nämät lijat päiwätyöt waihetetuxi tulla muitten tekoin kanssa, Herran Kartanon
+      tarwetten jälkeen, ainoastansa, ettei päiwäluku tule lisätyxi eli wähetyxi
+  - source: Ika 1659 185
+    quote: '[Jeesus haudattiin] Ehtolla samana Päiwänä cuin hän ristinaulittijn, joca meidän päiwä lukum
+      jälkeen lange Pitkän Periandain päälle'
+- vks_id: VKS_fa7a8b2624c09e9fb1c39265c9671301
+  tyyppi: V
+  hakusana: päivämakso
+  sanaluokka: s.
+- vks_id: VKS_10a6c0aad326304b62564a1e5ead147f
+  tyyppi: H
+  hakusana: päivämaksu
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752j A3a
+    quote: '[Valvojan tulee] totutta samat miehet ensisti alusa krouwembaan, ja sitte tarckambaan työhön,
+      sen päiwä-palcan eli maxon edestä, cuin muutkin saman työn edestä saawat'
+- vks_id: VKS_3ecf8a1c3b76f770ae500ffa64335700
+  tyyppi: H
+  hakusana: päivämatka
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1689b A1b
+    quote: muutamain Päiwän matcain jälken [keisarin joukot] perindö Wihollisen siellä löytä osaisit
+- vks_id: VKS_07473c965087069cb7305a3bc8e75ff2
+  tyyppi: H
+  hakusana: päivämies
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 19:13
+  - Ms 22 summ.
+  citations:
+  - source: Raj 1654b K1b
+    quote: cosca jocu teke lijton päiwä miehen cansa andaxens päiwä palcan työstäns nijn se saa sen cuin
+      määräxi tehty on
+  - source: Raum 1674 84
+    quote: puhun minä myös Wircamiehistä, Työmiehistä ja Päiwämiehistä, jotca – – [ovat] laiscat ja uscottomat
+      heidän Töisäns
+  - source: As 1723a C1b
+    quote: Päiwämiehet ja palkawäki, nijn myös Palcolliset ilman syytä owat cor-corgottanet [!] palcans
+  - source: As 1723a C1b
+    quote: '[Ei] yxikän päiwämies eli Waimo persona, tästälähin päiwä työn edest – – pidä råhkeneman pyytä
+      päiwä penningixi, enämbät, cuin yhden puol äyrin hopia raha joca Dalderin hopia raha wastan, cuin
+      Drängi '
+  - source: As 1729d A3a
+    quote: jos Asetus Palckawäestä – – tulis muutetuxi, ja Päiwämiehen Palcka Cahdexia [!] äyörin [!]
+      hopia raha wähätyxi
+  - source: As 1739e B1b
+    quote: Calanpyytäjäin, Päiwämiestein ja muittein Caupungein apumiestein – – tykönä – – [ei] mahda
+      enämmin heidän caswanneista lapsistans cotona olla wanhembains tykönä, cuin he codons ylöspitämisexi
+      ja ascar
+- vks_id: VKS_ee5b65b85c58210eebb2e8b6e119d900
+  tyyppi: V
+  hakusana: päivänen
+  sanaluokka: a.
+- vks_id: VKS_2ee88cd32cc397761f160ab42c6c986d
+  tyyppi: H
+  hakusana: päivänkakkara
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: JHaart 1765 Bb6a
+    quote: Hwitsippa. Anemone, nemorosa. Paiwan cackara [!], Wuohen silmä
+  - source: SKVR 1700-luv. lopulla XII
+    quote: '1'
+- vks_id: VKS_961294a149c977fa7a4622caa913dfd1
+  tyyppi: H
+  hakusana: päivänkarvallinen
+  sanaluokka: a.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_78ab7b6d4b44e947d5d87a8c9b10b637
+  tyyppi: V
+  hakusana: päivänkirja
+  sanaluokka: s.
+- vks_id: VKS_6db4cef79dfba81eff2ee03d2b0b43fc
+  tyyppi: H
+  hakusana: päivänkirppu
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_952941857cb1fda2ad40d08e3c14f66c
+  tyyppi: H
+  hakusana: päivänkoi
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 119
+    quote: ensin cointähti itzens osotta; sitte päiwän coi eli coitto
+- vks_id: VKS_84fddaaffeab094b09f28579e894a45b
+  tyyppi: H
+  hakusana: päivänkoite
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hemm 1605 M4b
+    quote: Päevän coittes,
+  - source: WK 1701 144:4
+    quote: Päiwän coittais
+  - source: Finno 1583 G2a
+    quote: O Jesu Christe – – ioca päiuän koittes Pilatuxen etehen talutettin
+  - source: As 1704 A2b
+    quote: Cosca nyt Hänen Cuningalinen Maij:tins sittecuin hän 6. Peniculma kijrust oli Marchinut, päiwän
+      coittesa, wastan caickein luulo, joutui Poltouskin Caupungin eteen
+- vks_id: VKS_e427a28c33f5f3065f33c1cce4066366
+  tyyppi: H
+  hakusana: päivänkoittama
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses:
+  - Sm 17:22
+  citations: []
+- vks_id: VKS_246607f063bd4368959b9b8edc499188
+  tyyppi: H
+  hakusana: päivänkoitto
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 119
+    quote: '[Kun] Auringo ylöskäypi, nijn ensin cointähti itzens osotta; sitte päiwän coi eli coitto'
+  - source: SW 1790 2:13
+    quote: Maan ääriin ast' ehk' pyrkisin, Jost' alkaa päiwän koitto, Jost' aamurusko walistaa
+- vks_id: VKS_cff57c815a7f9727cac47f0b4cefbfb0
+  tyyppi: H
+  hakusana: päivänlaskema
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses:
+  - päiuän laskemusta;
+  citations:
+  - source: Lju 1609 210
+    quote: Caicken sen tauaran ionga mies ia lupa cohta maxa ia eij laina sijnä tapahdu – – se sama pitä
+      iällens domittama
+  - source: Koll 1648 370
+    quote: päewän laskemata
+  - source: Koll 1648 370
+    quote: duomittacoon hänen neljäntoistakymmenen päewän perähän, ennen päewän laskemata, se welca ulwos
+      andaman
+  - source: Lju 1609 210
+    quote: enne
+  - source: Arndt 1732 171
+    quote: '[Jumalan rakkaus] on loppumatoin, corkiambi Taiwasta – – pidembi päiwän nousun ja laskeman
+      wäliä'
+  - source: Keksi 1677 5
+    quote: '[Tulva] Aitan oikiaan ojensi, Päin päiwän laskemalda, käänsi päin päiwän nousualle'
+- vks_id: VKS_e58789e55aa28c93d4e72ca2ad827bf4
+  tyyppi: H
+  hakusana: päivänlasku
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_bbe383e888f6e7401f9d2067b19243f7
+  tyyppi: V
+  hakusana: päivänmatka
+  sanaluokka: s.
+- vks_id: VKS_08a5e37b3edba3d2399f748db66259ac
+  tyyppi: H
+  hakusana: päivänmäärä
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Forseen 1738 23
+    quote: (
+  - source: RWL 1759 20
+    quote: ','
+  - source: RWL 1808 20
+    quote: )
+- vks_id: VKS_dad08836dc36f505ecc777ec32144d18
+  tyyppi: H
+  hakusana: päivännousu
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Arndt 1732 171
+    quote: '[Jumalan rakkaus] on loppumatoin, corkiambi Taiwasta – – pidembi päiwän nousun ja laskeman
+      wäliä'
+- vks_id: VKS_2cf14e0385fffad3b5a5293d373962d5
+  tyyppi: H
+  hakusana: päivännousualle
+  sanaluokka: adv.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Keksi 1677 5
+    quote: '[Tulva] Aitan oikiaan ojensi, Päin päiwän laskemalda, käänsi päin päiwän nousualle'
+- vks_id: VKS_3889fc17a6c2efdc3510a330bca9ee72
+  tyyppi: H
+  hakusana: päivänpaiste
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 264
+    quote: päivän-paiste
+  - source: Sor 1621 437
+    quote: Jos taas on caunis ilma ia päiwä paiste, nijn he sen taas wetäwät estexi, ettei he silloin
+      jouda mennä kirckon muilda asioilda, jotca heidän pitä toimittaman
+  - source: Sor 1621 960
+    quote: '[Savi] päiwän paistesta tule cowaxi, mutta Medenwaha, oliu ia mwt sencaltaiset, sijtä sulawat
+      ia pehmexi tulewat'
+  - source: Flor 1702 D3b
+    quote: Turkit tuulella hywät, pälsyt päiwäpaistella
+  - source: Alm 1705 A9a
+    quote: kirkas päiwän paist.
+  - source: Alm 1705 A9b
+    quote: päiw. paiste
+- vks_id: VKS_bafbea67942cbb254785f35db97ad65f
+  tyyppi: V
+  hakusana: päivänpaistet
+  sanaluokka: s.
+- vks_id: VKS_e85e04b7effb9f6612fbb99661a445ac
+  tyyppi: H
+  hakusana: päivänpalaus
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_86a6d2c1f6ed047f5bdca13567c67eb0
+  tyyppi: V
+  hakusana: päivänpalkka
+  sanaluokka: s.
+- vks_id: VKS_08037ce99e1311eb23f58b5e6f5b441b
+  tyyppi: V
+  hakusana: päivänpenninki
+  sanaluokka: s.
+- vks_id: VKS_898f5d5600396e57b0f525a6d365e284
+  tyyppi: H
+  hakusana: päivänpesä
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_52e7d6602a8e0de1f5ca2c389a091e9e
+  tyyppi: H
+  hakusana: päivänpimeys
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_8baa4bb04f6477d3ac06f743e55f79b7
+  tyyppi: H
+  hakusana: päivänrinne
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_719dbd046228310e730f8ad238e63460
+  tyyppi: H
+  hakusana: päivänrinta
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1750 A14b
+    quote: Maa-Päärynäin istuttamiseen aiwottu maa pitä oleman ylhäinen ja Etelän puolella eli Päiwän
+      rinnasa
+  - source: Alm 1766 B5b
+    quote: '[Pihlajantaimet] Menestywät parhajn warjosa, mutta kujwettuwat päiwän rinnasa'
+  - source: Gadd 1768 10
+    quote: Schorzonera kylwetään samanlaiseen maahan [kuin retiisit], waan tajembaan ja paremmin päiwän
+      rindaan
+  - source: Laur 1773 6
+    quote: Jos maankappale johon ne [perunat] istutetaan on etäläänpäin wierewä, eli päiwärinda, nijn
+      on se parembi
+- vks_id: VKS_e579180d4dd2d3dc3538278a492ed75d
+  tyyppi: H
+  hakusana: päivänseisominen
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1799 A16b
+    quote: '[Jos joka neljäs vuosi on karkausvuosi] Päiwäntasauxet ja Päiwän-Seisomiset ej tule sisällelangemaan
+      samoina Päiwinä, waan enämmin ja enämmin wetämään itsiäns takaperin'
+  - source: Alm 1799 B3a
+    quote: '[Caesar ja Sosigenes] asetit wuoden alun sjihen luultuun ja ej oikian Päiwän-Seisomiseen,
+      joka olis ollut enämmin luonnollinen'
+  - source: Alm 1799 B3a
+    quote: '[Juliaanisessa ajanlaskussa] oli Taiwaan Pää-Punktit, Päiwän-Seisomiset ja Päiwän-Tasauxet,
+      perustuxena'
+- vks_id: VKS_2b3d46e754b984be3324aa4a45dfdefc
+  tyyppi: H
+  hakusana: päivänsäde
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_98ef78db3db1454f55894b47513b5c03
+  tyyppi: H
+  hakusana: päiväntasaus
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses:
+  - päiwää jonakuna wuonna piti ulossuljettaman, njin että Päiwän-Tasaus jällenstuli sen 21:nen päiwän
+    päälle Maalis-Kuusa
+  citations:
+  - source: AAchr 1760a 26
+    quote: Päiwän Tasaus ulconaisis Ajan-tiedois on se, cosca Päiwät ja Yöt caxi kerta Wuodes joutuwat
+      yhden pituisixi
+  - source: Alm 1799 A16b
+    quote: '[Jos joka neljäs vuosi on karkausvuosi] Päiwäntasauxet ja Päiwän-Seisomiset ej tule sisällelangemaan
+      samoina Päiwinä, waan enämmin ja enämmin wetämään itsiäns takaperin'
+  - source: Alm 1799 B3a
+    quote: '[Juliaanisessa ajanlaskussa] oli Taiwaan Pää-Punktit, Päiwän-Seisomiset ja Päiwän-Tasauxet,
+      perustuxena'
+  - source: Alm 1799 B4a
+    quote: 10 päiwää jonakuna wuonna piti ulossuljettaman, njin että Päiwän-Tasaus jällenstuli sen 21:nen
+      päiwän päälle Maalis-Kuusa
+  - source: AAchr 1760a 26
+    quote: Sijnä hengellises Ajan-tiedos on myös caxi erinomaista Päiwän Tasausta ettei kellän tulis työllämbi
+      ja rascambi Päiwä pitkistymän, cuin sowelias olis
+  - source: AAchr 1760a 29
+    quote: owat myös Jumalan Lasten wälillä erinomaisemmatkin Päiwän Tasauxet sijnä, ettei he ainoastans
+      ruumillisesti mutta myös hengellisestickin candawat toinentoisens cuormaa
+- vks_id: VKS_59b34a85d56da608bf0a21ebdfc16b9e
+  tyyppi: H
+  hakusana: päiväntasauslinja
+  sanaluokka: s.
+  headword: päiväntasaus
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1799 A16a
+    quote: Wuoden pituus, eli Aika – – esimerkixi, sjitä kuin Auringon Wälipunkti oleskelee Päiwän-Tasaus-Liniasa
+      Kewäällä, sjihen asti että se jällenstulee sjihen tulewana Kewänä – – on tarkimbain waarinottamis
+- vks_id: VKS_f65633142e7a3f17504c06afcbde98b7
+  tyyppi: V
+  hakusana: päivänteko
+  sanaluokka: s.
+- vks_id: VKS_51b22c4a9ef577bac69659d6bff9e64e
+  tyyppi: H
+  hakusana: päiväntieto
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Gan 1783 14
+    quote: Kynsillinen wei päiwän tiedon pellon parannuxen päältä? Wast. Haukka wei kukon tunkiolta
+- vks_id: VKS_58197c6dba95f5eb87f31e852b970536
+  tyyppi: H
+  hakusana: päivänvalo
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1690c A2b
+    quote: nimitetyn Acciisin Palwelian pitä oleman Mylly Huonen tykönä Suwella nijncauwan cuin Päiwän
+      Walo on
+  - source: As 1691b A3b
+    quote: Älkän yxikän Mylläri rohietco wastanottaman jotakin Jauhottaxens muilla hetkillä Päiwäsä, kuin
+      Kellon 7. lyömästä Aamulla, 7. lyömän asti Ehtona; Mutta nijnä Wuoden aicona, cuin nijllä hetkillä
+      jo pim
+  - source: Weg 1747 60
+    quote: 'cosca Jesus Hengelläns on sydämmeen sian walmistanut ja tullut sijhen asuman, silloin wasta
+      caicki nämät [uskoon tulemisen elämykset] sielulle sisällisesti ikänäns cuin päiwän walosa itzens
+      asettawat '
+- vks_id: VKS_f44f24811c7b48b4c08619c16e2d5caa
+  tyyppi: V
+  hakusana: päiväpaiste
+  sanaluokka: s.
+- vks_id: VKS_b67ca3818d711dc12f56019995c7f5cd
+  tyyppi: V
+  hakusana: päiväpaistet
+  sanaluokka: s.
+- vks_id: VKS_ef1fb499162143f117076e5768f07d7a
+  tyyppi: H
+  hakusana: päiväpalkka
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Sor 1621 413
+    quote: )
+  - source: Hemm 1605 F5b
+    quote: Edhes tulid qvin hetken olid työs, Paidz luulons said täödhen päeväpalcan
+  - source: WK 1701 201:4
+    quote: päiwäpalcan
+  - source: Raj 1654b K1b
+    quote: cosca jocu teke lijton päiwä miehen cansa andaxens päiwä palcan työstäns nijn se saa sen cuin
+      määräxi tehty on
+  - source: Tamm 1688 137
+    quote: Päiwäpalcan ajattelemus huojendacon päiwän Työt
+  - source: As 1742h B3b
+    quote: olcon Kylän-Wanhimmalle ja Kylänmiehillä walda, palcata sen wastahacoisen edestä työmiehiä,
+      ja sitte Päiwä palcan ynnä sackoin canssa häneltä ulos waatia
+- vks_id: VKS_12ecc593b672bf8afa796f354eec88e8
+  tyyppi: H
+  hakusana: päiväpenninki
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hemm 1605 F5b
+    quote: Täys päevä penning culleng laske
+  - source: WK 1701 201:3
+    quote: päiwä penning
+  - source: Hemm 1605 F5b
+    quote: Edks määrän päevä penningist cansan
+  - source: WK 1701 201:5
+    quote: päiwän penningist
+  - source: Sor 1621 401
+    quote: 'Päiwäpenningi täsä [vertauksessa] eij merkitze ansaittua palcka: Mutta armon palcka, joca
+      armosta annetan eij työn tähden, mutta lupauxen tähden'
+  - source: As 1723a C1b
+    quote: '[Ei] yxikän päiwämies eli Waimo persona, tästälähin päiwä työn edest – – pidä råhkeneman pyytä
+      päiwä penningixi, enämbät, cuin yhden puol äyrin hopia raha joca Dalderin hopia raha wastan, cuin
+      Drängi '
+- vks_id: VKS_5a4c0b8b810a4836c4f34dde9049288c
+  tyyppi: H
+  hakusana: päiväraha
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1739e C2a
+    quote: Ei yxikän Päiwämies, olis se Mies eli Waimon puoli, mahda tästä lähin hänen Päiwätyöns edestä
+      – – waatia corkiamba päiwä rahaa, cuin cungin maan Taxa sisälläns pitä
+  - source: As 1757o B3b
+    quote: ne joilla on päiwäraha Cuusitoistakymmendä äyriä ja enämbi, maxawat yhden Talarin
+  - source: Polon 1797 64
+    quote: Sotamiesten päiwä-rahan ja palkan ulosjakamisen kanssa, menetetään endisen tawallisuuden jälkeen
+  - source: Polon 1797 106
+    quote: '[Upseeri] palkitkoon omaisuudestansa sen wahingon, kuin joku siitä joukosta matkaan saattaa,
+      ja ottakoon sitten palkkion sen edestä, wiallisen päiwä- eli ruoka-rahasta'
+- vks_id: VKS_03c7cad23d3af77770c8b24133cf70bd
+  tyyppi: V
+  hakusana: päivärinta
+  sanaluokka: s.
+- vks_id: VKS_0fe1a964dda73152c760940dadd0ec02
+  tyyppi: V
+  hakusana: päivästi
+  sanaluokka: adv.
+- vks_id: VKS_70152882ac566187cb7a88194368dd84
+  tyyppi: V
+  hakusana: päivästää
+  sanaluokka: v.
+- vks_id: VKS_5b5ffdfe4621b4df9bef32ea336a0aed
+  tyyppi: H
+  hakusana: päiväteko
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1684b A3b
+    quote: Ei yxikän pidä myös Talonpoica rasittaman kyyteilla ja ajamisilla ylitze heidän oikia ja Crunun
+      maan kirjasa nimitettyä päiwätecoa
+  - source: As 1684b A3b
+    quote: tahto wero Talonpoica helpotta händäns sijtä waiwasta, ja sopia Officerin canssa ja täyttä
+      päiwän tegon rahalla, nijn hänen pitä se nijn corkiasti lunastaman cuin yxi päiwä Työ taita maxaa
+  - source: As 1684b B4b
+    quote: Kyydeillä ja ajoilla ei pidä myös jocu Officerari rasittaman hänen Wircans puolest suotua Talonpoicaans,
+      ylitze heidän oikia ja Crunun Maan Kirjas nimitettyä Päiwätekoo
+  - source: As 1684b B4b
+    quote: Crunun Talonpoica ei pidä waadittaman corkiammast maxaman Päiwätecoo cuin colmella Markalla
+      Cupari Rahalla
+- vks_id: VKS_0cb2c8134fee6057956409babbf71a73
+  tyyppi: H
+  hakusana: päivätraktamentti
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757m B4a
+    quote: ettei Officerari ja ne hänen canssansa commenderatut rahan puutoxen tähden, että persedeleitä
+      sisällelunastaa, mahda tulla macamaan Cruunulle aiwan rascaaxi rasituxexi päiwä tractamenttein tähden
+  - source: As 1762ä B2a
+    quote: jos muita jaloja miehiä cutzutaan, olcoon Rijta-miehet welcapäät heidän Päiwä-tractamentinsä
+      eli rawindonsa ja Macta-rahansa [!] maxamaan, Deputation coettelemuxen jälkeen
+  - source: As 1767a 3a
+    quote: Rijtaweljet olkon welkapäät maxaman Compromissariuxille Kydin ja Päiwä-Tractamendin sowitetun
+      itzekungin säädyn ja arwon jälken
+  - source: As 1769a 112
+    quote: Electorit ylitze heidän oikeuttans ja ilman Porwarein suostumusta, owat määränet Pormästar
+      Hagertille 10 Dahl. Hopia-Raha päiwä-tractamentixi
+  - source: As 1803d 10
+    quote: ne Expeditionin-Taxasa ja muisa Asetuxisa määrätyt – – Matka- ja Päiwä-traktamentit
+- vks_id: VKS_aa8e506266f4b1d8740f3e724946fa53
+  tyyppi: H
+  hakusana: päivätyö
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 5:14
+  citations:
+  - source: As 1584 1
+    quote: '[Kestikievarinpitäjille annetaan vapaus] kaikist vlos tegoist – – Samalmoto Gärtist, Porleist,
+      Aioist, päiwätöild, vloskiriotuxist ia muusta pienist auwyst'
+  - source: As 1593 1
+    quote: crunun wero, skytyjoxot, päiwätööt, aiot ia muut vlgosteghot
+  - source: Lju 1601 59
+    quote: Taita isännän palkolliset sairasna mata, ia häne
+  - source: Koll 1648 100
+    quote: päewätöistä
+  - source: Koll 1648 438
+    quote: Rohkene jocu useamman, colme päewä työtä mahan langetta, Nijn täyttäkään päewä työnsä, ja päälisexi
+      colmet marca
+  - source: As 1665c A4a
+    quote: '[Kuparirahan] iälkin myös caicki maan calut, palka ia päiwä työt, nin hywin cuin cauppa miesten
+      calut owat arwatud'
+- vks_id: VKS_077de334a44ff2d3e5eed9e1d1544176
+  tyyppi: H
+  hakusana: päivätyölippu
+  sanaluokka: s.
+  headword: päivätyö
+  pos: ''
+  glosses: []
+  citations:
+  - source: AHF 1789 266
+    quote: pitä ne kylän upserit, jotka wahtipäiviä kirjoittanet ovat, tuoman nyt tänne ne samat Päivätyö
+      Liput että ne surehen kirjahan, joka on Pitäjän yhteinen kirja, tulisi ylöspannuxi
+- vks_id: VKS_0da7106e52ac33b80bcd9b3c7cb6cc67
+  tyyppi: H
+  hakusana: päivätyönlasku
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798c 24
+    quote: Sakko tule sitte kohta rikoxen jälkeen rangaistus-kirjaan kirjoitetuxi ja siinä luetuxi, niin
+      myös mielullisen maxon puuttuisa ulos otetaan joka wuotisesa päiwätyön laskusa, niinkuin muukin
+      puuttuwain
+- vks_id: VKS_a34e680d99d44e40e60dc569aa25910c
+  tyyppi: H
+  hakusana: päivätyönmies
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798c 6
+    quote: Yxi päiwä-työn mies mahta talwi päiwänä hakata yhden syllän Pryki puita 4 Kynärä pitudelta
+      ja 3 kynärätä korkeudelda
+  - source: As 1798c 7
+    quote: Jos joku Päiwä työn mies juhdan kanssa, eli ilman juhdata tule sitte kuin kello soinut on,
+      niin se luetaan hänelle ainoastansa puolexi päiwä työxi
+- vks_id: VKS_ad005eb81b0986a1b910fc53e14bbc7c
+  tyyppi: H
+  hakusana: päivätyönpalkka
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1730j A3a
+    quote: jos ennen nimitetty asetus Palcawäestä tulis muutetuxi, ja päiwä työn palca sen cautta corgotetuxi
+      eli wähetyxi, nijn pitä myös Soldatin päiwätyöt sen jälken tasoitettaman
+  - source: As 1730j A3b
+    quote: mahta Soldati tehdä 10. päiwätyötä Suwella ja 10. Talwella omalla ruallans, ja caxinkertaisest
+      sitä wastan Talonpojan rualla, josa samalla muoto waarin otettaman pitä, jos päiwätyön palca enätyxi
+      taic
+- vks_id: VKS_c8e47fa17d62a9564162d3dc6563ba2d
+  tyyppi: H
+  hakusana: päivätyönraha
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1685b A1b
+    quote: muutamat Officerit – – Cuning:sen Maij:tin armollista Ajatusta wastan, joca on ollut kewittä
+      yhteistä Cansaa, etziwät nyt sitä samaa rasittaxens corkeimman Päiwätyön Rahan ulos waatimisella,
+      cuin ikän
+- vks_id: VKS_a9bca5ec900801a867169b4c7ea9d8a9
+  tyyppi: H
+  hakusana: päivätyöpulkka
+  sanaluokka: s.
+  headword: päivätyö
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798c 17
+    quote: Lautapulkka seura lugunlaskosa päiwätyö pulkan myötä
+- vks_id: VKS_5e25220768c70506b8f5188d2578449a
+  tyyppi: H
+  hakusana: päivätä
+  sanaluokka: v.
+  headword: päivätä
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_51c0c3b8b444ed8d32786a6a93105dbd
+  tyyppi: V
+  hakusana: päivätöin
+  sanaluokka: a.
+- vks_id: VKS_894f0afbd99a52acbf71b6c473c3370f
+  tyyppi: H
+  hakusana: päivätön
+  sanaluokka: a.
+  headword: päivätön
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hemm 1616 10
+    quote: Neidzen puhtad nisäised, Imetit san [!] ijäesen Päevättömän vanhan
+- vks_id: VKS_41ac2fe080acfb3421d0f4b0d520808b
+  tyyppi: H
+  hakusana: päiväväki
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1775c 12
+    quote: jos joku on wastahakoinen päiwätöitä ja muuta palwellusta tekemän, nijn on Maamittareilla wapaus
+      sijhen päiwäwäkeä palkata
+- vks_id: VKS_4db7467ff149c0d2e8c5cf2a884d13db
+  tyyppi: H
+  hakusana: päiväys
+  sanaluokka: s.
+  headword: päiväys
+  pos: s.
+  glosses: []
+  citations:
+  - source: JlisP 264
+    quote: en dags-resa, Sotk.
+- vks_id: VKS_22834fce16d30e164a42abe8332dc901
+  tyyppi: V
+  hakusana: päivää
+  sanaluokka: adv.
+- vks_id: VKS_0bf94abe5e9dc90a6d8c50fe7d9e090a
+  tyyppi: V
+  hakusana: päivään
+  sanaluokka: adv.
+nouto:
+- vks_id: VKS_be399cb4573e8b79daab3cd614868134
+  tyyppi: H
+  hakusana: noutomies
+  sanaluokka: s.
+  headword: nouto
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 237
+    quote: som går at hämta
+noutaa:
+- vks_id: VKS_c80d2af358de5f284fa5e44953a07013
+  tyyppi: H
+  hakusana: noutaa
+  sanaluokka: v.
+  headword: nout|aa, -a
+  pos: ''
+  glosses:
+  - Ak 14:3
+  - Ak 13:3
+  - Ak 13:3
+  - Mkk 13:25
+  - Kor 14:1
+  - Tim 3:10
+  - Pt 2:21
+  citations:
+  - source: Lju 1601 63
+    quote: '[On] eläin nijnne'
+  - source: Sor 1621 1220
+    quote: Dawid Cuningas – – annoi nouta hänen [Batseban] tygöns
+  - source: Koll 1648 383
+    quote: hän mene ulwos cartanosta wihoisansa, ja nouta ihdhellensä Odhan
+  - source: Lju 1609 217
+    quote: tuopi
+  - source: Menn 1699 B4b
+    quote: '[Emäntä] Nouta Weden Ehtolisex'
+  - source: Flor 1702 C4b
+    quote: Noutan nokinenä, kysytän kyndäjätä
+kokoelma: []
+aineisto: []
+kori:
+- vks_id: VKS_27599e07d7e67ba412922489a147ad90
+  tyyppi: H
+  hakusana: kori
+  sanaluokka: s.
+  headword: kori
+  pos: ''
+  glosses:
+  - Ms 28:5
+  - Ms 40:16
+  citations:
+  - source: Juus 1575 O4b
+    quote: )
+  - source: Hemm 1616 19
+    quote: Mosexen cori caisilainen
+  - source: Menn 1699 A4a
+    quote: Corit, Cahat, Kyntel-Jalat
+  - source: As 1757c 6
+    quote: paljas Tynnyri, Cori ja packa eli mytty [kirjataan]
+  - source: Alm 1776 B2b
+    quote: '[Lehtimetsiä tarvitaan] Corin- eli Wacan tekemiseen'
+  - source: As 1786e C2b
+    quote: '[On] ollut tapana niwoa yhden puun keskitze korin yli'
+- vks_id: VKS_46f25ca5f750e51af4087102f40c4959
+  tyyppi: V
+  hakusana: koria-
+  sanaluokka: ''
+- vks_id: VKS_90c35ca5fc9bcb9ea56da56ff2cb8b91
+  tyyppi: V
+  hakusana: korianderi
+  sanaluokka: s.
+- vks_id: VKS_070ab0d9245aedcbf525c5f311dd143d
+  tyyppi: V
+  hakusana: koriandri
+  sanaluokka: s.
+- vks_id: VKS_a9f33fbb22881d2862020b10ba9df66d
+  tyyppi: H
+  hakusana: korianteri
+  sanaluokka: s.
+  headword: korianteri
+  pos: ''
+  glosses:
+  - Ms 16:31
+  citations:
+  - source: Till 1683 B3a
+    quote: Coriandrum – – Coriander, S. Coriandri, F.
+  - source: JHaart 1765 Bb5a
+    quote: Coriander. Coriandrum, sativum. Coriandri
+  - source: Gadd 1768 16
+    quote: Anexet ja Korianderi kylwetään – – aikaisin kewäillä sanda mahan
+- vks_id: VKS_a401be57d1e4aa181bf89d4ab6b64ce3
+  tyyppi: H
+  hakusana: korilo
+  sanaluokka: s.
+  headword: korilo
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_92362118fc5d3199ade79099b223fb5f
+  tyyppi: H
+  hakusana: korina
+  sanaluokka: s.
+  headword: korina
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_bd39416d292f3e2e9e0182a6846a999d
+  tyyppi: H
+  hakusana: korinkutoja
+  sanaluokka: s.
+  headword: korin
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1778 B1b
+    quote: Ne warjosa cuiwatut oxaiset ja wesat kimppuin sidotaan ja jätetään Corin-cutoillen
+- vks_id: VKS_bbc4599fdc57a09529cbcfbf5dcb149f
+  tyyppi: H
+  hakusana: korintekijä
+  sanaluokka: s.
+  headword: korin
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1778 B1a
+    quote: Ainetten cocoileminen Corin- eli Wacan tekijöillen
+  - source: Alm 1778 B1a
+    quote: Meidän oma Maamme ei pidä Corin-tekijöitämme eli Wackurijamme woimasa heidän Käsi-alansa tarwetten
+      saamisella
+- vks_id: VKS_ec79fe96e1e3e2b3ece6382092a98b52
+  tyyppi: H
+  hakusana: korintteri
+  sanaluokka: s.
+  headword: korintteri
+  pos: s.
+  glosses:
+  - Kor summ.
+  citations:
+  - source: Ika 1659 1
+    quote: Neuwo se Jumalinen Apostoli Pawali hänen Sanancuulijtans Corinthereitä
+  - source: Weg 1747 581
+    quote: Pawalin Pää asia oli, että tällä riescalla ruockia Hänen Corinthereitäns
+- vks_id: VKS_1b51f380cd254b359c68fca9682a6c2a
+  tyyppi: H
+  hakusana: korintti
+  sanaluokka: s.
+  headword: korintti
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_092f6064f097e992b4fad9b2f4c6e691
+  tyyppi: H
+  hakusana: korinttialainen
+  sanaluokka: s.
+  headword: korinttialainen
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 1044
+    quote: Pawali myös sanoo Corinthialaisille
+  - source: Weg 1749 957
+    quote: Tancallaiset Lapset Christuxesa olit Corinttiallaiset
+- vks_id: VKS_ec1d3a3e06e5c04e6eb645e6f1a10d16
+  tyyppi: V
+  hakusana: korinttiallainen
+  sanaluokka: s.
+- vks_id: VKS_2e516e0fd80900fc93aa6784c1669663
+  tyyppi: H
+  hakusana: korinttiläinen
+  sanaluokka: s.
+  headword: korinttiläinen
+  pos: s.
+  glosses:
+  - Kor summ.
+  citations: []
+- vks_id: VKS_a8aba70f01771fdbcae2d5668793f9da
+  tyyppi: H
+  hakusana: koripaju
+  sanaluokka: s.
+  headword: kori
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_4eb78305ef754fa4d2b82c42a954c03b
+  tyyppi: H
+  hakusana: korireki
+  sanaluokka: s.
+  headword: kori
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 B5a
+    quote: Joca nuorna coris (corireesä) se wanhana wandilla
+  - source: Flor 1702 C7a
+    quote: Pare wuosikin cori- cuin ikä caicki puu-reellä
+- vks_id: VKS_7a8038c6741d202d4677f3a339026e03
+  tyyppi: H
+  hakusana: korista
+  sanaluokka: v.
+  headword: korista
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_4c0fe06ff7df132e1726e240fa9d0779
+  tyyppi: H
+  hakusana: koristaa
+  sanaluokka: s.
+  headword: koristaa
+  pos: ''
+  glosses: []
+  citations:
+  - source: HAchr 1777a 3
+    quote: '[Naakka höyhenillä] Coko raatonsa coristi'
+  - source: EEFro 1777 377
+    quote: Näin on Luoja Luomisessa Kesän korian koristanna
+  - source: Francke 1780 283
+    quote: he milloin yhdellä ja milloin toisella tawalla mahdaisiwat kukkia ja koristaa heidän ruumistansa
+  - source: Gan 1784 10
+    quote: ekkös näe minun koristetusta satula neuwoistani, kenen minä olen
+- vks_id: VKS_8b1fa06ae6fcb2df83d416f105918a5c
+  tyyppi: H
+  hakusana: koristaa
+  sanaluokka: v.
+  headword: koristaa
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisK 141
+    quote: gurglar
+  - source: Ber 1775 13
+    quote: kurkku koristetan ohran eli Salwian wedellä
+- vks_id: VKS_f16e0c480c3655af111d0bf730654fdf
+  tyyppi: H
+  hakusana: koristella
+  sanaluokka: v.
+  headword: koristella
+  pos: v.
+  glosses: []
+  citations:
+  - source: Varia 1754 3b
+    quote: '[Poppius] sanomat suloiset Tiesi tuoda, toiset wiedä; Eikä cowin coristellut, Tunsi huonon
+      cuin hywängin'
+  - source: Alm 1768 B6a
+    quote: ei se [savimaa] cowin coristele kylwön laatuja
+- vks_id: VKS_bddffee895b896ed290d3ef64c4695e7
+  tyyppi: H
+  hakusana: koristus
+  sanaluokka: s.
+  headword: koristus
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_5f6d9ad3fe855e7c22d416405b3216c1
+  tyyppi: H
+  hakusana: koristuskaapu
+  sanaluokka: s.
+  headword: koristus
+  pos: ''
+  glosses: []
+  citations:
+  - source: JWack 1777 2a
+    quote: Rijsui ristit rinnoistansa, Päästi pääldänsä peräti Copeat coristus Caaput
+- vks_id: VKS_f27b6ec51ba1f8aad15d6e43d5fe2b2f
+  tyyppi: H
+  hakusana: koritella
+  sanaluokka: v.
+  headword: koritella
+  pos: v.
+  glosses: []
+  citations:
+  - source: TCar 1616 A4b
+    quote: '[Juutalaiset] saijt mötekäymisen muutamis slahtningis – – sijte hö rupeisit ylöspaisuman ia
+      coritteleman'
+  - source: Man 1646f 77
+    quote: ylpeilemän ia paisuman
+  - source: Menn 1699 B6b
+    quote: Joudut wijmein Kerjämähän, Maita pitkin culkemahan – – Corittelet Contuns cansa, Ryhistelet
+      rysästänsä Ylpeilet myös rysyistänsä
+- vks_id: VKS_3224e60e950dd347ba424e86938d7722
+  tyyppi: H
+  hakusana: koriteri
+  sanaluokka: s.
+  headword: koriteri
+  pos: s.
+  glosses:
+  - Ms 6:24
+  citations: []
+- vks_id: VKS_85aa2245c20e809c9a5197c41a22ad91
+  tyyppi: H
+  hakusana: korittelemus
+  sanaluokka: s.
+  headword: korittelemus
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_1e21dcaee4aaaabf1f5a88dfed4c21d0
+  tyyppi: H
+  hakusana: korittelija
+  sanaluokka: s.
+  headword: korittelija
+  pos: s.
+  glosses: []
+  citations:
+  - source: Weg 1749 1072
+    quote: yxi turha corittelja pijna ruumistans ahtailla waatteilla että hän caunix näyttäis
+- vks_id: VKS_62de203944b8d4c2c9b49e1a245ad836
+  tyyppi: H
+  hakusana: koritus
+  sanaluokka: s.
+  headword: koritus
+  pos: ''
+  glosses:
+  - rek. m4b
+  citations:
+  - source: As 1664c B4a
+    quote: Sängyin coretuxisa, waateis – – ia caikisa muisa caunistoxesa
+  - source: WK 1701 280:5
+    quote: Pääs, käsis, rin
+  - source: Weg 1747 220
+    quote: turhisa ajan culuisa, corituxisa, speleisä ja muisa jaarituxisa
+  - source: Weg 1749 167
+    quote: ruumiinsa caunistuxella, waatetten corituxella ja caickinaisilla silmisä loistawaisilla käytöxillä
+  - source: Liz 1780 240
+    quote: '[He] Neitzy Marian kuvia – – kaikellaisilla korituxilla kaunistavat'
+  - source: Gadd 1768 15
+    quote: Ruoho laukka enänee huokiasti jos taimet istutetaan toisijn paikkoin wasta uudesta, ja taittaan
+      myös mjelen jälkeen, korituxet – – kryydi maahan sijttä sen kaswaisa tehdä
+arvio:
+- vks_id: VKS_765888632d35b6a633f34ca05340da6a
+  tyyppi: H
+  hakusana: arvio
+  sanaluokka: s.
+  headword: arvio
+  pos: s.
+  glosses:
+  - Ms 27:8
+  citations:
+  - source: Lju 1601 63
+    quote: (
+  - source: Koll 1648 69
+    quote: )
+  - source: Lju 1601 150
+    quote: Joca laillisesti nimitetty on käräiä cudzun candelmuxen eli aruiohon
+  - source: Martti 116
+    quote: aruohon,
+  - source: Koll 1648 157
+    quote: Arwamahan;
+  - source: Lju 1609 62
+    quote: (
+- vks_id: VKS_fd7ef10869578a59577ad19c65a0bf0a
+  tyyppi: H
+  hakusana: arvioinstrumentti
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1748d A3b
+    quote: '[Leimapaperiveroa maksetaan] Huonesyynein ja Perääncatzando nijn myös Arwio Instrumentein,
+      Rajain mittamisten eli tekemisten todistusten [edestä]'
+  - source: As 1757e 5
+    quote: Sitte cuin Sääteriet owat ennenmainitulla tawalla wärderatut eli arwatut, ja ne – – Arwio-Instrumentisä
+      kirjoitetut
+- vks_id: VKS_6eafef996a0a498e5097a7adbc007707
+  tyyppi: H
+  hakusana: arviokirja
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1743d A2a
+    quote: nijn pian cuin arwio-kirja, ja quittanci [perinnöksi ostettavasta maasta] maxettawan Cauppa-Rahan
+      ylitze – – sisälle Cammari Collegiumijn on lähetetty
+- vks_id: VKS_c52199bd3252c5a4bfe2d9c5116c8fc1
+  tyyppi: H
+  hakusana: arviolengdi
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1712a B1a
+    quote: anda se Ylimmäinen Arwiosa läsnä olleista, caxi Arwio Längdiä walmista, nimittäin yhden sen
+      Kijndiän, toisen sen Waldamen Omaisuden päälle
+  - source: As 1712a B1b
+    quote: Caupungeisa se Ylimmäinen Qwarterisä anda ylöspanna yhden Arwio Lengdin, caickein rakettuin
+      ja rakendamattomain Tomtein ylitze
+  - source: As 1712a B3b
+    quote: etteij aica Contributionin uloskirioittamises mahdais aiwan pitkäldä tulla uloswedetyxi, siehenasti
+      cuin caicki Arwio Lengdit sisällä tulisit, nijn eij pidä sen cansa nijn cauwan wijwyteldämän
+- vks_id: VKS_57942f6be29b52bfaefd69ae876a1fdc
+  tyyppi: H
+  hakusana: arviomaa
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1775d 2b
+    quote: Nijn pitää myös Sawon Maasa, jokaisen talon nijn kutsutut Arwio-Maat – – Chartoisa selwästi
+      ulospandaman
+- vks_id: VKS_b61f68166c690fef0094183eb04fc2d0
+  tyyppi: H
+  hakusana: arviometodi
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1712b 3
+    quote: täsä ollan peräti sen jälkin, cuin Cuningall. Asetus oijennuxexi anda, ja Arwio Methodixi itzecusakin
+      Herrain Läänisä käsitetty on, ja se silläns jätetän
+  - source: As 1757e 3
+    quote: se, 1752 wuoden Herrainpäiwillä, tehty – – uusi Arwion Methodi eli Tapa Kijndiän Omaisuden
+      ylitze
+- vks_id: VKS_ae62977364ddadf38dcb728bf341e642
+  tyyppi: H
+  hakusana: arviomies
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses:
+  - Ms 21:22
+  citations:
+  - source: Lju 1601 85
+    quote: ','
+  - source: Koll 1648 94
+    quote: )
+  - source: Lju 1601 120
+    quote: (
+  - source: Koll 1648 125
+    quote: )
+  - source: Lju 1601 149
+    quote: sano ioku [itseltään liikaa ulosmitatun] – – sijnä on aruio miehillä oikeambi puoli walallans
+      käräiäs todista, etei he enämbi vlos aruannet quin rikos oli
+  - source: Martti 116
+    quote: aruo miehet,
+- vks_id: VKS_28085578dc6ffe8a15b7382e5a491b98
+  tyyppi: V
+  hakusana: arvionmetodi
+  sanaluokka: s.
+- vks_id: VKS_5ee2d5a246f66c3efcbaa6d71e66777a
+  tyyppi: H
+  hakusana: arvionpito
+  sanaluokka: s.
+  headword: arvion
+  pos: ''
+  glosses: []
+  citations:
+  - source: Polon 1790 14
+    quote: Jos ej Pietarilla olis ollut mitäkän muuta oikeutta yhteisen Kansan arwion-pitoon ja ylistöxeen,
+      kuin ainoastansa se, että Hän pelasti yhden Ruhtinan – – sengin tähden on Hänen jälkimuistonsa ansainnu
+- vks_id: VKS_7c8a43c2d08da3c3ce9dedb646ba8f7f
+  tyyppi: H
+  hakusana: arviontapa
+  sanaluokka: s.
+  headword: arvion
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757e 3
+    quote: se, 1752 wuoden Herrainpäiwillä, tehty – – uusi Arwion Methodi eli Tapa Kijndiän Omaisuden
+      ylitze
+- vks_id: VKS_04830cd51b988efd869ce6d22076c60c
+  tyyppi: H
+  hakusana: arviosana
+  sanaluokka: s.
+  headword: arvio
+  pos: ''
+  glosses: []
+  citations:
+  - source: Lju 1609 46
+    quote: se ioca rahan sen [perintötilan] pälle lainasi, lunastokon tygens ios hän sen omista tahto,
+      kuuden miehen aruio sanan iälkin
+  - source: Koll 1648 300
+    quote: arwion
+arvostella: []
+tilaus: []
+tilata: []
+viesti: []
+saatavilla: []
+muistutus:
+- vks_id: VKS_80e0bd01d80c99de32c8a40b82720c4f
+  tyyppi: H
+  hakusana: muistutus
+  sanaluokka: s.
+  headword: muistut|us, -os
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1664i 1
+    quote: me olemme tarpelisexi löytänet, ychden armolisen muistutoxen nijlle tehdä, ioidhen tämä tule
+  - source: As 1672a A3a
+    quote: monda on Teidän seasan, jotca sencaldaist idze ilman muistotost yldäisest tykönäns tutkiwat
+  - source: Ika 1673 B4b
+    quote: Meidän itzecungin Cuolewaisudem muistutus
+  - source: As 1698a 8
+    quote: '[Orpopojat] jotca eij ole soweljat Meren päälle – – taitan Borgmestar Raadin ja muiden joiden
+      se tule muistotuxen jälken, Handtwärcareildä wastanotetta'
+  - source: As 1713a 1
+    quote: Cuningall. Maji:tin – – Lawiambi Muistutus Caikille – – Alammaisille yhteisest, oikiasta heidän
+      Omaisudens Arwatta edesandamisest
+  - source: As 1741k 3
+    quote: Herrain-Päiwillä, tehdyn alimmaisen muistutoxen päälle, olemma cohtullisexi löytänet, että
+      Yhteinen Cansa mahta [ottaa maksun] Skytin edestä omilla Waunuilla
+- vks_id: VKS_fd54520079a165b98c8882d2bf1d5416
+  tyyppi: H
+  hakusana: muistutuskirja
+  sanaluokka: s.
+  headword: muistutus
+  pos: ''
+  glosses: []
+  citations:
+  - source: Varia 1741 C3b
+    quote: sai Cuning:sen Mai:tin Ministeri Wienisä käskyn, että anda Keisarilliseen Howijn muistutus
+      kirjans sisälle
+  - source: As 1756b 3
+    quote: Welwollinen Memoriali eli Muistutus-kirja
+  - source: As 1771r 16
+    quote: Kaxi salaisen neuwon jäsenistä – – usioisa muistutus-kirjoisa, tästä sodasta, ajatuxens owat
+      tietä andaneet
+  - source: As 1771r 33
+    quote: katzo Plomgrenin muistutus-kirja sijtä 13:stä päiw. Elo-Kuusa
+- vks_id: VKS_20814cb02495e178d547bdbe399e6d13
+  tyyppi: H
+  hakusana: muistutuskirjoitus
+  sanaluokka: s.
+  headword: muistutus
+  pos: ''
+  glosses: []
+  citations:
+  - source: Varia 1741 D1b
+    quote: sai Cuning:sen Maij:tin Ministeri Wienisä Keisarillisen Howin wastauxen, sen ennän nimitetyn
+      Pro Memorians eli muistutus kirjoituxens päälle
+  - source: Varia 1741 D2a
+    quote: lähetettin kirjoitus, ynnä sen edes annetun Mujstutus kirjoituxen ja Keisarillisen Howin sen
+      päälle annetun wastauxen canssa pois
+- vks_id: VKS_6250e02ade9895dc7d9bdccad760eb7f
+  tyyppi: H
+  hakusana: muistutussana
+  sanaluokka: s.
+  headword: muistutus
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1749 346
+    quote: ej Jumala anna itziäns pilcata. Taincallaiset muistutus Sanat jättää P. Pawali hänen Galatereillens
+muistuttaa:
+- vks_id: VKS_b8798bb52aad3e94cf028a7942128f0f
+  tyyppi: H
+  hakusana: muistuttaa
+  sanaluokka: v.
+  headword: muistuttaa
+  pos: ''
+  glosses:
+  - Ms 8 summ.
+  - Ms 5:15
+  - Ms 18:20
+  citations:
+  - source: Sor 1621 924
+    quote: )
+  - source: UT 1992
+    quote: palauttaa mieleenne
+  - source: Sor 1625 135
+    quote: Christus meille muistutta meidän oman vigam ia heickouden
+  - source: Ika 1659 117
+    quote: taitawat he [vaimot] miehiäns neuwoa, ja heille muistutta hiliaisudes, mitä heidän wircans
+      waati
+  - source: As 1663 A2a
+    quote: Jumala Caickiwaldias hänen Pyhäsä Sanasas ei huckan ja ilman erinomaista syytä, muistuta meille
+      idzestäns
+  - source: As 1664g A2b
+    quote: asetamme Mee tarpelisexi muistuttaxem sitä 7 punctia, ennen edhes kiriotetust asetuxest
+- vks_id: VKS_90598cbcd7064c9020e86a8d5169d31a
+  tyyppi: H
+  hakusana: muistuttaja
+  sanaluokka: s.
+  headword: muistuttaja
+  pos: s.
+  glosses: []
+  citations:
+  - source: LPet 1644b B1b
+    quote: '[Kymmenen käskyä] owat meidän jocapäiwäiset Muistuttajam, mitä warten Jumala Ihmisen luonut
+      on'
+- vks_id: VKS_8d950d9c0bf87d1eb3c24e041e331207
+  tyyppi: H
+  hakusana: muistuttaminen
+  sanaluokka: s.
+  headword: muistuttaminen
+  pos: s.
+  glosses: []
+  citations:
+  - source: As 1664c A2a
+    quote: 'meidhän vskolliset alammaiset, Waldacunnan Cauppamiehist – – nöyrimmäst tietä annoit – – sangen
+      nöyrän rukouxen ja muistuttamisen cansa, että sencaldaiset ylitzekäymiset ja wäärinkäytöxet machdaisitt '
+  - source: Arndt 1732 450
+    quote: ettem me sinun caickiwaldiasta Apuas unhodais, waan sen – – meidän Elämäm Parannuxexi, ja wijmeisen
+      päiwän muistuttamisexi hywäxem käyttäisim
+  - source: Weg 1747 614
+    quote: '[Piru tahtoi] Jumalan lupauxen muistuttamisella – – ylitze puhua Jesuxen laskeman itzens alas
+      Templin harjalda'
+  - source: As 1687d 154
+    quote: '[Todistajien pitää] pitä Lain, ja nijden muistuttamisten jälken, cuin elickä Consistorium
+      eli Rijtaweli edesanda, walallans tunnustuxens tekemän'
+  - source: Flor 1688 117
+    quote: edesotetan Kirckoherran sisälannettu Muistokirja, ja mitä paitzi sitä Seuracunnalle yhteisest,
+      eli jollaculle erinomaisest on muistuttamist
+  - source: As 1757r C1b
+    quote: ehkä Regementin eli Compagnian Chefillä olis jotakin muistuttamista samaa Hewoista wastaan
+- vks_id: VKS_4e66c8ff8248feed86f72c3120067bc7
+  tyyppi: H
+  hakusana: muistuttamus
+  sanaluokka: s.
+  headword: muistuttamus
+  pos: s.
+  glosses: []
+  citations:
+  - source: Weg 1747 157
+    quote: )
+  - source: UT 1938
+    quote: muistutus
+  - source: Tamm 1688 561
+    quote: Unhottamatoin Muistuttamus
+viivästys: []
+tunnus: []
+numero:
+- vks_id: VKS_9e5ab3fef8995060f9ae1a581d2e9ba7
+  tyyppi: H
+  hakusana: numero
+  sanaluokka: s.
+  headword: numero
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1723c C3a
+    quote: Jocaitzen Supplikin – – päälle, jotca Herrain-Päiwä asioihin tulewat, pitä [kirjoittaa] numero
+      eli lucu, sen jälkeen cuin ne sisälle tulewat
+  - source: As 1748a A3b
+    quote: ei ulotu tämä [rekrytointiasetus] nijhin Regementehin, cusa Recruteringi tapahtu Numeron jälkeen
+  - source: As 1757r H2a
+    quote: jotca owat yxinäiset Talot, ja joilla on eri Numero, kyndäwät [pappilassa] ainoastansa yhden
+      päiwän wuodesa
+  - source: Alm 1760 B8b
+    quote: Cuning:sen Tieto-Academian Cauppa-Contoirisa Isolla Uudella Cadulla huoneesa Numro 119
+  - source: As 1770a A2b
+    quote: Ne jotca owat ylönandanet Palwelluxen ja saanet yhtä gradia eli askeletta corkemman Caractärin
+      – – eli tullet lähimmäiseen Numeroon Rang-Orningisa
+  - source: As 1770r 4
+    quote: pitä Bancon Commissariusten – – sitä picaa cuin ne [dokumentit] owat sisälletullet – – paneman
+      nijden päälle Numeron, sen Päiwän ja Datumin jälken jona ne wijmein täytettin
+- vks_id: VKS_efdf3ef300cab2836f3ca899881d92e2
+  tyyppi: H
+  hakusana: numerolotteria
+  sanaluokka: s.
+  headword: numero
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1773d 1
+    quote: on se Kuning:nen Numero Lotteria eli Numeroilla tapahtuwa Arwan heittäminen, täsä Waldakunnasa
+      sisälle tuotu ja wastanotettu
+  - source: As 1773d 2
+    quote: Kuning:sen Numero-Lotterian Directionin puolesta
+järjestys:
+- vks_id: VKS_768a5548ebbb17f404193de9c9b83c76
+  tyyppi: H
+  hakusana: järjestys
+  sanaluokka: s.
+  headword: järjest|ys, -ös
+  pos: ''
+  glosses:
+  - Kor 15:23
+  - Kn 11:8
+  - Ak 13:33
+  - Ak 35:10
+  citations:
+  - source: Sor 1621 c4a
+    quote: olen minä täsä sen iäriestyxen – – pitänyt, että cohta esipuhesa coco Summa iocaitzen Ewangeliumin
+      päälle edespannan
+  - source: Man 1646b nimiö b
+    quote: Tällä järjestyxellä Wirret täsä Kirjas löytän
+  - source: Raj 1654b K2b
+    quote: järjestyxellä toinen toisens jälken [mentäköön ehtoolliselle]
+  - source: Ika 1659 89
+    quote: Näistä caikista samma me cuulla, paremman järiestöxen ja ymmärryxen tähden; Cahdes Osas
+  - source: As 1687d 145
+    quote: Misä järjestyxes Consistoriales istuman pitä
+  - source: Procop 1690 33
+    quote: Prophetat toinen toistans caunis Järjestyxes, Pyhäs Ramatus seurawat
+- vks_id: VKS_9fdaaa239d2dd68d680ff5545a7d2ffc
+  tyyppi: H
+  hakusana: järjestysaskele
+  sanaluokka: s.
+  headword: järjestys
+  pos: ''
+  glosses: []
+  citations:
+  - source: Elgf 1777 10
+    quote: Evangeliumilla on myös hänen järjestys askeleensa nyt se wetää; nyt se lupaa
+  - source: Elgf 1763 10
+    quote: mittansa
+valinta: []
+valita: []
+kieli:
+- vks_id: VKS_7e3994206b1ef59ca75a0b9fa8fee18c
+  tyyppi: H
+  hakusana: kieli
+  sanaluokka: s.
+  headword: kieli
+  pos: s.
+  glosses:
+  - Ms 11:7
+  - Jh 3:18
+  citations:
+  - source: JlisP 153
+    quote: ','
+  - source: Ps 140:4
+    quote: kielens,
+  - source: Flor 1702 C1b
+    quote: )
+  - source: Martti 133
+    quote: (
+  - source: Lju 1601 103
+    quote: ','
+  - source: Koll 1648 179
+    quote: )
+- vks_id: VKS_9be708c03a936527cbe951fbd70c34bf
+  tyyppi: H
+  hakusana: kielihaka
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_f376c2ddd11d9022c3de7070fb9b7ac6
+  tyyppi: H
+  hakusana: kielikello
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations:
+  - source: SKVR 1770-luvulta VI
+    quote: '1'
+- vks_id: VKS_d244a5bffc735325ab578a3ec24eb29e
+  tyyppi: H
+  hakusana: kielikelluri
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_17cd086ffa4a6686c9c98a244fd25621
+  tyyppi: H
+  hakusana: kielikunta
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations:
+  - source: STS 1775 2b
+    quote: koska kielen sekoitus tapahtui Babelin Tornin rakennuxesa – – niin yxi kielikunta kulki tänne
+      Suomehen
+- vks_id: VKS_26aa028c5a86b060f9b26e0afe870a73
+  tyyppi: H
+  hakusana: kielikäs
+  sanaluokka: a.
+  headword: kielikäs
+  pos: a.
+  glosses: []
+  citations:
+  - source: JlisP 153
+    quote: ','
+- vks_id: VKS_1c498205091e69d8be866fe96cf1aae8
+  tyyppi: H
+  hakusana: kielilakkari
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations:
+  - source: Ps 140:12
+    quote: Kielilackarin ei pidä menestymän maan päällä
+  - source: Jusl 1746 C9a
+    quote: cosca hän kielilackareilda syyttömästi panetellan
+  - source: GGCal 1754b 370
+    quote: Nämä korskat konttimiehet, Kieli lackarit kewiät
+  - source: HWään 1801 2b
+    quote: Kuuluupi kyllä puhuwan Kieli lakkari latowan
+- vks_id: VKS_f99f9c842e776c3370bf4162bd325b1a
+  tyyppi: H
+  hakusana: kielileikki
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_5b21c5fa334289d5031cad117ac51e52
+  tyyppi: H
+  hakusana: kielinen
+  sanaluokka: a.
+  headword: kielinen
+  pos: a.
+  glosses: []
+  citations: []
+- vks_id: VKS_86b2f935316e0d92585e5a5575c06de8
+  tyyppi: H
+  hakusana: kieliniekka
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 153
+    quote: talig, Sotk.,
+  - source: JlisP 231
+    quote: talig
+- vks_id: VKS_1cd2d3fb72264130cefa9f37c8da955a
+  tyyppi: H
+  hakusana: kielinkanne
+  sanaluokka: s.
+  headword: kielin
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_42cf1ecf18d5edaf044bfe17aa35c5d2
+  tyyppi: H
+  hakusana: kielinkantaja
+  sanaluokka: s.
+  headword: kielin
+  pos: ''
+  glosses:
+  - Tim 5:13
+  citations: []
+- vks_id: VKS_141282ff4c31171d2884cb1b669c0552
+  tyyppi: H
+  hakusana: kielipuoli
+  sanaluokka: a.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1749 398
+    quote: me sen Tulewaisen Taiwan Cunnian – – [olemme] tainnet nijncuin kielipuolet lapset sanella
+  - source: Elgf 1763 259
+    quote: Sinun heico lapses corotta hänen kieli-puolen äänensä
+- vks_id: VKS_043c73cb461013e2be1c2869bf3a63d2
+  tyyppi: H
+  hakusana: kielipuoliääni
+  sanaluokka: s.
+  headword: kielipuoli
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_e330d1b5030b170245600cffe353f864
+  tyyppi: H
+  hakusana: kielisampa
+  sanaluokka: s.
+  headword: kieli
+  pos: ''
+  glosses: []
+  citations:
+  - source: Gan 1788b 35
+    quote: '[Parannuskeino] Eläinten kieli Sampaan eli Talmaskaan'
+  - source: Gan 1788b 47
+    quote: '[Lääkitys] Kanain kieli sampaan. (Pippen på Höns.) [jossa] Walkia kalwo kaswaa Kanain kielen
+      nenään'
+- vks_id: VKS_7e1aba0f7ebfef1db042a82583b033f7
+  tyyppi: V
+  hakusana: kielisyys
+  sanaluokka: s.
+- vks_id: VKS_499f02468e2b883bf1bf0a2cae8ef65b
+  tyyppi: V
+  hakusana: kielisä
+  sanaluokka: a.
+- vks_id: VKS_14996b6a6acffbce937a6423652f0726
+  tyyppi: H
+  hakusana: kielitellä
+  sanaluokka: v.
+  headword: kielitellä
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_c5e9fefd74b06530227ab970dabfc11e
+  tyyppi: H
+  hakusana: kielittelijä
+  sanaluokka: s.
+  headword: kielittelijä
+  pos: s.
+  glosses: []
+  citations:
+  - source: Polon 1790 95
+    quote: muutamain Keisarinnan kielitteliäin ostetun elikkä ymmärtämättömän ihmettelemisen johdatuxesta
+  - source: Polon 1790 100
+    quote: '[Keisarinna] oli wieteldy kielitteliöildänsä'
+- vks_id: VKS_f4840b8f7fc427f393a9e514ce1f18e8
+  tyyppi: V
+  hakusana: kielitty
+  sanaluokka: a.
+- vks_id: VKS_636dbcd45d5e915d8af020c67b3f86c4
+  tyyppi: V
+  hakusana: kielivä
+  sanaluokka: a.
+lukea:
+- vks_id: VKS_a215e4c8e49fe87e88ed93ef56eb5720
+  tyyppi: H
+  hakusana: lukea
+  sanaluokka: v.
+  headword: luk|ea, -ee, -ia
+  pos: ''
+  glosses:
+  - Ms 32:12
+  - Ms 14:29
+  - Ms 33:6 116a
+  - rek. B5b
+  - Kor 3:10
+  citations:
+  - source: Hemm 1605 E3b
+    quote: lueme,
+  - source: WK 1701 85:6
+    quote: luemme
+  - source: Sor 1621 983
+    quote: ettei yhteinen cansa – – pidä oppeman kiria lukeman
+  - source: Sor 1625 133
+    quote: En minä muista lukenen, että iocu [laupias] on Cuollut pahalla Cuolemalla
+  - source: Spe 1642 B2
+    quote: Me luem Issraelin Cansast, että heill on jumalald – – wsein woitto tullut heidän wihollisians
+      wastan
+  - source: Varia 1644 I4b
+    quote: Cusas nyt luet – – Täsä bladis
+ohje: []
+osoite:
+- vks_id: VKS_03fb1b13abe77b8abcf5a6310388dd93
+  tyyppi: H
+  hakusana: osoitella
+  sanaluokka: v.
+  headword: osoitella
+  pos: ''
+  glosses: []
+  citations:
+  - source: Sor 1621 439
+    quote: Eij heidän [saarnaajien] pidä sarnasa osotteleman heidän suurta wijsauttansa ia oppiansa, ninquin
+      monicahdat koriat ia ylöspaisunet tekewät
+  - source: Sor 1621 708
+    quote: '[Perkele] pyytä pettä inhimisiä monella muoto, osottele ia maala heidän silmäins eteen moninaiset
+      kyöpelit'
+  - source: Sor 1621 834
+    quote: Mutamat pytäwät sisälle wetä, heidän saarnans oudoia ia mucalaisija sanoia, ia tahtowat sen
+      cansa osotella heidän oppins ia wijsaudens
+  - source: LPet 1649 B4b
+    quote: ne Jumalattomat silloin [viimeisellä tuomiolla] osottelewat heidän töitäns että he owat joscus
+      suuret työt tehnet
+  - source: Moll 1749 23
+    quote: Ettäs taidaisit tawalla Astuskella askeleille Werrattomain Cuningasten – – Maalla, merellä
+      mehuta, Ulcomailla uutisia Osotella otaisia
+  - source: Sor 1621 709
+    quote: Eij ole ne cuolluet eli cuollutten sielut, jotca näkywät, mutta se ruma hengi Perkele, jotca
+      heidän hahmosans itzens osottelewat
+- vks_id: VKS_1e70a12d6403edafbab3b49ed2d28c03
+  tyyppi: H
+  hakusana: osoitettava
+  sanaluokka: a.
+  headword: osoitettava
+  pos: ''
+  glosses: []
+  citations:
+  - source: Forseen 1738 94
+    quote: (
+  - source: RWL 1759 74
+    quote: ','
+  - source: RWL 1808 77
+    quote: )
+  - source: As 1752g A3a
+    quote: asianomaiset Wircamiehet – – andawat nijlle köyhille – – andeexi ne welat, jotca heidän köyhyden
+      ja muiden osotettawain onnettomutten tähden ei ole taineet sijtä wanhasta werosta tulla ja uloskäydä
+  - source: As 1762y A2b
+    quote: Jos Duomari Löytäisi, jongun Napurin Kyläsä, Lailliseta syytä, tahtoneen estää Suuren-osan
+      jacamista, tulee hänen palkita caiken osotettawan wahingon
+- vks_id: VKS_766a1374c30cb0b64f666805d2c5a5c0
+  tyyppi: H
+  hakusana: osoitettavasti
+  sanaluokka: adv.
+  headword: osoitettavasti
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1734f F4b
+    quote: pitä se [ylimääräisten päivätöiden teettäminen], cuin se osotettawasti edesannetan, ilman wijwytyxettä
+      oicastaman, ja syypää nijn cuin kiellon rickoja rangaistaman
+  - source: As 1762m 4
+    quote: Jos jollaki on sencaldaisesa ricoxesa [linnunmunien hävittämisessä] osa ja sen osotettawasti
+      ilmoitta, olcoon ei ainoastansa wapa nuhtesta; waan nautitcon myös edesandajan osan sacoista
+  - source: As 1795a B1a
+    quote: jos ei joku, kuin walkian wahingota on kärsinyt, osotettawasti niin suuresa Metzän wajauxesä
+      ja köyhdesä ole, että suurin tarwe waati, että hän ilman wiiwytystä mahta awun saamisexi Yhteisydestä
+      autet
+  - source: As 1800a 27
+    quote: on Kuning. Maj:ti – – toistasoxi [!] kieldänyt kaiken uloskuljettamisen siittä [sillistä],
+      ainoastans sen eroittamisella, josta Ulkomaan miehen kansa jo taita olla osotettawasti yhteen puhuttu
+  - source: As 1800j 2b
+    quote: jos ei ne [eräät velat ja lainat] sitä ennen ole tullut Lainanandajalda osotettawasti waadituixi,
+      eli ylössanotuixi, eli ulosmittauxeen edesannetuixi
+vuosi: []
+päivä:
+- vks_id: VKS_a56f07feca73830dcb988367fe9e020f
+  tyyppi: H
+  hakusana: päivä
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Tss 5:8
+  - Pt 2:12
+  - Ms 20:10
+  - Ms 18:14
+  - Kor 1:8
+  - rek. C8a
+  - rek. C2b
+  - Pt 3:3
+  citations:
+  - source: JlisP 264
+    quote: päivä nousee, paistaa, laskee
+  - source: JlisK 145
+    quote: Tidsord – –
+  - source: Ps 121:6
+    quote: )
+  - source: Martti 145
+    quote: '[Jos jotkut] reuäiseuätt hänen [tappajan] wlos fangiuxest yöllä taicka päiuällä kuningan Raudhoist'
+  - source: WK 1701 144:6
+    quote: )
+  - source: Hemm 1605 M4b
+    quote: Päeväll
+- vks_id: VKS_32a60b8343b8d4098c984818d7c0355d
+  tyyppi: H
+  hakusana: päiväaskar
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Tamm 1688 511
+    quote: Olengo minä sen ja sen (ensimäisen Päiwä ascareni) caikella wireydellä ja Ahkerudella toimittanut
+- vks_id: VKS_a191bc909fac588b0cd2a9c6bc81d5e2
+  tyyppi: H
+  hakusana: päivähuove
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_1cd624ce3478872a48bf5232ff1fedb6
+  tyyppi: V
+  hakusana: päivähuovet
+  sanaluokka: s.
+- vks_id: VKS_a4a1c0f2875d2150c2afbe872707b486
+  tyyppi: H
+  hakusana: päiväinen
+  sanaluokka: a., s.
+  headword: päiväinen
+  pos: a.
+  glosses: []
+  citations:
+  - source: VT 1933
+    quote: käsky, joka vakuutti veisaajille heidän jokapäiväiset tarpeensa,
+  - source: VT 1992
+    quote: säädöksen, joka määräsi laulajien päivittäiset vuorot
+  - source: Björk 1801a 117
+    quote: olemma me Jesuxesa walitut yhdexi eläwäxi seurakunnaxi, joka päiwäisesä Evangeliumisa kutzutan
+      taiwan waldakunnaxi ja wiinamäexi
+  - source: Björk 1801a 135
+    quote: Se sokia mies, josta päiwäisesä Evangeliumisa puhutan, tunsi hänen sokeudensa
+  - source: LPet 1644b F2a
+    quote: Ehto rucouxet parandacon päiwäiset synnin tegot
+  - source: STS 1776 108
+    quote: '[Sateen enteitä:] Kuin onki-madot päiwäiseen aikaan maasta koolta hairawat eli nousewat'
+- vks_id: VKS_7a1d8520641a287262e836a0e8b40399
+  tyyppi: V
+  hakusana: päiväisesti
+  sanaluokka: adv.
+- vks_id: VKS_96e29fb74f89e27e7c551beb6da0fc0e
+  tyyppi: H
+  hakusana: päiväkausi
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Lju 1601 79
+    quote: otta mies toisen miehen äkehen – – ia äiestä päiuä caudhen
+  - source: Martti 120
+    quote: päiwän;
+  - source: Alm 1762 B1b
+    quote: näitä halastuita juuria on juuri hywin keitetty Päiwäcausi
+  - source: Alm 1772 B7a
+    quote: aiwan harwoin saapi [edeltävä ohje] jotacuta päiwäcautta ajatutta, cosca [pellavan] lijotusta
+      pitää lopetettaman
+  - source: Gan 1789 10
+    quote: Päiwä kauden pääsky lensi Häpeheldä hännän päähän
+- vks_id: VKS_48ba1ca6bc385d356b983ddfb51d2eee
+  tyyppi: H
+  hakusana: päiväkirja
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752l 3b
+    quote: Mitä tulee itze muotoon – – Päiwäkirjan pitämisesä stämpelöitzemisen ylitze
+  - source: As 1762f A3a
+    quote: Jos Hållimies on häpemätöin sanoisa matcustawaista wastaan – – nijn kirjoittacoon se matcustawainen
+      sen Päiwäkirjaan
+  - source: As 1762l 4
+    quote: pitä Directeurin welwollisuden oleman, Meidän Käskyläisillemme joca wuosi lähettää lyhykäisen
+      Diariumin eli päiwäkirjan hänen istuttamisin tulewista toimituxistansa, ja cuinga hän on täsä welwollisude
+  - source: As 1766d A3a
+    quote: pitä tästälähin kaikisa Maan-Tulleisa löytymän yxi – – Maan-Tullin Pää-Contoirilda seilattu
+      Annotationin Journal – – jotka Päiwäkirjat joka Kuusa pitä lähetettämän Maan-Tulli-Contoirihin
+  - source: As 1768h 4a
+    quote: Tulli Palweliain pitä – – erinäiseen päiwäkirjaan Alphabetin jälken ylöskirjoittaman matcustawaisten
+      nimet ja cotopaicat
+  - source: Laih 1768 16
+    quote: Euran Emä-kirkon ja sen alla olewaisten Cappelein päiwä-kirjat, cuolluitten ylitze – – osottawat,
+      millä tawalla ne mainitut 52 sielua owat tääldä poiscutzutuxi tulleet
+- vks_id: VKS_fa711810369422906495bb391ab20e08
+  tyyppi: H
+  hakusana: päiväkukko
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Flor 1702 D7a
+    quote: Yö-cuckoi woitta päiwä-cucoin laulamas
+- vks_id: VKS_30a68145e3366749b9f543ebbdf900bb
+  tyyppi: V
+  hakusana: päiväkukkoi
+  sanaluokka: s.
+- vks_id: VKS_b4a5d5d326288450efb3028e0aea59f7
+  tyyppi: V
+  hakusana: päiväkunnainen
+  sanaluokka: s.
+- vks_id: VKS_277a9f9d6117b686fa6f0447fd0232d7
+  tyyppi: H
+  hakusana: päiväkunnittain
+  sanaluokka: adv.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_ca12d9096442a4d4a1acae22d6b53c47
+  tyyppi: H
+  hakusana: päiväkunta
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 30:36
+  - Ms 17:1
+  - Ms 11:31
+  - Kn 19 reun.
+  - Kn 19 summ.
+  citations:
+  - source: VT 1992
+    quote: laidasta laitaan kolme päivänmatkaa
+  - source: Sor 1625 440
+    quote: Capernaumista oli sijhen saman Nain Caupungin yhden päiwäcunnan matka
+  - source: VT 1992
+    quote: siirsi tämän [vuohi- ja lammas]lauman kolmen päivämatkan päähän
+  - source: VT 1992
+    quote: siirtyi pysähdyspaikasta toiseen
+  - source: VT 1992
+    quote: tänään
+  - source: Flor 1702 D6a
+    quote: Wuo tiesi calan elämän; tuuli linnun päiwä cunnat
+- vks_id: VKS_a73cd089ff81925874a4f77b61333bc6
+  tyyppi: H
+  hakusana: päiväkuntainen
+  sanaluokka: a., s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: CCar 1628 H3b
+    quote: Palvelioiten, Palcapijcain, Päiväcunnaisten ia Tömiesten Oppi
+  - source: Tamm 1688 243
+    quote: Taiwasa on meillä Isänmaa, Mailmasa wierasten Maja; älä nijn suostu tähän päiwäcundaiseen Majaan,
+      ettäs tulet poiskäätyxi Taiwallisen Isänmaan Halusta
+- vks_id: VKS_2b0be888cb841ae7e3fbab28b7ef4dd2
+  tyyppi: V
+  hakusana: päivälinen
+  sanaluokka: s., a.
+- vks_id: VKS_e585d98b57d707cb597a6cc2ad8dfd54
+  tyyppi: H
+  hakusana: päivällinen
+  sanaluokka: s., a.
+  headword: päivällinen
+  pos: ''
+  glosses:
+  - Ms 43:25
+  citations:
+  - source: Lju 1609 159
+    quote: Lapsen oluet mahta pidhetä yhdelle atrialle eli päiuälliselle
+  - source: Koll 1648 278
+    quote: yxi – – päewallisen aica
+  - source: Varia 1644 K1a
+    quote: Ongo aica päiwällist pitä
+  - source: Varia 1644 K7a
+    quote: Cusas eilen olit – – Cohta jälken päiwällisen
+  - source: Flor 1702 D1b
+    quote: '[Köyhällä on] murhe murkinasta, poru päiwälisest, itcu illalisest'
+  - source: Wirz 1778 48
+    quote: että päiwällisen aika on lähestynyt, niin käykäm me ensin ruaalle
+- vks_id: VKS_a53ef2e7a7280a94405c0013e691743c
+  tyyppi: H
+  hakusana: päivällisesti
+  sanaluokka: adv.
+  headword: päivällisesti
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1804e A2b
+    quote: Tapauxisa, että Julkinen työmjes tainkaltaisten töidän edästä ansaitis suurembata päiwän-palckaa
+      kuin tawallinen on – – ulosmäärätään kuinga paljon hän päiwällisesti saapi nautita, jota ynnä sen
+      tawal
+- vks_id: VKS_953189cde0ab778ef69260167d422c2b
+  tyyppi: H
+  hakusana: päivällistää
+  sanaluokka: v.
+  headword: päivällistää
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_e2e424e4cc9b93a8f242cc2407275ac8
+  tyyppi: H
+  hakusana: päiväluku
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 14:34
+  - eli wähimmäxikin 12 wuorocautta tarwitaan liotta pellawia cohti lämbymäsä järwiwedesä – – Yxi ymmärtäwäinen
+    huoneen-haldia otta cuitengin waarin weden lämbeydestä eli kylmydestä – – lisäten eli wäheten sen
+    jälkeen päiwä-lugun
+  citations:
+  - source: Forseen 1738 376
+    quote: uloswedetän lyhykäisesti sisällepito, nijstä kirjallisista syistä ja todistuxeista, cuin he
+      heidän sisällepanoins siwusa edestuonet owat, jocainen heidän wuosi ja päiwä luguns jälken
+  - source: RWL 1759 282
+    quote: ','
+  - source: RWL 1808 305
+    quote: päiwä-lucuns;
+  - source: Alm 1749 B3b
+    quote: 14 eli wähimmäxikin 12 wuorocautta tarwitaan liotta pellawia cohti lämbymäsä järwiwedesä – –
+      Yxi ymmärtäwäinen huoneen-haldia otta cuitengin waarin weden lämbeydestä eli kylmydestä – – lisäten
+      eli wäh
+  - source: As 1798c 10
+    quote: taitawat kaikki nämät lijat päiwätyöt waihetetuxi tulla muitten tekoin kanssa, Herran Kartanon
+      tarwetten jälkeen, ainoastansa, ettei päiwäluku tule lisätyxi eli wähetyxi
+  - source: Ika 1659 185
+    quote: '[Jeesus haudattiin] Ehtolla samana Päiwänä cuin hän ristinaulittijn, joca meidän päiwä lukum
+      jälkeen lange Pitkän Periandain päälle'
+- vks_id: VKS_fa7a8b2624c09e9fb1c39265c9671301
+  tyyppi: V
+  hakusana: päivämakso
+  sanaluokka: s.
+- vks_id: VKS_10a6c0aad326304b62564a1e5ead147f
+  tyyppi: H
+  hakusana: päivämaksu
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752j A3a
+    quote: '[Valvojan tulee] totutta samat miehet ensisti alusa krouwembaan, ja sitte tarckambaan työhön,
+      sen päiwä-palcan eli maxon edestä, cuin muutkin saman työn edestä saawat'
+- vks_id: VKS_3ecf8a1c3b76f770ae500ffa64335700
+  tyyppi: H
+  hakusana: päivämatka
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1689b A1b
+    quote: muutamain Päiwän matcain jälken [keisarin joukot] perindö Wihollisen siellä löytä osaisit
+- vks_id: VKS_07473c965087069cb7305a3bc8e75ff2
+  tyyppi: H
+  hakusana: päivämies
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 19:13
+  - Ms 22 summ.
+  citations:
+  - source: Raj 1654b K1b
+    quote: cosca jocu teke lijton päiwä miehen cansa andaxens päiwä palcan työstäns nijn se saa sen cuin
+      määräxi tehty on
+  - source: Raum 1674 84
+    quote: puhun minä myös Wircamiehistä, Työmiehistä ja Päiwämiehistä, jotca – – [ovat] laiscat ja uscottomat
+      heidän Töisäns
+  - source: As 1723a C1b
+    quote: Päiwämiehet ja palkawäki, nijn myös Palcolliset ilman syytä owat cor-corgottanet [!] palcans
+  - source: As 1723a C1b
+    quote: '[Ei] yxikän päiwämies eli Waimo persona, tästälähin päiwä työn edest – – pidä råhkeneman pyytä
+      päiwä penningixi, enämbät, cuin yhden puol äyrin hopia raha joca Dalderin hopia raha wastan, cuin
+      Drängi '
+  - source: As 1729d A3a
+    quote: jos Asetus Palckawäestä – – tulis muutetuxi, ja Päiwämiehen Palcka Cahdexia [!] äyörin [!]
+      hopia raha wähätyxi
+  - source: As 1739e B1b
+    quote: Calanpyytäjäin, Päiwämiestein ja muittein Caupungein apumiestein – – tykönä – – [ei] mahda
+      enämmin heidän caswanneista lapsistans cotona olla wanhembains tykönä, cuin he codons ylöspitämisexi
+      ja ascar
+- vks_id: VKS_ee5b65b85c58210eebb2e8b6e119d900
+  tyyppi: V
+  hakusana: päivänen
+  sanaluokka: a.
+- vks_id: VKS_2ee88cd32cc397761f160ab42c6c986d
+  tyyppi: H
+  hakusana: päivänkakkara
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: JHaart 1765 Bb6a
+    quote: Hwitsippa. Anemone, nemorosa. Paiwan cackara [!], Wuohen silmä
+  - source: SKVR 1700-luv. lopulla XII
+    quote: '1'
+- vks_id: VKS_961294a149c977fa7a4622caa913dfd1
+  tyyppi: H
+  hakusana: päivänkarvallinen
+  sanaluokka: a.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_78ab7b6d4b44e947d5d87a8c9b10b637
+  tyyppi: V
+  hakusana: päivänkirja
+  sanaluokka: s.
+- vks_id: VKS_6db4cef79dfba81eff2ee03d2b0b43fc
+  tyyppi: H
+  hakusana: päivänkirppu
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_952941857cb1fda2ad40d08e3c14f66c
+  tyyppi: H
+  hakusana: päivänkoi
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 119
+    quote: ensin cointähti itzens osotta; sitte päiwän coi eli coitto
+- vks_id: VKS_84fddaaffeab094b09f28579e894a45b
+  tyyppi: H
+  hakusana: päivänkoite
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hemm 1605 M4b
+    quote: Päevän coittes,
+  - source: WK 1701 144:4
+    quote: Päiwän coittais
+  - source: Finno 1583 G2a
+    quote: O Jesu Christe – – ioca päiuän koittes Pilatuxen etehen talutettin
+  - source: As 1704 A2b
+    quote: Cosca nyt Hänen Cuningalinen Maij:tins sittecuin hän 6. Peniculma kijrust oli Marchinut, päiwän
+      coittesa, wastan caickein luulo, joutui Poltouskin Caupungin eteen
+- vks_id: VKS_e427a28c33f5f3065f33c1cce4066366
+  tyyppi: H
+  hakusana: päivänkoittama
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses:
+  - Sm 17:22
+  citations: []
+- vks_id: VKS_246607f063bd4368959b9b8edc499188
+  tyyppi: H
+  hakusana: päivänkoitto
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 119
+    quote: '[Kun] Auringo ylöskäypi, nijn ensin cointähti itzens osotta; sitte päiwän coi eli coitto'
+  - source: SW 1790 2:13
+    quote: Maan ääriin ast' ehk' pyrkisin, Jost' alkaa päiwän koitto, Jost' aamurusko walistaa
+- vks_id: VKS_cff57c815a7f9727cac47f0b4cefbfb0
+  tyyppi: H
+  hakusana: päivänlaskema
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses:
+  - päiuän laskemusta;
+  citations:
+  - source: Lju 1609 210
+    quote: Caicken sen tauaran ionga mies ia lupa cohta maxa ia eij laina sijnä tapahdu – – se sama pitä
+      iällens domittama
+  - source: Koll 1648 370
+    quote: päewän laskemata
+  - source: Koll 1648 370
+    quote: duomittacoon hänen neljäntoistakymmenen päewän perähän, ennen päewän laskemata, se welca ulwos
+      andaman
+  - source: Lju 1609 210
+    quote: enne
+  - source: Arndt 1732 171
+    quote: '[Jumalan rakkaus] on loppumatoin, corkiambi Taiwasta – – pidembi päiwän nousun ja laskeman
+      wäliä'
+  - source: Keksi 1677 5
+    quote: '[Tulva] Aitan oikiaan ojensi, Päin päiwän laskemalda, käänsi päin päiwän nousualle'
+- vks_id: VKS_e58789e55aa28c93d4e72ca2ad827bf4
+  tyyppi: H
+  hakusana: päivänlasku
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_bbe383e888f6e7401f9d2067b19243f7
+  tyyppi: V
+  hakusana: päivänmatka
+  sanaluokka: s.
+- vks_id: VKS_08a5e37b3edba3d2399f748db66259ac
+  tyyppi: H
+  hakusana: päivänmäärä
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Forseen 1738 23
+    quote: (
+  - source: RWL 1759 20
+    quote: ','
+  - source: RWL 1808 20
+    quote: )
+- vks_id: VKS_dad08836dc36f505ecc777ec32144d18
+  tyyppi: H
+  hakusana: päivännousu
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Arndt 1732 171
+    quote: '[Jumalan rakkaus] on loppumatoin, corkiambi Taiwasta – – pidembi päiwän nousun ja laskeman
+      wäliä'
+- vks_id: VKS_2cf14e0385fffad3b5a5293d373962d5
+  tyyppi: H
+  hakusana: päivännousualle
+  sanaluokka: adv.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Keksi 1677 5
+    quote: '[Tulva] Aitan oikiaan ojensi, Päin päiwän laskemalda, käänsi päin päiwän nousualle'
+- vks_id: VKS_3889fc17a6c2efdc3510a330bca9ee72
+  tyyppi: H
+  hakusana: päivänpaiste
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 264
+    quote: päivän-paiste
+  - source: Sor 1621 437
+    quote: Jos taas on caunis ilma ia päiwä paiste, nijn he sen taas wetäwät estexi, ettei he silloin
+      jouda mennä kirckon muilda asioilda, jotca heidän pitä toimittaman
+  - source: Sor 1621 960
+    quote: '[Savi] päiwän paistesta tule cowaxi, mutta Medenwaha, oliu ia mwt sencaltaiset, sijtä sulawat
+      ia pehmexi tulewat'
+  - source: Flor 1702 D3b
+    quote: Turkit tuulella hywät, pälsyt päiwäpaistella
+  - source: Alm 1705 A9a
+    quote: kirkas päiwän paist.
+  - source: Alm 1705 A9b
+    quote: päiw. paiste
+- vks_id: VKS_bafbea67942cbb254785f35db97ad65f
+  tyyppi: V
+  hakusana: päivänpaistet
+  sanaluokka: s.
+- vks_id: VKS_e85e04b7effb9f6612fbb99661a445ac
+  tyyppi: H
+  hakusana: päivänpalaus
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_86a6d2c1f6ed047f5bdca13567c67eb0
+  tyyppi: V
+  hakusana: päivänpalkka
+  sanaluokka: s.
+- vks_id: VKS_08037ce99e1311eb23f58b5e6f5b441b
+  tyyppi: V
+  hakusana: päivänpenninki
+  sanaluokka: s.
+- vks_id: VKS_898f5d5600396e57b0f525a6d365e284
+  tyyppi: H
+  hakusana: päivänpesä
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_52e7d6602a8e0de1f5ca2c389a091e9e
+  tyyppi: H
+  hakusana: päivänpimeys
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_8baa4bb04f6477d3ac06f743e55f79b7
+  tyyppi: H
+  hakusana: päivänrinne
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_719dbd046228310e730f8ad238e63460
+  tyyppi: H
+  hakusana: päivänrinta
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1750 A14b
+    quote: Maa-Päärynäin istuttamiseen aiwottu maa pitä oleman ylhäinen ja Etelän puolella eli Päiwän
+      rinnasa
+  - source: Alm 1766 B5b
+    quote: '[Pihlajantaimet] Menestywät parhajn warjosa, mutta kujwettuwat päiwän rinnasa'
+  - source: Gadd 1768 10
+    quote: Schorzonera kylwetään samanlaiseen maahan [kuin retiisit], waan tajembaan ja paremmin päiwän
+      rindaan
+  - source: Laur 1773 6
+    quote: Jos maankappale johon ne [perunat] istutetaan on etäläänpäin wierewä, eli päiwärinda, nijn
+      on se parembi
+- vks_id: VKS_e579180d4dd2d3dc3538278a492ed75d
+  tyyppi: H
+  hakusana: päivänseisominen
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1799 A16b
+    quote: '[Jos joka neljäs vuosi on karkausvuosi] Päiwäntasauxet ja Päiwän-Seisomiset ej tule sisällelangemaan
+      samoina Päiwinä, waan enämmin ja enämmin wetämään itsiäns takaperin'
+  - source: Alm 1799 B3a
+    quote: '[Caesar ja Sosigenes] asetit wuoden alun sjihen luultuun ja ej oikian Päiwän-Seisomiseen,
+      joka olis ollut enämmin luonnollinen'
+  - source: Alm 1799 B3a
+    quote: '[Juliaanisessa ajanlaskussa] oli Taiwaan Pää-Punktit, Päiwän-Seisomiset ja Päiwän-Tasauxet,
+      perustuxena'
+- vks_id: VKS_2b3d46e754b984be3324aa4a45dfdefc
+  tyyppi: H
+  hakusana: päivänsäde
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_98ef78db3db1454f55894b47513b5c03
+  tyyppi: H
+  hakusana: päiväntasaus
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses:
+  - päiwää jonakuna wuonna piti ulossuljettaman, njin että Päiwän-Tasaus jällenstuli sen 21:nen päiwän
+    päälle Maalis-Kuusa
+  citations:
+  - source: AAchr 1760a 26
+    quote: Päiwän Tasaus ulconaisis Ajan-tiedois on se, cosca Päiwät ja Yöt caxi kerta Wuodes joutuwat
+      yhden pituisixi
+  - source: Alm 1799 A16b
+    quote: '[Jos joka neljäs vuosi on karkausvuosi] Päiwäntasauxet ja Päiwän-Seisomiset ej tule sisällelangemaan
+      samoina Päiwinä, waan enämmin ja enämmin wetämään itsiäns takaperin'
+  - source: Alm 1799 B3a
+    quote: '[Juliaanisessa ajanlaskussa] oli Taiwaan Pää-Punktit, Päiwän-Seisomiset ja Päiwän-Tasauxet,
+      perustuxena'
+  - source: Alm 1799 B4a
+    quote: 10 päiwää jonakuna wuonna piti ulossuljettaman, njin että Päiwän-Tasaus jällenstuli sen 21:nen
+      päiwän päälle Maalis-Kuusa
+  - source: AAchr 1760a 26
+    quote: Sijnä hengellises Ajan-tiedos on myös caxi erinomaista Päiwän Tasausta ettei kellän tulis työllämbi
+      ja rascambi Päiwä pitkistymän, cuin sowelias olis
+  - source: AAchr 1760a 29
+    quote: owat myös Jumalan Lasten wälillä erinomaisemmatkin Päiwän Tasauxet sijnä, ettei he ainoastans
+      ruumillisesti mutta myös hengellisestickin candawat toinentoisens cuormaa
+- vks_id: VKS_59b34a85d56da608bf0a21ebdfc16b9e
+  tyyppi: H
+  hakusana: päiväntasauslinja
+  sanaluokka: s.
+  headword: päiväntasaus
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1799 A16a
+    quote: Wuoden pituus, eli Aika – – esimerkixi, sjitä kuin Auringon Wälipunkti oleskelee Päiwän-Tasaus-Liniasa
+      Kewäällä, sjihen asti että se jällenstulee sjihen tulewana Kewänä – – on tarkimbain waarinottamis
+- vks_id: VKS_f65633142e7a3f17504c06afcbde98b7
+  tyyppi: V
+  hakusana: päivänteko
+  sanaluokka: s.
+- vks_id: VKS_51b22c4a9ef577bac69659d6bff9e64e
+  tyyppi: H
+  hakusana: päiväntieto
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: Gan 1783 14
+    quote: Kynsillinen wei päiwän tiedon pellon parannuxen päältä? Wast. Haukka wei kukon tunkiolta
+- vks_id: VKS_58197c6dba95f5eb87f31e852b970536
+  tyyppi: H
+  hakusana: päivänvalo
+  sanaluokka: s.
+  headword: päivän
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1690c A2b
+    quote: nimitetyn Acciisin Palwelian pitä oleman Mylly Huonen tykönä Suwella nijncauwan cuin Päiwän
+      Walo on
+  - source: As 1691b A3b
+    quote: Älkän yxikän Mylläri rohietco wastanottaman jotakin Jauhottaxens muilla hetkillä Päiwäsä, kuin
+      Kellon 7. lyömästä Aamulla, 7. lyömän asti Ehtona; Mutta nijnä Wuoden aicona, cuin nijllä hetkillä
+      jo pim
+  - source: Weg 1747 60
+    quote: 'cosca Jesus Hengelläns on sydämmeen sian walmistanut ja tullut sijhen asuman, silloin wasta
+      caicki nämät [uskoon tulemisen elämykset] sielulle sisällisesti ikänäns cuin päiwän walosa itzens
+      asettawat '
+- vks_id: VKS_f44f24811c7b48b4c08619c16e2d5caa
+  tyyppi: V
+  hakusana: päiväpaiste
+  sanaluokka: s.
+- vks_id: VKS_b67ca3818d711dc12f56019995c7f5cd
+  tyyppi: V
+  hakusana: päiväpaistet
+  sanaluokka: s.
+- vks_id: VKS_ef1fb499162143f117076e5768f07d7a
+  tyyppi: H
+  hakusana: päiväpalkka
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Sor 1621 413
+    quote: )
+  - source: Hemm 1605 F5b
+    quote: Edhes tulid qvin hetken olid työs, Paidz luulons said täödhen päeväpalcan
+  - source: WK 1701 201:4
+    quote: päiwäpalcan
+  - source: Raj 1654b K1b
+    quote: cosca jocu teke lijton päiwä miehen cansa andaxens päiwä palcan työstäns nijn se saa sen cuin
+      määräxi tehty on
+  - source: Tamm 1688 137
+    quote: Päiwäpalcan ajattelemus huojendacon päiwän Työt
+  - source: As 1742h B3b
+    quote: olcon Kylän-Wanhimmalle ja Kylänmiehillä walda, palcata sen wastahacoisen edestä työmiehiä,
+      ja sitte Päiwä palcan ynnä sackoin canssa häneltä ulos waatia
+- vks_id: VKS_12ecc593b672bf8afa796f354eec88e8
+  tyyppi: H
+  hakusana: päiväpenninki
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hemm 1605 F5b
+    quote: Täys päevä penning culleng laske
+  - source: WK 1701 201:3
+    quote: päiwä penning
+  - source: Hemm 1605 F5b
+    quote: Edks määrän päevä penningist cansan
+  - source: WK 1701 201:5
+    quote: päiwän penningist
+  - source: Sor 1621 401
+    quote: 'Päiwäpenningi täsä [vertauksessa] eij merkitze ansaittua palcka: Mutta armon palcka, joca
+      armosta annetan eij työn tähden, mutta lupauxen tähden'
+  - source: As 1723a C1b
+    quote: '[Ei] yxikän päiwämies eli Waimo persona, tästälähin päiwä työn edest – – pidä råhkeneman pyytä
+      päiwä penningixi, enämbät, cuin yhden puol äyrin hopia raha joca Dalderin hopia raha wastan, cuin
+      Drängi '
+- vks_id: VKS_5a4c0b8b810a4836c4f34dde9049288c
+  tyyppi: H
+  hakusana: päiväraha
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1739e C2a
+    quote: Ei yxikän Päiwämies, olis se Mies eli Waimon puoli, mahda tästä lähin hänen Päiwätyöns edestä
+      – – waatia corkiamba päiwä rahaa, cuin cungin maan Taxa sisälläns pitä
+  - source: As 1757o B3b
+    quote: ne joilla on päiwäraha Cuusitoistakymmendä äyriä ja enämbi, maxawat yhden Talarin
+  - source: Polon 1797 64
+    quote: Sotamiesten päiwä-rahan ja palkan ulosjakamisen kanssa, menetetään endisen tawallisuuden jälkeen
+  - source: Polon 1797 106
+    quote: '[Upseeri] palkitkoon omaisuudestansa sen wahingon, kuin joku siitä joukosta matkaan saattaa,
+      ja ottakoon sitten palkkion sen edestä, wiallisen päiwä- eli ruoka-rahasta'
+- vks_id: VKS_03c7cad23d3af77770c8b24133cf70bd
+  tyyppi: V
+  hakusana: päivärinta
+  sanaluokka: s.
+- vks_id: VKS_0fe1a964dda73152c760940dadd0ec02
+  tyyppi: V
+  hakusana: päivästi
+  sanaluokka: adv.
+- vks_id: VKS_70152882ac566187cb7a88194368dd84
+  tyyppi: V
+  hakusana: päivästää
+  sanaluokka: v.
+- vks_id: VKS_5b5ffdfe4621b4df9bef32ea336a0aed
+  tyyppi: H
+  hakusana: päiväteko
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1684b A3b
+    quote: Ei yxikän pidä myös Talonpoica rasittaman kyyteilla ja ajamisilla ylitze heidän oikia ja Crunun
+      maan kirjasa nimitettyä päiwätecoa
+  - source: As 1684b A3b
+    quote: tahto wero Talonpoica helpotta händäns sijtä waiwasta, ja sopia Officerin canssa ja täyttä
+      päiwän tegon rahalla, nijn hänen pitä se nijn corkiasti lunastaman cuin yxi päiwä Työ taita maxaa
+  - source: As 1684b B4b
+    quote: Kyydeillä ja ajoilla ei pidä myös jocu Officerari rasittaman hänen Wircans puolest suotua Talonpoicaans,
+      ylitze heidän oikia ja Crunun Maan Kirjas nimitettyä Päiwätekoo
+  - source: As 1684b B4b
+    quote: Crunun Talonpoica ei pidä waadittaman corkiammast maxaman Päiwätecoo cuin colmella Markalla
+      Cupari Rahalla
+- vks_id: VKS_0cb2c8134fee6057956409babbf71a73
+  tyyppi: H
+  hakusana: päivätraktamentti
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1757m B4a
+    quote: ettei Officerari ja ne hänen canssansa commenderatut rahan puutoxen tähden, että persedeleitä
+      sisällelunastaa, mahda tulla macamaan Cruunulle aiwan rascaaxi rasituxexi päiwä tractamenttein tähden
+  - source: As 1762ä B2a
+    quote: jos muita jaloja miehiä cutzutaan, olcoon Rijta-miehet welcapäät heidän Päiwä-tractamentinsä
+      eli rawindonsa ja Macta-rahansa [!] maxamaan, Deputation coettelemuxen jälkeen
+  - source: As 1767a 3a
+    quote: Rijtaweljet olkon welkapäät maxaman Compromissariuxille Kydin ja Päiwä-Tractamendin sowitetun
+      itzekungin säädyn ja arwon jälken
+  - source: As 1769a 112
+    quote: Electorit ylitze heidän oikeuttans ja ilman Porwarein suostumusta, owat määränet Pormästar
+      Hagertille 10 Dahl. Hopia-Raha päiwä-tractamentixi
+  - source: As 1803d 10
+    quote: ne Expeditionin-Taxasa ja muisa Asetuxisa määrätyt – – Matka- ja Päiwä-traktamentit
+- vks_id: VKS_aa8e506266f4b1d8740f3e724946fa53
+  tyyppi: H
+  hakusana: päivätyö
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses:
+  - Ms 5:14
+  citations:
+  - source: As 1584 1
+    quote: '[Kestikievarinpitäjille annetaan vapaus] kaikist vlos tegoist – – Samalmoto Gärtist, Porleist,
+      Aioist, päiwätöild, vloskiriotuxist ia muusta pienist auwyst'
+  - source: As 1593 1
+    quote: crunun wero, skytyjoxot, päiwätööt, aiot ia muut vlgosteghot
+  - source: Lju 1601 59
+    quote: Taita isännän palkolliset sairasna mata, ia häne
+  - source: Koll 1648 100
+    quote: päewätöistä
+  - source: Koll 1648 438
+    quote: Rohkene jocu useamman, colme päewä työtä mahan langetta, Nijn täyttäkään päewä työnsä, ja päälisexi
+      colmet marca
+  - source: As 1665c A4a
+    quote: '[Kuparirahan] iälkin myös caicki maan calut, palka ia päiwä työt, nin hywin cuin cauppa miesten
+      calut owat arwatud'
+- vks_id: VKS_077de334a44ff2d3e5eed9e1d1544176
+  tyyppi: H
+  hakusana: päivätyölippu
+  sanaluokka: s.
+  headword: päivätyö
+  pos: ''
+  glosses: []
+  citations:
+  - source: AHF 1789 266
+    quote: pitä ne kylän upserit, jotka wahtipäiviä kirjoittanet ovat, tuoman nyt tänne ne samat Päivätyö
+      Liput että ne surehen kirjahan, joka on Pitäjän yhteinen kirja, tulisi ylöspannuxi
+- vks_id: VKS_0da7106e52ac33b80bcd9b3c7cb6cc67
+  tyyppi: H
+  hakusana: päivätyönlasku
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798c 24
+    quote: Sakko tule sitte kohta rikoxen jälkeen rangaistus-kirjaan kirjoitetuxi ja siinä luetuxi, niin
+      myös mielullisen maxon puuttuisa ulos otetaan joka wuotisesa päiwätyön laskusa, niinkuin muukin
+      puuttuwain
+- vks_id: VKS_a34e680d99d44e40e60dc569aa25910c
+  tyyppi: H
+  hakusana: päivätyönmies
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798c 6
+    quote: Yxi päiwä-työn mies mahta talwi päiwänä hakata yhden syllän Pryki puita 4 Kynärä pitudelta
+      ja 3 kynärätä korkeudelda
+  - source: As 1798c 7
+    quote: Jos joku Päiwä työn mies juhdan kanssa, eli ilman juhdata tule sitte kuin kello soinut on,
+      niin se luetaan hänelle ainoastansa puolexi päiwä työxi
+- vks_id: VKS_ad005eb81b0986a1b910fc53e14bbc7c
+  tyyppi: H
+  hakusana: päivätyönpalkka
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1730j A3a
+    quote: jos ennen nimitetty asetus Palcawäestä tulis muutetuxi, ja päiwä työn palca sen cautta corgotetuxi
+      eli wähetyxi, nijn pitä myös Soldatin päiwätyöt sen jälken tasoitettaman
+  - source: As 1730j A3b
+    quote: mahta Soldati tehdä 10. päiwätyötä Suwella ja 10. Talwella omalla ruallans, ja caxinkertaisest
+      sitä wastan Talonpojan rualla, josa samalla muoto waarin otettaman pitä, jos päiwätyön palca enätyxi
+      taic
+- vks_id: VKS_c8e47fa17d62a9564162d3dc6563ba2d
+  tyyppi: H
+  hakusana: päivätyönraha
+  sanaluokka: s.
+  headword: päivätyön
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1685b A1b
+    quote: muutamat Officerit – – Cuning:sen Maij:tin armollista Ajatusta wastan, joca on ollut kewittä
+      yhteistä Cansaa, etziwät nyt sitä samaa rasittaxens corkeimman Päiwätyön Rahan ulos waatimisella,
+      cuin ikän
+- vks_id: VKS_a9bca5ec900801a867169b4c7ea9d8a9
+  tyyppi: H
+  hakusana: päivätyöpulkka
+  sanaluokka: s.
+  headword: päivätyö
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1798c 17
+    quote: Lautapulkka seura lugunlaskosa päiwätyö pulkan myötä
+- vks_id: VKS_5e25220768c70506b8f5188d2578449a
+  tyyppi: H
+  hakusana: päivätä
+  sanaluokka: v.
+  headword: päivätä
+  pos: v.
+  glosses: []
+  citations: []
+- vks_id: VKS_51c0c3b8b444ed8d32786a6a93105dbd
+  tyyppi: V
+  hakusana: päivätöin
+  sanaluokka: a.
+- vks_id: VKS_894f0afbd99a52acbf71b6c473c3370f
+  tyyppi: H
+  hakusana: päivätön
+  sanaluokka: a.
+  headword: päivätön
+  pos: ''
+  glosses: []
+  citations:
+  - source: Hemm 1616 10
+    quote: Neidzen puhtad nisäised, Imetit san [!] ijäesen Päevättömän vanhan
+- vks_id: VKS_41ac2fe080acfb3421d0f4b0d520808b
+  tyyppi: H
+  hakusana: päiväväki
+  sanaluokka: s.
+  headword: päivä
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1775c 12
+    quote: jos joku on wastahakoinen päiwätöitä ja muuta palwellusta tekemän, nijn on Maamittareilla wapaus
+      sijhen päiwäwäkeä palkata
+- vks_id: VKS_4db7467ff149c0d2e8c5cf2a884d13db
+  tyyppi: H
+  hakusana: päiväys
+  sanaluokka: s.
+  headword: päiväys
+  pos: s.
+  glosses: []
+  citations:
+  - source: JlisP 264
+    quote: en dags-resa, Sotk.
+- vks_id: VKS_22834fce16d30e164a42abe8332dc901
+  tyyppi: V
+  hakusana: päivää
+  sanaluokka: adv.
+- vks_id: VKS_0bf94abe5e9dc90a6d8c50fe7d9e090a
+  tyyppi: V
+  hakusana: päivään
+  sanaluokka: adv.
+sana: []
+nimi:
+- vks_id: VKS_f20b580065bbec31be3db571470b8cda
+  tyyppi: H
+  hakusana: nimi
+  sanaluokka: s.
+  headword: nimi
+  pos: s.
+  glosses:
+  - Ms 20:7
+  - Ms 36:40
+  - Ak 28 jälk.
+  - Ms 34:14
+  - Ms 28:21
+  - Sm 1 jälk.
+  - Ms 47 jälk.
+  - Ms 16:31
+  citations:
+  - source: JlisP 233
+    quote: nimen nimeldä
+  - source: Ps 147:4
+    quote: )
+  - source: Sor 1621 221
+    quote: on se [Jordan] saanut nimen Cahdesta lähtestä – – yhden nimi oli Jor, ja toisen Dan
+  - source: Sor 1625 766
+    quote: Opeme täsä nijstä nimeistä cuin Lapsilla Castesa annetan – – pitä heidän andaman heille cunnialiset
+      Nimet
+  - source: Varia 1644 K8a
+    quote: Mikä sinun nimes on? Minun nimen on Styrbiörni
+  - source: Tamm 1688 A4b
+    quote: Tutkistelemus Jesuxen Nimestä
+- vks_id: VKS_e424ab6b28a60a70bae694b502e619a6
+  tyyppi: H
+  hakusana: nimijuhla
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: Alm 1798b 32
+    quote: Suuren Förstinnan Anna Pawlownan Nimi Juhla
+  - source: Alm 1800b 30
+    quote: Hänen Keisarillisen Kork. Suur Förstin Michail Pawlowitschin Nimi Juhla
+- vks_id: VKS_f38e23984a405eb986244624f61778a5
+  tyyppi: H
+  hakusana: nimikirja
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: Polon 1797 119
+    quote: wärwätty mies tekee Sotamiehen walan, niin myös Nimi-kirjaan eli Rullaan kirjoitetaan
+  - source: Polon 1797 128
+    quote: mies mahdetaisin ulos nimi-kirjasta lykättää ja lähimmäiseen Wärwättyyn Rygmenttiin poisannettaa
+- vks_id: VKS_f688b9d61508dc7d251f8a013be7cf6b
+  tyyppi: H
+  hakusana: nimikko
+  sanaluokka: s.
+  headword: nimikko
+  pos: s.
+  glosses: []
+  citations:
+  - source: GJCal 1755 10b
+    quote: Adam andoi Evallensa Nimen myöden mieliänsä; Sitten wanhemmat wacaiset Nimickonsa nimittiwät
+      Aiwan ehdolla omalla
+- vks_id: VKS_475b910aa86cad4ac159a7ee44636c38
+  tyyppi: H
+  hakusana: nimikristikunta
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: Björk 1801a 94
+    quote: Näistä tundemattomudeista on meidän nimi Christikundamme täytetty, niinkuin se syngiästä pimeydestä
+      täytetty Pakanain maa
+- vks_id: VKS_a4ef6625d3590b090678765f5fa8cfb8
+  tyyppi: H
+  hakusana: nimikristillisyys
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: Björk 1801b 65
+    quote: Tämän paljaan nimi christillisyden kelpamattomuden ja waarallisuden tahdoi nyt Jesus heidän
+      silmäinsä eteen laskeat
+- vks_id: VKS_3783e6c7e68e3c57628022234b7f3e45
+  tyyppi: H
+  hakusana: nimikristitty
+  sanaluokka: s., a.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: SWack 1732 35
+    quote: moni Nimi-Christitty pettä itzens surkiasti omilla wäärillä Luuloillans
+  - source: Weg 1747 436
+    quote: nijlle Nimi-Christityille ja cuiwettuneille Seuracun
+  - source: Weg 1749 424
+    quote: moni Nimi-Christitty – – tydyttele itzens sillä, cosca hän ainoastana on wapaa silmäin edes
+      nijstä julki synneistä
+  - source: AAchr 1761a 108
+    quote: pilckaista muutamat nimichristityt olit nijncuin ne pahimmat
+  - source: Varia 1780a 16
+    quote: Mitä säätyä päin hywänsä minä itseni käänän – – nijn löydän minä kaikki olewan nimi-Christityillä
+      täytettynä
+  - source: Björk 1801b 67
+    quote: Luulewat nimi christityt, että he eläwät
+- vks_id: VKS_d94e863039da348763224deaa4650eac
+  tyyppi: H
+  hakusana: nimilapsi
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: Weg 1747 114
+    quote: he ej ollet ainakaan ne totiset lapset – – waan ainoastans nimi-lapset
+- vks_id: VKS_b523df4d33551e4cb05550fa05fdc18b
+  tyyppi: H
+  hakusana: nimiloppu
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 233
+    quote: en sjuårig ren, Botn. Bor.
+- vks_id: VKS_b0ee1e574ddf6e7f2f2e79a035244a17
+  tyyppi: V
+  hakusana: nimindösmies
+  sanaluokka: s.
+- vks_id: VKS_5d9f96b6f8e0b1c869541eb35f7b90b5
+  tyyppi: H
+  hakusana: niminen
+  sanaluokka: a.
+  headword: niminen
+  pos: a.
+  glosses: []
+  citations:
+  - source: Björk 1801b 128
+    quote: Pakanoilla oli yxi mammona niminen epäjumala
+  - source: Björk 1801b 152
+    quote: ei taitta ulossanoa suulla eikä kynällä kirjoittaa, kuinga paljon rakkauden nimisiä töitä tehdän
+      Lähimmäistä wastan
+  - source: Hart 1752 5
+    quote: '[Kuninkaalle:] Olduas Tuoll'', olkoon onnex! Tulduasen terween Terwe – – [prinsseille] Carlelle
+      Sill Hahteinherrall Friedrichill kans Adolphille Nuorimmalle Nimiselles'
+- vks_id: VKS_ecbb2712560367989160fabd903638d8
+  tyyppi: H
+  hakusana: niminiettu
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: HLyra 1766 142
+    quote: '[Stenius] Puhutteli pienimmätkin, Jotka tunsi tarkimmasti Niminiettuhun nimitti'
+- vks_id: VKS_0ec9c37140ada0c8f9f8da267b798425
+  tyyppi: H
+  hakusana: niminnysmies
+  sanaluokka: s.
+  headword: niminnys
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1648 A4a
+    quote: '[Käskemme] Borgmestareita ia raadheia Caupungeisa, ia Nimindösmiehiä maalla – – että he ahkera'
+  - source: As 1655d A4b
+    quote: '[Pitää] Kirkoherrat, nimindös miehet ja Kirkon cuusi Miestä wisust cadzoman, että nimitetyt
+      colme Rucouspäiwä maalla pidetän'
+  - source: As 1723a A3a
+    quote: Peräncatzo Miehet Caupungeisa, Foudit ja Nimindös miehet Maalla
+- vks_id: VKS_04f9ed8adc7105d8d051dacdc2519cf1
+  tyyppi: H
+  hakusana: niminomattain
+  sanaluokka: adv.
+  headword: nimin
+  pos: ''
+  glosses:
+  - Ms 4:32
+  citations:
+  - source: JlisP 233
+    quote: ','
+  - source: STS 1776 147
+    quote: '[Ruotsin osat:] Ensimmäinen on Ruotzi niminomattain, 2. Göthin Waltakunta – – 4 Suomen Maa'
+  - source: STS 1776 173
+    quote: Finland, eli Suomi niminomattain, joka on Pohjan Maalta Merilännesä
+  - source: STS 1776 182
+    quote: Suomesa niminomattain, on kaxi Maakuntaa
+  - source: Westh 146
+    quote: osottau P. Pauali meille sen [ylösnousemuksen] yhdhen werdhaxi wedhetyn asian cansa, yhdhesä
+      loonnolisesa cappalesa, Niminomattain, yhdes siemenesä ionga kyluäiä kyluäpi
+- vks_id: VKS_8be20a659efc972d157f24946c661648
+  tyyppi: H
+  hakusana: nimintämies
+  sanaluokka: s.
+  headword: nimintä
+  pos: ''
+  glosses: []
+  citations:
+  - source: Sor 1621 1051
+    quote: joca on sarna wirgasa eij se saa olla cauppamies – – eikä nimendämies eli lucumies
+  - source: Koll 1648 129
+    quote: Cuningan Nimindämiesten, cukin alhosansa pitä tietämän ne jotca eij tee, cuin sanottu on
+  - source: Lju 1601 77
+    quote: nimitös miehet
+  - source: Koll 1648 204
+    quote: Nijdhen cahdhentoistakymmenen [lauta]miehen tule Nimindämiehen nimittä
+  - source: Martti 152
+    quote: ','
+  - source: Lju 1601 118
+    quote: nimitös miehen
+- vks_id: VKS_4b8188d9dabc5907d09d7ef0c5b2ba6b
+  tyyppi: V
+  hakusana: nimintömies
+  sanaluokka: s.
+- vks_id: VKS_f442e1d698137fe7e8e87b3c4c2aa6da
+  tyyppi: H
+  hakusana: nimipiispa
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: JlisP 233
+    quote: ','
+- vks_id: VKS_7dfbae60896f88c21fcce13126c884aa
+  tyyppi: H
+  hakusana: nimipäivä
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: GJCal 1755 10b
+    quote: '[Runo] Nimi päiwänä'
+- vks_id: VKS_0a68a8a6ce6e60a5642b1904fc737d00
+  tyyppi: H
+  hakusana: nimirulla
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1752k A2b
+    quote: Capitulantin nimi ja syndymä-paikka – – pitä silloin sisällekirjoitettaman yhteen erinäiseen
+      sitä warten tehtyyn Nimirullaan
+- vks_id: VKS_16be61cecec7a5b15d590b168b36a466
+  tyyppi: H
+  hakusana: nimiseppä
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_c1041dc503074e751b519ef6f8199349
+  tyyppi: H
+  hakusana: nimismiehenkartano
+  sanaluokka: s.
+  headword: nimismiehen
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1712d 1
+    quote: minä olen aiconut tulewaisen Wuoden Hengilugun Kirjoituxen pitä – – Pitäjäs, sen Nimismiehen
+      Cartanosa
+- vks_id: VKS_ddb77baca9da82dcaa77426320d7e46a
+  tyyppi: H
+  hakusana: nimismiehentalo
+  sanaluokka: s.
+  headword: nimismiehen
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1697b A4b
+    quote: Posti, Nimismiehen ia Gästgifwari talot – – pitä myös wädettämän Roteringihin
+- vks_id: VKS_6e6c3d46a1d928b5ed010dfe011ac15b
+  tyyppi: H
+  hakusana: nimismies
+  sanaluokka: s.
+  headword: nimis
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1584 1
+    quote: ne quin owat olluet nimitzmiehet ne pitä nytt pandaman Krouwarix
+  - source: Lju 1601 118
+    quote: Tappa irtahaine
+  - source: Martti 152
+    quote: Nimitös mieheldä,
+  - source: Koll 1648 205
+    quote: Nimindämies
+  - source: Lju 1601 131
+    quote: Jos nimis miehelle anneta
+  - source: Martti 171
+    quote: nimitös mies,
+- vks_id: VKS_d150b07ce18eb99b968fd37e7bbd4479
+  tyyppi: V
+  hakusana: nimisyys
+  sanaluokka: s.
+- vks_id: VKS_dffef85ca085fc257a1af77c55babb52
+  tyyppi: H
+  hakusana: nimitellä
+  sanaluokka: v.
+  headword: nimitellä
+  pos: v.
+  glosses:
+  - Kn 9 jälk.
+  - Ak 8 summ.
+  citations:
+  - source: Gan 1789 58
+    quote: (
+  - source: SKVR 1700-luv. VI
+    quote: '2'
+  - source: RWL 1759 164
+    quote: jos jocu lyö eli nimittele wanhembitans
+  - source: Forseen 1738 216
+    quote: anda häwäistös sanoja,
+  - source: RWL 1808 176
+    quote: sanoilla häwäise
+  - source: RWL 1759 324
+    quote: (
+- vks_id: VKS_119017504dfbf934c96cda8df84af637
+  tyyppi: V
+  hakusana: nimiten
+  sanaluokka: adv.
+- vks_id: VKS_5c760ec9ffab9fbfeaf43ebfe1c2f936
+  tyyppi: V
+  hakusana: nimitmies
+  sanaluokka: s.
+- vks_id: VKS_81867e1f8f3e59207b1cc08341d19129
+  tyyppi: V
+  hakusana: nimitos-
+  sanaluokka: ''
+- vks_id: VKS_7bcc4e580046aab3c989ba21d777ea41
+  tyyppi: V
+  hakusana: nimitsmies
+  sanaluokka: s.
+- vks_id: VKS_f16ebc02298daff0b597216bc724b13c
+  tyyppi: H
+  hakusana: nimitteleminen
+  sanaluokka: s.
+  headword: nimitteleminen
+  pos: s.
+  glosses: []
+  citations:
+  - source: Koll 1648 377 reun.
+    quote: Nimitteleminen eli pahat soimut ja sulmauxet
+- vks_id: VKS_3671d54022297580994d8e7eb72f4b35
+  tyyppi: V
+  hakusana: nimitten
+  sanaluokka: adv.
+- vks_id: VKS_290da6744f85236a91c5dcf0163a4038
+  tyyppi: V
+  hakusana: nimittäen
+  sanaluokka: adv.
+- vks_id: VKS_7df6ef0e1505b323cb876cae7f60e58f
+  tyyppi: H
+  hakusana: nimittäin
+  sanaluokka: adv.
+  headword: nimittä|in, -en
+  pos: ''
+  glosses: []
+  citations:
+  - source: As 1593 1
+    quote: monilaiset kandeet edhes tulewat – – mös muisa asiois, nimittäin, kyrkon tarpeis ia rakenuxis
+  - source: As 1615 A4a
+    quote: '[Matkustavaisten] pitä elatostans edzimän wieranholhojan tykenä, ja hänellen andaman maxon
+      sen edhest, Nimittäin jos hänellä on oma hewoisens, andacon colmet äyrie hevoisen ruast'
+  - source: Sor 1621 97
+    quote: täsä samasa paicasa, nimittäin, Bethabarasa Johannes on saarnanut
+  - source: Man 1646a B1a
+    quote: '[Päivien] lucu, nimitäin mondaco nijtä wuodes on, ennen sanottin'
+  - source: Koll 1648 494
+    quote: '[Oikeuden jäsenten pitää] heidhän ajatoxensa tietä sijnä asiasa andaman, Nimittäin, että se
+      joca alimmaisna istu, anda ensin hänen luulonsa'
+  - source: Petraeus 1649 C1a
+    quote: 'Affirmandi: Nijn, ita, nimittäin, nimirum'
+- vks_id: VKS_cd4c5a16f19b665111b0776a1a1215eb
+  tyyppi: H
+  hakusana: nimittäisin
+  sanaluokka: adv.
+  headword: nimittäisin
+  pos: ''
+  glosses: []
+  citations: []
+- vks_id: VKS_eed6f1c6a9b48cc883b26affd18ce7db
+  tyyppi: H
+  hakusana: nimittäjä
+  sanaluokka: s.
+  headword: nimittäjä
+  pos: s.
+  glosses: []
+  citations: []
+- vks_id: VKS_3d5bf427ca493c4de18eff58dc332a44
+  tyyppi: H
+  hakusana: nimittäminen
+  sanaluokka: s.
+  headword: nimittäminen
+  pos: s.
+  glosses: []
+  citations:
+  - source: As 1735c 4b
+    quote: '[Ettei kukaan voisi] ilman yhdängen erinomaisen asian nimittämistä, tehdä itzens – – sen epäluulon
+      alaisexi, että hänen edes cannettawa walituxens ei nijn paljon jostacusta – – wäärydestä, waan muista'
+  - source: Weg 1747 282
+    quote: '[Kaste tapahtuu] Nimeen Isän, Pojan, ja Pyhän Hengen – – caickein näiden corkiain Personain
+      erinäisellä nimittämisellä – – [muistutetaan] itze cungin Personan Hywän Työn suruus sitä Castettua
+      wastan'
+  - source: As 1752j F1a
+    quote: maiden ja muiden omaisutten nimittämisesä ja kirjoittamisesa
+  - source: Liz 1771 95
+    quote: '[Kirkonkokous] vijcko sitte Sarnastuolilta eteen tulevaisten asiain nimittämisellä, julkisesti
+      kuulutettin'
+  - source: As 1787a 2b
+    quote: wissit pitäjät, joidenga nimittämisen Directioni suosin ohitse menee
+  - source: Björk 1801b 8
+    quote: '[Älä] turhaan lausu sen suuren Jumalan nime, sen mitättömisä asioisa nimittämisestä ja suullansa
+      ottamisesta'
+- vks_id: VKS_ef9e3ba0865e5c84947253b53265d705
+  tyyppi: V
+  hakusana: nimittämätöin
+  sanaluokka: a.
+- vks_id: VKS_0ea475d8d76860550b2c49e4246a40de
+  tyyppi: H
+  hakusana: nimittämätön
+  sanaluokka: a.
+  headword: nimittämätön
+  pos: ''
+  glosses: []
+  citations:
+  - source: Sax 1776 10
+    quote: Cuinga monda, makiata ja nimittämätöindä iloa eikö se laupias Sielu maista
+- vks_id: VKS_de7f213f6a5f4c0207a8dfcf67732900
+  tyyppi: V
+  hakusana: nimittän
+  sanaluokka: adv.
+- vks_id: VKS_f759bcd1396e94a89fe53b44dea3473a
+  tyyppi: H
+  hakusana: nimittää
+  sanaluokka: v.
+  headword: nimittää
+  pos: ''
+  glosses:
+  - Ms 2:20
+  - Ms 21:3
+  - Ms 22:14
+  - Jh 3:1
+  - Ms 25:6
+  - Ms 23:16
+  - Ak 28 jälk.
+  - rek. g4a
+  citations:
+  - source: Sor 1625 757
+    quote: 'wielä nyt Castesa Lapsille annetan Nimi: Ja enimästä on nimitetyt Sugun iälkin'
+  - source: VT 1933
+    quote: annoin sinulle kunnianimen
+  - source: Weg 1747 237
+    quote: wanhemmat itze uloswalitzewat ja nimittäwät Nimen Lapsillens
+  - source: GJCal 1755 10b
+    quote: '[Jumala] andoi Adamille Ensin Nimen ensimmäisen – – Sitten wanhemmat wacaiset Nimickonsa nimittiwät
+      Aiwan ehdolla omalla'
+  - source: Cygn 1774 4
+    quote: Kuinga Hän [Jumala] miehen nimitti
+  - source: STS 1775 2b
+    quote: Muutamat owat siinä luulosa, että koska kielen sekoitus tapahtui – – niin yxi kielikunta kulki
+      tänne Suomehen, ja nimitti tämän Suoma
+- vks_id: VKS_ec9a7526abc3cefeb07ca22995b36ed9
+  tyyppi: V
+  hakusana: nimitusmies
+  sanaluokka: s.
+- vks_id: VKS_5643e1f1e4cb5feb68e6a6facdc1e4fd
+  tyyppi: H
+  hakusana: nimitys
+  sanaluokka: s.
+  headword: nimit|ys, -ös, -os
+  pos: s.
+  glosses: []
+  citations:
+  - source: Alm 1776 B2a
+    quote: moninaisia puita taitaan yhtäläisellen nimityxellen saadettaa, jolla pitkällisyttä wältetään
+  - source: Martti 117
+    quote: (
+  - source: Lju 1601 93
+    quote: ','
+  - source: Koll 1648 157
+    quote: )
+  - source: Lju 1601 24
+    quote: ','
+  - source: Koll 1648 35
+    quote: lautamieste
+- vks_id: VKS_735e6340fa05c782c555940964ebacea
+  tyyppi: H
+  hakusana: nimitysmies
+  sanaluokka: s.
+  headword: nimitys
+  pos: ''
+  glosses: []
+  citations:
+  - source: AHF 1555 5
+    quote: Wapahat mieheth, Papit, Nijmitys miehet – – ia caicki mwdt Meiden Crwnun weroliset Talonpoijat
+  - source: Lju 1601 24
+    quote: nimitos mieste
+  - source: Koll 1648 36
+    quote: maansamiehildä;
+  - source: Lju 1601 77
+    quote: nimitös miehet,
+  - source: Koll 1648 129
+    quote: Nimindämiesten;
+  - source: As 1593 1
+    quote: mahta krowari, nimitus eli lucumies nimittä monicat [vieraat] lähimäisin kylihin
+- vks_id: VKS_3f0b571d3f6409d338077bdfdd15ff51
+  tyyppi: H
+  hakusana: nimitä
+  sanaluokka: v.
+  headword: nimitä
+  pos: v.
+  glosses: []
+  citations:
+  - source: Koll 1648 505
+    quote: Caickein privilegeraittuen Personain asiat, nimittyin, Riddaritten joucon ja Wapaitten privilegiain
+      jälkehen
+  - source: As 1652 A3b
+    quote: Teille kaickille Meidhän Uskolisill Alimaisille, nijn myös muille, jotca täsä Waldacunnas ia
+      Nimityis Maanääris oleskelewat
+  - source: As 1673d C2
+    quote: '[Papinlesket] sawat nautita ja pitä heidän Miestens Cuoleman jälken, yhden Armo wuoden – –
+      jos he mutoin sillä wälillä woiwat edescatzo Tilan ja Palweluxet, kelwollisen Miehen cautta – –
+      nimitttynä [!'
+  - source: Alm 1747 B5a
+    quote: Ei cuitengan tahtonut Hänen Maj:tins nimitä ketäkän Cuningaxi Puolan
+- vks_id: VKS_034a5af1de33852c757a19d456544c00
+  tyyppi: V
+  hakusana: nimitäin
+  sanaluokka: adv.
+- vks_id: VKS_78886ecb45c2479e39c87ba5d1dafc37
+  tyyppi: V
+  hakusana: nimitöin
+  sanaluokka: a.
+- vks_id: VKS_f882026280e54ead1df07a25d09bf814
+  tyyppi: H
+  hakusana: nimitöinen
+  sanaluokka: a.
+  headword: nimitöinen
+  pos: a.
+  glosses: []
+  citations:
+  - source: Till 1692 71
+    quote: Peucalo eli isoi Sormi – – Keskimäinen – – Nimitöinen [sormi]
+- vks_id: VKS_aa4782e851c5f616047c367e9b05199e
+  tyyppi: V
+  hakusana: nimitön
+  sanaluokka: a.
+- vks_id: VKS_bbf36e32bf63b1dca6f51e6f55940e65
+  tyyppi: V
+  hakusana: nimitös-
+  sanaluokka: ''
+- vks_id: VKS_244e5524a11ba8f695c3eb269e24ac99
+  tyyppi: H
+  hakusana: nimiveli
+  sanaluokka: s.
+  headword: nimi
+  pos: ''
+  glosses: []
+  citations: []
