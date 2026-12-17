@@ -327,7 +327,7 @@ msgstr "eufonium"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:121
 msgid "hunting horn"
-msgstr "metzästystorwi"
+msgstr "metsästystorwi"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:122
 msgid "horn"
@@ -2058,7 +2058,7 @@ msgstr "Toissijainen puh.nro"
 #: Koha/Database/Columns.pm:186
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:21
 msgid "Preferred name"
-msgstr "Cutzumanimi"
+msgstr "Cutsumanimi"
 
 #: Koha/Database/Columns.pm:187
 msgid "Primary contact method"
@@ -2990,7 +2990,7 @@ msgstr "Walmis"
 
 #: Koha/ILL/Request.pm:690
 msgid "Mark completed"
-msgstr "Merkitze walmiixi"
+msgstr "Merkitse walmiixi"
 
 #: Koha/ILL/Request.pm:699
 msgid "Delete request"
@@ -3434,11 +3434,11 @@ msgstr "Boliwia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:6
 msgid "Bosnia Herz."
-msgstr "Bosnia ja Hertzegowina"
+msgstr "Bosnia ja Hertsegowina"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:6
 msgid "Botswana"
-msgstr "Botzwana"
+msgstr "Botswana"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:7
 msgid "Brazil"
@@ -3946,7 +3946,7 @@ msgstr "Saudi-Arabia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:23
 msgid "St Kitts & Nev."
-msgstr "Saint Kittz ja Newis"
+msgstr "Saint Kitts ja Newis"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:23
 msgid "St Lucia"
@@ -4014,11 +4014,11 @@ msgstr "Swazimaa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:26
 msgid "Sweden"
-msgstr "Ruotzi"
+msgstr "Ruotsi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:26
 msgid "Switzerland"
-msgstr "Sweitzi"
+msgstr "Sweitsi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:26
 msgid "Syria"
@@ -5381,7 +5381,7 @@ msgstr "Lisää tilauscori toimittajalle {vendor}"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:12
 #, perl-brace-format
 msgid "Search for vendor {vendor}"
-msgstr "Etzitään toimittajaa {vendor}"
+msgstr "Etsitään toimittajaa {vendor}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:69
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:72
@@ -5770,7 +5770,7 @@ msgstr "Lisää käyttäjiä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:726
 msgid "Select owner"
-msgstr "Walitze omistaja"
+msgstr "Walitse omistaja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:12
 #, perl-brace-format
@@ -7061,7 +7061,7 @@ msgstr "Walittuna päiwänä"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/labeledMARCdetail.tt:13
 #, perl-brace-format
 msgid "Labeled MARC details for {title}"
-msgstr "Otzicoidut MARC-tiedot nimeckeelle {title}"
+msgstr "Otsicoidut MARC-tiedot nimeckeelle {title}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:13
 #, perl-brace-format
@@ -8006,7 +8006,7 @@ msgstr "Elektronisten aineistojen hallinta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/erm/erm.tt:55
 msgid "Select user"
-msgstr "Walitze käyttäjä"
+msgstr "Walitse käyttäjä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/errors/errorpage.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/errors/errorpage.tt:23
@@ -8084,7 +8084,7 @@ msgstr "Päiwitetään tietocantarakennetta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/installer/step3.tt:28
 msgid "Select your MARC flavor"
-msgstr "Walitze MARC-formaatti"
+msgstr "Walitse MARC-formaatti"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/installer/step3.tt:31
 msgid "Selecting default settings"
@@ -8415,7 +8415,7 @@ msgstr "Caxiwaiheinen tunnistautuminen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/update-child.tt:8
 msgid "Choose adult category"
-msgstr "Walitze aicuisryhmä"
+msgstr "Walitse aicuisryhmä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/offline_circ/enqueue_koc.tt:7
 msgid "Add offline circulations to queue"
@@ -8728,29 +8728,29 @@ msgstr "Muockaa raporttia {reportname} ({id})"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:53
 msgid "Build a report, step 1 of 6: Choose a module"
-msgstr "Rakenna raportti, waihe 1/6: Walitze moduuli"
+msgstr "Rakenna raportti, waihe 1/6: Walitse moduuli"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:56
 msgid "Build a report, step 2 of 6: Pick a report type"
-msgstr "Rakenna raportti, waihe 2/6: Walitze raporttityyppi"
+msgstr "Rakenna raportti, waihe 2/6: Walitse raporttityyppi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:59
 msgid "Build a report, step 3 of 6: Select columns for display"
-msgstr "Rakenna raportti, waihe 3/6: Walitze näytettäwät sarackeet"
+msgstr "Rakenna raportti, waihe 3/6: Walitse näytettäwät sarackeet"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:62
 msgid "Build a report, step 4 of 6: Select criteria to limit on"
-msgstr "Raportti, waihe 4/6: Walitze rajoituskriteerit"
+msgstr "Raportti, waihe 4/6: Walitse rajoituskriteerit"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:65
 msgid "Build a report, step 5 of 6: Pick which columns to total"
 msgstr ""
-"Rakenna raportti, waihe 5/6: Walitze, mitkä sarackeet lasketaan yhteen"
+"Rakenna raportti, waihe 5/6: Walitse, mitkä sarackeet lasketaan yhteen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:68
 msgid "Build a report, step 6 of 6: Select how you want the report ordered"
 msgstr ""
-"Rakenna raportti, waihe 6/6: Walitze, miten haluat raportin järjestettäwän"
+"Rakenna raportti, waihe 6/6: Walitse, miten haluat raportin järjestettäwän"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:383
 msgid "Run"
@@ -8917,7 +8917,7 @@ msgstr "Causijulcaisut"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:6
 msgid "Search for vendor"
-msgstr "Etzi toimittajaa"
+msgstr "Etsi toimittajaa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:10
 msgid "Check expiration"
@@ -8948,7 +8948,7 @@ msgstr "Kiertolistacuitti nimeckeelle {title}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:8
 msgid "Preview routing list"
-msgstr "Esicatzele kiertolistaa"
+msgstr "Esicatsele kiertolistaa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:10
 msgid "New routing list"
@@ -9067,12 +9067,12 @@ msgstr "Luoja:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1730
 msgid "Select suggester"
-msgstr "Walitze ehdottaja"
+msgstr "Walitse ehdottaja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1733
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1738
 msgid "Select manager"
-msgstr "Walitze käsittelijä"
+msgstr "Walitse käsittelijä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/list.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/list.tt:40
@@ -9450,7 +9450,7 @@ msgstr "Asiacascuwien lataus"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:6
 msgid "Preview notice template"
-msgstr "Esicatzele wiestipohjaa"
+msgstr "Esicatsele wiestipohjaa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:7
 msgid "Notices"
@@ -9566,7 +9566,7 @@ msgstr "Latauxet"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:18
 msgid "Log viewer"
-msgstr "Lokien catzelu"
+msgstr "Lokien catselu"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/addbybiblionumber.tt:6
 msgid "Add to list"
@@ -10126,7 +10126,7 @@ msgstr "wäärä paicka"
 
 #: tools/inventory.pl:472
 msgid "unselected notforloan status"
-msgstr "walitzematon ei lainattawissa -tila"
+msgstr "walitsematon ei lainattawissa -tila"
 
 #: tools/inventory.pl:474
 msgid "missing"

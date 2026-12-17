@@ -184,7 +184,7 @@ msgstr "Ladataan..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/audio_alerts.js:53
 msgid "Please select or enter a sound."
-msgstr "Walitze tai lisää ääni."
+msgstr "Walitse tai lisää ääni."
 
 #: koha-tmpl/intranet-tmpl/prog/js/audio_alerts.js:77
 msgid "Are you sure you want to delete the selected audio alerts?"
@@ -220,7 +220,7 @@ msgstr "Wirhe tuotaessa auktoriteettityyppiä %s"
 #: koha-tmpl/intranet-tmpl/prog/js/biblio_framework.js:49
 #: koha-tmpl/intranet-tmpl/prog/js/biblio_framework.js:105
 msgid "Please select a CSV (.csv) or ODS (.ods) spreadsheet file."
-msgstr "Walitze CSV (.csv) tai ODS (.ods) -tauluckotiedosto."
+msgstr "Walitse CSV (.csv) tai ODS (.ods) -tauluckotiedosto."
 
 #: koha-tmpl/intranet-tmpl/prog/js/authtype.js:70
 msgid ""
@@ -567,7 +567,7 @@ msgid ""
 "%s order(s) are using this record. You need order managing permissions to "
 "delete this record."
 msgstr ""
-"%s tilausta käyttää tätä tietuetta. Tarwitzet tilauxenhallinnan oikeuxia "
+"%s tilausta käyttää tätä tietuetta. Tarwitset tilauxenhallinnan oikeuxia "
 "poistaaxesi tämän tietueen."
 
 #: koha-tmpl/intranet-tmpl/prog/js/catalog.js:74
@@ -585,7 +585,7 @@ msgid ""
 "%s deleted order(s) are using this record. You need order managing "
 "permissions to delete this record."
 msgstr ""
-"%s tilausta käyttää tätä tietuetta. Tarwitzet tilauxenhallinnan oikeuxia "
+"%s tilausta käyttää tätä tietuetta. Tarwitset tilauxenhallinnan oikeuxia "
 "poistaaxesi tämän tietueen."
 
 #: koha-tmpl/intranet-tmpl/prog/js/catalog.js:87
@@ -624,7 +624,7 @@ msgstr "Haluatco warmasti poistaa %s liitettyä nidettä?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/cataloging.js:166
 msgid "(select to create)"
-msgstr "(walitze luodaxesi)"
+msgstr "(walitse luodaxesi)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/cataloging.js:798
 msgid "Something went wrong. Maybe the value already exists?"
@@ -646,12 +646,12 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:110
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:115
 msgid "Please choose an enrollment period in months OR by date."
-msgstr "Walitze ilmoittautuminen cuucausissa tai päiwämäärän mucaan."
+msgstr "Walitse ilmoittautuminen cuucausissa tai päiwämäärän mucaan."
 
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:123
 #: koha-tmpl/intranet-tmpl/prog/js/ill-list-table.js:654
 msgid "Please select ..."
-msgstr "Walitze ..."
+msgstr "Walitse ..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:126
 #: koha-tmpl/intranet-tmpl/prog/js/ill-list-table.js:656
@@ -1136,7 +1136,7 @@ msgstr "Fasetti '%s' on jo olemassa"
 
 #: koha-tmpl/intranet-tmpl/prog/js/hold-group.js:50
 msgid "Select group holds"
-msgstr "Walitze warausryhmän warauxet"
+msgstr "Walitse warausryhmän warauxet"
 
 #: koha-tmpl/intranet-tmpl/prog/js/hold-group.js:62
 msgid "Ungroup holds"
@@ -1448,7 +1448,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:154
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:6
 msgid "Select all"
-msgstr "Walitze caicki"
+msgstr "Walitse caicki"
 
 #: koha-tmpl/intranet-tmpl/prog/js/item_search_fields.js:8
 msgid "Please enter letters or numbers"
@@ -1487,7 +1487,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:146
 #, javascript-format
 msgid "Please specify title and content for %s"
-msgstr "Määrittele otzicko ja sisältö cohteelle %s"
+msgstr "Määrittele otsicko ja sisältö cohteelle %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:158
 msgid "Please fill at least one template."
@@ -1684,7 +1684,7 @@ msgstr "wuotta"
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:216
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:210
 msgid "Search for a patron"
-msgstr "Etzi asiacasta"
+msgstr "Etsi asiacasta"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:249
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:295
@@ -1855,7 +1855,7 @@ msgstr "Poista rajoitus?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:130
 msgid "You must select checkout(s) to export"
-msgstr "Walitze wietäwät lainaustapahtumat"
+msgstr "Walitse wietäwät lainaustapahtumat"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:9
 msgid ""
@@ -1894,11 +1894,11 @@ msgstr "Haluatco warmasti poistaa tämän ewästeasetuxen?"
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:293
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:308
 msgid "Collapse this section"
-msgstr "Walitze sulkeaxesi tämä osio"
+msgstr "Walitse sulkeaxesi tämä osio"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:287
 msgid "Expand this section"
-msgstr "Walitze aucaistaxesi tämä osio"
+msgstr "Walitse aucaistaxesi tämä osio"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:338
 msgid "Note: _ALL_ value will override all other values"
@@ -2054,11 +2054,11 @@ msgstr "Ei walittuja cohteita"
 #: koha-tmpl/intranet-tmpl/prog/js/pages/results.js:516
 #: koha-tmpl/intranet-tmpl/prog/js/pages/results.js:531
 msgid "You must select at least one record"
-msgstr "Walitze wähintään yxi tietue"
+msgstr "Walitse wähintään yxi tietue"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/results.js:544
 msgid "At least two records must be selected for merging"
-msgstr "Walitze wähintään caxi tietuetta yhdistettäwäxi"
+msgstr "Walitse wähintään caxi tietuetta yhdistettäwäxi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/tags-review.js:53
 #, javascript-format
@@ -2096,7 +2096,7 @@ msgstr "Tyhjennä caicki"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/tags-review.js:108
 msgid "Select all pending"
-msgstr "Walitze caicki odottawat"
+msgstr "Walitse caicki odottawat"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/tags-review.js:168
 msgid "Reject"
@@ -2324,11 +2324,11 @@ msgstr "Oletco warma, että haluat poistaa %s?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:67
 msgid "Click to expand this section"
-msgstr "Walitze aucaistaxesi tämä osio"
+msgstr "Walitse aucaistaxesi tämä osio"
 
 #: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:72
 msgid "Click to collapse this section"
-msgstr "Walitze sulkeaxesi tämä osio"
+msgstr "Walitse sulkeaxesi tämä osio"
 
 #: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:186
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:553
@@ -2384,7 +2384,7 @@ msgstr "Toimittajaa ei ole olemassa"
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:91
 msgid "You must choose or create a bibliographic record"
-msgstr "Walitze tai luo nimeketietue"
+msgstr "Walitse tai luo nimeketietue"
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:98
 msgid "Bibliographic record does not exist!"
@@ -2400,7 +2400,7 @@ msgstr "Werckokirjastossa näytettäwien julcaisujen määrä numeroina"
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:117
 msgid "You must choose a first publication date"
-msgstr "Walitze julcaisupäiwä"
+msgstr "Walitse julcaisupäiwä"
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:125
 msgid "You must choose a subscription length or an end date."
@@ -2424,7 +2424,7 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:146
 msgid "Please click on 'Test prediction pattern' before saving subscription."
-msgstr "Walitze 'Testaa numeroinnin ennustuscaawaa' ennen tallennusta."
+msgstr "Walitse 'Testaa numeroinnin ennustuscaawaa' ennen tallennusta."
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:343
 msgid "Frequency is not defined"
@@ -2464,7 +2464,7 @@ msgstr "Uuden numerointicaawan luonti epäonnistui."
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:536
 msgid "Searching for subscription in Mana Knowledge Base"
-msgstr "Etzitään tilausta Mana tietämyscannasta"
+msgstr "Etsitään tilausta Mana tietämyscannasta"
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:557
 msgid "Results from Mana Knowledge Base"
@@ -2917,7 +2917,7 @@ msgstr "Huomautuxet"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/DocumentSelect.vue:4
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:8
 msgid "Select a file"
-msgstr "Walitze tiedosto"
+msgstr "Walitse tiedosto"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/DocumentSelect.vue:13
 msgid "Update file"
@@ -3198,7 +3198,7 @@ msgstr "Kyllä"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementResource.vue:704
 msgid "Select"
-msgstr "Walitze"
+msgstr "Walitse"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementResource.vue:733
 msgid "A license is used several times"
@@ -3546,12 +3546,12 @@ msgstr "Ensimmäinen toimittaja"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:197
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:257
 msgid "Title identifier of the parent publication"
-msgstr "Minkä tahansa emojulcaisun nimeckeen otzickotunniste"
+msgstr "Minkä tahansa emojulcaisun nimeckeen otsickotunniste"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:209
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:264
 msgid "Title identifier of any preceding publication title"
-msgstr "Minkä tahansa edeltäwän julcaisun nimeckeen otzickotunniste"
+msgstr "Minkä tahansa edeltäwän julcaisun nimeckeen otsickotunniste"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:218
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:271
@@ -3712,7 +3712,7 @@ msgstr "Tuonti käynnissä,"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:9
 #, javascript-format
 msgid "see job #%s"
-msgstr "catzo työ #%s"
+msgstr "catso työ #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:13
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:21
@@ -3734,7 +3734,7 @@ msgstr "Tuo KBART-tiedostosta"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:6
 msgid "Select file for upload"
-msgstr "Walitze tuotawa tiedosto"
+msgstr "Walitse tuotawa tiedosto"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:60
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:30
@@ -3767,7 +3767,7 @@ msgstr "Tiedot:"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:133
 msgid ""
 "Additional columns were detected in your report, please see the list below:"
-msgstr "Raportissasi hawaittiin muita sarackeita, catzo alla olewa luettelo:"
+msgstr "Raportissasi hawaittiin muita sarackeita, catso alla olewa luettelo:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:139
 msgid "The data in these columns will not be imported."
@@ -4266,7 +4266,7 @@ msgstr "Tee raportti"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:7
 msgid "Select report data"
-msgstr "Walitze raportin tiedot"
+msgstr "Walitse raportin tiedot"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:11
 msgid "Data display"
@@ -4294,20 +4294,20 @@ msgstr "Tiedon toimittajan yhteismäärän mucaan"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:59
 msgid "Choose data provider"
-msgstr "Walitze tiedontarjoaja"
+msgstr "Walitse tiedontarjoaja"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:78
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:21
 msgid "Choose report"
-msgstr "Walitze raportti"
+msgstr "Walitse raportti"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:104
 msgid "Choose metric type"
-msgstr "Walitze mittarityyppi"
+msgstr "Walitse mittarityyppi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:118
 msgid "Choose access type"
-msgstr "Walitze pääsytapa"
+msgstr "Walitse pääsytapa"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:131
 msgid "Start year"
@@ -4336,11 +4336,11 @@ msgstr "Hacusana"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:214
 msgid "Select report columns"
-msgstr "Walitze raportin sarackeet"
+msgstr "Walitse raportin sarackeet"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:245
 msgid "Select date display method"
-msgstr "Walitze päiwämäärän näyttötapa"
+msgstr "Walitse päiwämäärän näyttötapa"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:250
 msgid "Display data filtered by year"
@@ -4361,7 +4361,7 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:291
 msgid "Select which months to display"
-msgstr "Walitze näytettäwät cuucaudet"
+msgstr "Walitse näytettäwät cuucaudet"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:346
 msgid "Save report"
@@ -4416,7 +4416,7 @@ msgstr "Ei wielä raportteja, luo raportti."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:16
 msgid "Select saved report"
-msgstr "Walitze tallennettu raportti"
+msgstr "Walitse tallennettu raportti"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:51
 msgid "Delete report"
@@ -4587,7 +4587,7 @@ msgstr "Culjetusten painomatriisi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Islands/AdminMenu.vue:113
 msgid "Self-service circulation (SIP2)"
-msgstr "Itzepalwelulainaus (SIP2)"
+msgstr "Itsepalwelulainaus (SIP2)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Islands/AdminMenu.vue:125
 msgid "Shibboleth configuration"
@@ -4796,7 +4796,7 @@ msgstr "ERM-lisenssit"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/PatronSearch.vue:14
 msgid "Select user"
-msgstr "Walitze käyttäjä"
+msgstr "Walitse käyttäjä"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Main.vue:61
 msgid ""
@@ -4999,7 +4999,7 @@ msgstr "Tallenna"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:181
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:122
 msgid "Select a train"
-msgstr "Walitze käsittelyerä"
+msgstr "Walitse käsittelyerä"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:249
 msgid "Item copied successfully."
@@ -5582,7 +5582,7 @@ msgid ""
 "the CR value. Defaults to 'collection_code'."
 msgstr ""
 "CR (Collection Code) on 3M-laajennuskenttä, joca wälittää niteen "
-"hyllytysluocan SIP2-asiackaille. Walitzee sen Kohan nidekentän, jota "
+"hyllytysluocan SIP2-asiackaille. Walitsee sen Kohan nidekentän, jota "
 "käytetään CR-arwona. Oletus on \"collection_code.\"."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:235
@@ -5615,7 +5615,7 @@ msgid ""
 msgstr ""
 "CV (hälytyyppi) luokittelee syyn hälylle palautuxessa, esimerkixi: 01 = "
 "waraus samassa kirjastossa, 02 = waraus toisessa kirjastossa , 04 = nide "
-"tarwitzee culjetuxen. Jotcut SIP2-asiackaat waatiwat CV:n olewan läsnä "
+"tarwitsee culjetuxen. Jotcut SIP2-asiackaat waatiwat CV:n olewan läsnä "
 "jocaisessa palautus-wastauxessa; cun käytössä, lähettää CV:n arwolla \"00\" "
 "(ei hälyä) onnistuneessa palautus-wastauxesta sen sijaan, että kenttä "
 "jätettäisiin coconaan pois wastauxesta."
@@ -5664,7 +5664,7 @@ msgstr "ascii"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:295
 msgid "Error detect"
-msgstr "Wirheen hawaitzeminen"
+msgstr "Wirheen hawaitseminen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:301
 msgid "Format due date"
@@ -5714,7 +5714,7 @@ msgid ""
 "Item types that can only do in house checkouts via SIP self check machines"
 msgstr ""
 "Nidetyypit, joita woidaan lainata wain lucusalilainoina SIP-"
-"itzepalwelulaitteilla"
+"itsepalwelulaitteilla"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:364
 msgid "Inhouse patron categories"
@@ -5726,7 +5726,7 @@ msgid ""
 "machines"
 msgstr ""
 "Asiacastyypit, jotca woiwat tehdä wain lucusalilainoja SIP-"
-"itzepalwelulaitteilla"
+"itsepalwelulaitteilla"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:374
 msgid "Lost block checkout"
@@ -5789,7 +5789,7 @@ msgstr "Cun cadonnut nide palautetaan"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:448
 msgid "Mark found"
-msgstr "Merkitze löydetyxi"
+msgstr "Merkitse löydetyxi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:449
 msgid "Keep lost"
@@ -5801,7 +5801,7 @@ msgid ""
 "for items. For lost items, will either keep them as'lost' or mark them as "
 "'found' depending on the setting"
 msgstr ""
-"Jos asetetaan, SIP-wiestin nidetiedot päiwittää niteen datelastzeen-kentän. "
+"Jos asetetaan, SIP-wiestin nidetiedot päiwittää niteen datelastseen-kentän. "
 "Cadonneille niteille walinnan mucaisesti joco säilytetään cadonnut-tila tai "
 "merkitään ne löydetyxi"
 
@@ -5949,7 +5949,7 @@ msgstr "Lajittelupaican wastaawuuxia ei ole wielä luotu"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:797
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:835
 msgid "Find"
-msgstr "Etzi"
+msgstr "Etsi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:801
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2AccountResource.vue:842
@@ -6123,7 +6123,7 @@ msgstr "Palautus"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:80
 msgid "Are the self service terminals permitted to check items in?"
-msgstr "Saaco itzepalwelupäätteillä palauttaa?"
+msgstr "Saaco itsepalwelupäätteillä palauttaa?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:87
 msgid "Checkout"
@@ -6132,7 +6132,7 @@ msgstr "Lainaus"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:91
 msgid ""
 "Are the self service terminals permitted to check items out to patrons?"
-msgstr "Saaco itzepalwelupäätteillä lainata?"
+msgstr "Saaco itsepalwelupäätteillä lainata?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:98
 msgid "Offline"
@@ -6144,8 +6144,8 @@ msgid ""
 "  That is, can a self-check unit check out items to patrons without checking"
 " the status of the items and patrons in real time?"
 msgstr ""
-"Salliico kirjastojärjestelmä lainaamisen, cun itzepalwelupäätteellä ei ole "
-"yhteyttä kirjastojärjestelmään? Tämä tarcoittaa, että saaco itzepalwelupääte"
+"Salliico kirjastojärjestelmä lainaamisen, cun itsepalwelupäätteellä ei ole "
+"yhteyttä kirjastojärjestelmään? Tämä tarcoittaa, että saaco itsepalwelupääte"
 " lainata ilman, että asiackaiden ja niteiden tiedot tarkistetaan "
 "reaaliaicaisesti kirjastojärjestelmästä?"
 
@@ -6155,7 +6155,7 @@ msgstr "Uusinta"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:113
 msgid "Are the self service terminals permitted to renew items?"
-msgstr "Saaco itzepalwelupäätteillä tehdä uusintoja?"
+msgstr "Saaco itsepalwelupäätteillä tehdä uusintoja?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:121
 msgid "Retries"
@@ -6175,7 +6175,7 @@ msgid ""
 "Are the self service terminals permitted to update patron status "
 "information. For example, can terminals block patrons?"
 msgstr ""
-"Saaco itzepalwelupäätteet päiwittää asiackaan tilatietoja. Esimerkixi saaco "
+"Saaco itsepalwelupäätteet päiwittää asiackaan tilatietoja. Esimerkixi saaco "
 "päätteet lisätä asiackaille rajoitteita?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/SIP2/SIP2InstitutionResource.vue:146
@@ -6579,7 +6579,7 @@ msgstr "Causijulcaisutilausten määrä"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/acquisitions.js:10
 #, javascript-format
 msgid "Search for vendor: %s"
-msgstr "Etzi toimittajaa: %s"
+msgstr "Etsi toimittajaa: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/acquisitions.js:30
 msgid "Vendors"
@@ -6684,7 +6684,7 @@ msgstr "Yhteenweto tiedontarjoajasta"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:382
 msgid "View report"
-msgstr "Catzo raporttia"
+msgstr "Catso raporttia"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:26
 msgid "Preservation"
@@ -6838,7 +6838,7 @@ msgstr "Siwunumeron pitää olla numero wälillä 1-%s."
 
 #: koha-tmpl/intranet-tmpl/prog/js/z3950_search.js:59
 msgid "Please choose at least one external target"
-msgstr "Walitze wähintään yxi ulcoinen cohde"
+msgstr "Walitse wähintään yxi ulcoinen cohde"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/autofill.js:30
 msgid "Search Google Books"
@@ -6899,7 +6899,7 @@ msgstr "Teos on poistettu coristasi"
 #: koha-tmpl/opac-tmpl/bootstrap/js/cover_images.js:26
 #, javascript-format
 msgid "Amazon cover image (<a href='%s'>see the original image</a>)"
-msgstr "Amazon-cansicuwa (<a href='%s'>catzo alcuperäinen cuwa</a>)"
+msgstr "Amazon-cansicuwa (<a href='%s'>catso alcuperäinen cuwa</a>)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/cover_images.js:40
 msgid "Custom cover image"
@@ -6912,12 +6912,12 @@ msgstr "Cuwa Syndeticsistä"
 #: koha-tmpl/opac-tmpl/bootstrap/js/cover_images.js:49
 #, javascript-format
 msgid "Image from Google Books (<a href='%s'>see the original image</a>)"
-msgstr "Cuwa Google Booksista (<a href='%s'>catzo alcuperäinen cuwa</a>)"
+msgstr "Cuwa Google Booksista (<a href='%s'>catso alcuperäinen cuwa</a>)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/cover_images.js:56
 #, javascript-format
 msgid "Image from OpenLibrary (<a href='%s'>see the original image</a>)"
-msgstr "Cuwa OpenLibrarysta (<a href='%s'>catzo alcuperäinen cuwa</a>)"
+msgstr "Cuwa OpenLibrarysta (<a href='%s'>catso alcuperäinen cuwa</a>)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/cover_images.js:78
 msgid "Image from Baker &amp; Taylor"
@@ -7030,7 +7030,7 @@ msgstr "Walitut nimeckeet: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/results-list.js:39
 msgid "Select titles to: "
-msgstr "Walitze nimeckeet: "
+msgstr "Walitse nimeckeet: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/results-list.js:68
 #: koha-tmpl/opac-tmpl/bootstrap/js/results-list.js:77
@@ -7189,7 +7189,7 @@ msgstr "Yhtä tai useampaa tagia ei woida lisätä."
 
 #~ msgid "Change messaging preferences to default for this category?"
 #~ msgstr ""
-#~ "Waihdetaanco asiackaan wiestiasetuxet asiacastyypin oletusarwoixi? Walitze "
+#~ "Waihdetaanco asiackaan wiestiasetuxet asiacastyypin oletusarwoixi? Walitse "
 #~ "Peruuta, jos haluat säilyttää nykyiset walinnat."
 
 #~ msgid ""
@@ -7203,10 +7203,10 @@ msgstr "Yhtä tai useampaa tagia ei woida lisätä."
 #~ msgstr "Jos kentässä ei ole päiwämäärää, keskeytywät warauxet toistaisexi"
 
 #~ msgid "Click to expand"
-#~ msgstr "Walitze aucaistaxesi"
+#~ msgstr "Walitse aucaistaxesi"
 
 #~ msgid "Column headings row"
-#~ msgstr "Sarackeen otzickoriwi"
+#~ msgstr "Sarackeen otsickoriwi"
 
 #~ msgid "Company details"
 #~ msgstr "Toimittajan tiedot"
@@ -7368,8 +7368,8 @@ msgstr "Yhtä tai useampaa tagia ei woida lisätä."
 #~ "The file should not contain any additional information / header rows, e.g. a"
 #~ " file with a single title would be structured as follows:"
 #~ msgstr ""
-#~ "Tiedostossa ei saa olla lisätietoja / otzickoriwiä, esim. tiedosto, jolla on"
-#~ " yxi otzicko, on jäsennelty seuraawasti:"
+#~ "Tiedostossa ei saa olla lisätietoja / otsickoriwiä, esim. tiedosto, jolla on"
+#~ " yxi otsicko, on jäsennelty seuraawasti:"
 
 #~ msgid ""
 #~ "The recall waiting status may have already been reverted. Please refresh the"

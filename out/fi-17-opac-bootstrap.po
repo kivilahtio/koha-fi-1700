@@ -338,12 +338,12 @@ msgstr "Liittywä termi"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:37
 #, c-format
 msgid "(Earlier heading)"
-msgstr "(Aiempi otzicko)"
+msgstr "(Aiempi otsicko)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:39
 #, c-format
 msgid "(Later heading)"
-msgstr "(Myöhempi otzicko)"
+msgstr "(Myöhempi otsicko)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:41
 #, c-format
@@ -358,12 +358,12 @@ msgstr "(Säwellys)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:45
 #, c-format
 msgid "(Broader heading)"
-msgstr "(Laajempi otzicko)"
+msgstr "(Laajempi otsicko)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:47
 #, c-format
 msgid "(Narrower heading)"
-msgstr "(Suppeampi otzicko)"
+msgstr "(Suppeampi otsicko)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:49
 #, c-format
@@ -389,12 +389,12 @@ msgstr "Huomautuxet"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:113
 #, c-format
 msgid "used for/see from:"
-msgstr "catzo lähde:"
+msgstr "catso lähde:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:122
 #, c-format
 msgid "see also:"
-msgstr "catzo mys:"
+msgstr "catso mys:"
 
 #. BUTTON
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:141
@@ -667,7 +667,7 @@ msgstr "Cuwa Syndeticsistä"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:130
 #, c-format
 msgid "Image from Google Jackets"
-msgstr "Cuwa Google Jacketzista"
+msgstr "Cuwa Google Jacketsista"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/cover-images.inc:73
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:138
@@ -694,7 +694,7 @@ msgstr "Cuwa OpenLibrarysta"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:365
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:740
 msgid "See Baker & Taylor"
-msgstr "Catzo Baker & Taylorin tiedot"
+msgstr "Catso Baker & Taylorin tiedot"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/cover-images.inc:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:163
@@ -1148,7 +1148,7 @@ msgstr "Lisäämäsi asiacastiedot owat wirheelliset. "
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:16
 #, c-format
 msgid "The library you chose is invalid. "
-msgstr "Walitzemasi kirjasto on wirheellinen. "
+msgstr "Walitsemasi kirjasto on wirheellinen. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:18
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:168
@@ -1598,7 +1598,7 @@ msgstr "Cori"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:44
 msgid "Collect items you are interested in"
-msgstr "Walitze nimeckeet, jotca haluat"
+msgstr "Walitse nimeckeet, jotca haluat"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:53
@@ -1671,13 +1671,13 @@ msgstr "Mene sisälle ja tee omia listoja"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:114
 msgid "Self check out"
-msgstr "Itzepalwelulainaus"
+msgstr "Itsepalwelulainaus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:6
 #, c-format
 msgid "Self-checkout"
-msgstr "Itzepalwelulainaus"
+msgstr "Itsepalwelulainaus"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron = logged_in_user no_html = 1
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:134
@@ -2170,12 +2170,12 @@ msgstr "Sana"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:30
 #, c-format
 msgid "Earlier heading"
-msgstr "Aiempi otzicko"
+msgstr "Aiempi otsicko"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:32
 #, c-format
 msgid "Later heading"
-msgstr "Myöhempi otzicko"
+msgstr "Myöhempi otsicko"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:34
 #, c-format
@@ -2640,7 +2640,7 @@ msgstr "Löytyi Open Librarysta:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-checkout.inc:5
 #, c-format
 msgid "Select a download format"
-msgstr "Walitze tallennusmuoto"
+msgstr "Walitse tallennusmuoto"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-checkout.inc:14
 #, c-format
@@ -2789,7 +2789,7 @@ msgid ""
 "Usually the reason for freezing an account is old overdues or damage fees. "
 "If it appears that your account is clear, please contact the library."
 msgstr ""
-"Tawallisimmat syyt asiacastilisi lukitzemiselle on myöhässä olewat lainat "
+"Tawallisimmat syyt asiacastilisi lukitsemiselle on myöhässä olewat lainat "
 "tai maxamattomat aineiston corwausmaxut. Jos tiedoissasi ei ole mielestäsi "
 "epäselwyyxiä, ota yhteys kirjastoon asian selwittämisexi."
 
@@ -2905,7 +2905,7 @@ msgstr "Nimeke (Z-A)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:573
 #, c-format
 msgid "Select all"
-msgstr "Walitze caicki"
+msgstr "Walitse caicki"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/result-batch-controls.inc:15
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:77
@@ -2918,7 +2918,7 @@ msgstr "Tyhjennä caicki"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/result-batch-controls.inc:21
 #, c-format
 msgid "Select titles to:"
-msgstr "Walitze teoxet:"
+msgstr "Walitse teoxet:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/result-batch-controls.inc:26
 #, c-format
@@ -3627,7 +3627,7 @@ msgstr "Lähetä sähköposti"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/errors/errorpage.tt:92
 #, c-format
 msgid "To report this error, please contact the Koha Administrator. "
-msgstr "Woit ilmoittaa tästä wirheestä sähköpostitze ylläpitäjälle. "
+msgstr "Woit ilmoittaa tästä wirheestä sähköpostitse ylläpitäjälle. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:63
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:70
@@ -4191,7 +4191,7 @@ msgstr ""
 "code=\"j\"&gt;7786000200&lt;/subfield&gt; &lt;subfield "
 "code=\"q\"&gt;a&lt;/subfield&gt; &lt;subfield "
 "code=\"r\"&gt;2&lt;/subfield&gt; &lt;subfield "
-"code=\"s\"&gt;Achatz&lt;/subfield&gt; &lt;/datafield&gt; &lt;controlfield "
+"code=\"s\"&gt;Achats&lt;/subfield&gt; &lt;/datafield&gt; &lt;controlfield "
 "tag=\"001\"&gt;1&lt;/controlfield&gt; &lt;/record&gt; &lt;/marcxml&gt; "
 "&lt;publicationyear&gt;2001&lt;/publicationyear&gt; "
 "&lt;collectiontitle&gt;nouvelles&lt;/collectiontitle&gt; "
@@ -4207,7 +4207,7 @@ msgstr ""
 "&lt;datelastborrowed&gt;2019-07-18&lt;/datelastborrowed&gt; "
 "&lt;biblioitemnumber&gt;526315&lt;/biblioitemnumber&gt; "
 "&lt;permanent_location&gt;Secteur Adulte&lt;/permanent_location&gt; "
-"&lt;datelastzeen&gt;2019-07-18&lt;/datelastseen&gt; "
+"&lt;datelastseen&gt;2019-07-18&lt;/datelastseen&gt; "
 "&lt;withdrawn&gt;0&lt;/withdrawn&gt; &lt;itype&gt;LONG&lt;/itype&gt; "
 "&lt;notforloan&gt;0&lt;/notforloan&gt; "
 "&lt;biblionumber&gt;526315&lt;/biblionumber&gt; "
@@ -4257,7 +4257,7 @@ msgstr ""
 "code=\"b\"&gt;BIB&lt;/subfield&gt; &lt;subfield "
 "code=\"j\"&gt;7786004672&lt;/subfield&gt; &lt;subfield "
 "code=\"q\"&gt;a&lt;/subfield&gt; &lt;subfield "
-"code=\"s\"&gt;Achatz&lt;/subfield&gt; &lt;/datafield&gt; &lt;controlfield "
+"code=\"s\"&gt;Achats&lt;/subfield&gt; &lt;/datafield&gt; &lt;controlfield "
 "tag=\"001\"&gt;2&lt;/controlfield&gt; &lt;/record&gt; &lt;/marcxml&gt; "
 "&lt;publicationyear&gt;2005&lt;/publicationyear&gt; "
 "&lt;collectiontitle&gt;fleuve noir&lt;/collectiontitle&gt; "
@@ -4275,7 +4275,7 @@ msgstr ""
 "&lt;itemnumber&gt;2&lt;/itemnumber&gt; &lt;location&gt;Secteur "
 "Adulte&lt;/location&gt; &lt;itemcallnumber&gt;R ABE&lt;/itemcallnumber&gt; "
 "&lt;date_due&gt;&lt;/date_due&gt; &lt;itemlost&gt;0&lt;/itemlost&gt; "
-"&lt;datelastzeen&gt;2008-08-20&lt;/datelastseen&gt; "
+"&lt;datelastseen&gt;2008-08-20&lt;/datelastseen&gt; "
 "&lt;homebranch&gt;BIB&lt;/homebranch&gt; &lt;homebranchname&gt;Bibliothèque "
 "Jean Prunier&lt;/homebranchname&gt; "
 "&lt;biblionumber&gt;2&lt;/biblionumber&gt; "
@@ -4377,7 +4377,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:526
 #, c-format
 msgid "an identifier used to look up the patron in Koha"
-msgstr "Asiackaan etzimiseen tarcoitettu muuttuja"
+msgstr "Asiackaan etsimiseen tarcoitettu muuttuja"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:529
 #, c-format
@@ -4686,7 +4686,7 @@ msgstr ""
 "&lt;categorycode&gt;ADUEXT&lt;/categorycode&gt; "
 "&lt;borrowernumber&gt;419&lt;/borrowernumber&gt; &lt;lost&gt;0&lt;/lost&gt; "
 "&lt;branchcode&gt;BIB&lt;/branchcode&gt; "
-"&lt;amountoutztanding&gt;6&lt;/amountoutstanding&gt; "
+"&lt;amountoutstanding&gt;6&lt;/amountoutstanding&gt; "
 "&lt;description&gt;Adulte extérieur&lt;/description&gt; "
 "&lt;title&gt;M&lt;/title&gt; "
 "&lt;enrolmentperiod&gt;12&lt;/enrolmentperiod&gt; "
@@ -4709,7 +4709,7 @@ msgstr ""
 "&lt;itemnumber&gt;4454&lt;/itemnumber&gt; "
 "&lt;date_due&gt;2009-05-06&lt;/date_due&gt; "
 "&lt;barcode&gt;4765476&lt;/barcode&gt; "
-"&lt;datelastzeen&gt;2008-08-23&lt;/datelastseen&gt; "
+"&lt;datelastseen&gt;2008-08-23&lt;/datelastseen&gt; "
 "&lt;issuedate&gt;2008-08-23&lt;/issuedate&gt; &lt;title&gt;L'Île au "
 "trésor&lt;/title&gt; &lt;itemtype&gt;LITT&lt;/itemtype&gt; "
 "&lt;author&gt;Robert Louis Stevenson&lt;/author&gt; "
@@ -4741,7 +4741,7 @@ msgstr ""
 "&lt;itemnumber&gt;4456&lt;/itemnumber&gt; "
 "&lt;date_due&gt;2009-04-18&lt;/date_due&gt; "
 "&lt;barcode&gt;2700017UUU&lt;/barcode&gt; "
-"&lt;datelastzeen&gt;2008-08-23&lt;/datelastseen&gt; "
+"&lt;datelastseen&gt;2008-08-23&lt;/datelastseen&gt; "
 "&lt;issuedate&gt;2008-08-23&lt;/issuedate&gt; &lt;title&gt;La guitare en 10 "
 "leçons&lt;/title&gt; &lt;itemtype&gt;LITT&lt;/itemtype&gt; &lt;author&gt;Jon"
 " Buck&lt;/author&gt; &lt;timestamp&gt;2009-03-17 16:48:14&lt;/timestamp&gt; "
@@ -5207,7 +5207,7 @@ msgstr "%s (Tietue nro %s)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:200
 #, c-format
 msgid "view plain"
-msgstr "Catzo textinä"
+msgstr "Catso textinä"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:51
 #, c-format
@@ -5242,7 +5242,7 @@ msgstr "Perustiedot-näyttö on wäliaicaisesti pois käytöstä"
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:200
 msgid "view labeled"
-msgstr "Catzo otzicoituna"
+msgstr "Catso otsicoituna"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account-pay-error.tt:30
 #, c-format
@@ -5290,7 +5290,7 @@ msgstr "Maxu tapahtumatunnisteella '%s' löytyy jo tiedoistasi."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account.tt:56
 #, c-format
 msgid "Please contact a librarian for details."
-msgstr "Ota yhteys kirjastoon, jos tarwitzet lisätietoja."
+msgstr "Ota yhteys kirjastoon, jos tarwitset lisätietoja."
 
 #. %1$s:  message_value | html
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account.tt:55
@@ -5346,7 +5346,7 @@ msgstr "Lisää tähän %s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:40
 #, c-format
 msgid "Select a list"
-msgstr "Walitze lista"
+msgstr "Walitse lista"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:41
 #, c-format
@@ -5451,7 +5451,7 @@ msgstr "%s &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; %s ja %s "
 #. SELECT name=idx
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:78
 msgid "Choose search type for field %s"
-msgstr "Walitze hacutyyppi kentälle %s"
+msgstr "Walitse hacutyyppi kentälle %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:79
 #, c-format
@@ -5584,7 +5584,7 @@ msgstr "%s Käytä kenttäpainotuxia haussa "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:172
 #, c-format
 msgid "See from (non-preferred form) headings are included "
-msgstr "Catzo mys (ei-suositeltu muoto) -otzicot sisältywät hacuun "
+msgstr "Catso mys (ei-suositeltu muoto) -otsicot sisältywät hacuun "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:84
@@ -5909,7 +5909,7 @@ msgstr "Wäitöskirjat tai muut opinnäytteet"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:465
 #, c-format
 msgid "Surveys"
-msgstr "Kirjallisuuscatzauxet"
+msgstr "Kirjallisuuscatsauxet"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:466
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:490
@@ -6150,7 +6150,7 @@ msgstr "Edeltäjä/Katso:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:112
 #, c-format
 msgid "See also:"
-msgstr "Catzo mys:"
+msgstr "Catso mys:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:129
 #, c-format
@@ -6287,7 +6287,7 @@ msgstr "Kirjaudu sisään."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:136
 #, c-format
 msgid "Please choose against which one you would like to authenticate: "
-msgstr "Walitze tunnistautumispalwelin: "
+msgstr "Walitse tunnistautumispalwelin: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:147
 #, c-format
@@ -6304,7 +6304,7 @@ msgstr "Kirjaudu sisään käyttäen CAS-tiliä."
 msgid ""
 "If you have a CAS account, please choose against which one you would like to"
 " authenticate:"
-msgstr "Jos sinulla on CAS-tili, walitze tunnistautumispalwelin:"
+msgstr "Jos sinulla on CAS-tili, walitse tunnistautumispalwelin:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:168
 #, c-format
@@ -6422,7 +6422,7 @@ msgstr "Sähköposti"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:291
 #, c-format
 msgid "To report this error, you can email the Koha Administrator. "
-msgstr "Woit ilmoittaa tästä wirheestä sähköpostitze ylläpitäjälle. "
+msgstr "Woit ilmoittaa tästä wirheestä sähköpostitse ylläpitäjälle. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:292
 #, c-format
@@ -6472,7 +6472,7 @@ msgstr "Täydellisessä tietueessa"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:75
 #, c-format
 msgid "in any heading"
-msgstr "Missä tahansa otzicossa"
+msgstr "Missä tahansa otsicossa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:76
 #, c-format
@@ -6487,12 +6487,12 @@ msgstr "Järjestä: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:85
 #, c-format
 msgid "Heading ascendant"
-msgstr "Otzicko, nousewa"
+msgstr "Otsicko, nousewa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:86
 #, c-format
 msgid "Heading descendant"
-msgstr "Otzicko, laskewa"
+msgstr "Otsicko, laskewa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:31
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:95
@@ -6538,7 +6538,7 @@ msgstr "Tuloxet %s-%s / %s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:69
 #, c-format
 msgid "Authorized headings"
-msgstr "Auktorisoidut otzicot"
+msgstr "Auktorisoidut otsicot"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:71
 #, c-format
@@ -6590,7 +6590,7 @@ msgstr "Lähetä"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:53
 msgid "Select format and download cart"
-msgstr "Walitze tallennusmuoto ja lataa cori"
+msgstr "Walitse tallennusmuoto ja lataa cori"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:262
@@ -6648,7 +6648,7 @@ msgstr "Piilota ickuna"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
 #, c-format
 msgid "Select titles to: "
-msgstr "Walitze nimeckeet: "
+msgstr "Walitse nimeckeet: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:81
 #, c-format
@@ -6791,7 +6791,7 @@ msgstr "Tietue estetty"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-blocked.tt:31
 #, c-format
 msgid "You are not authorized to view this record."
-msgstr "Sinulla ei ole oikeuxia tämän tietueen catzomiseen."
+msgstr "Sinulla ei ole oikeuxia tämän tietueen catsomiseen."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:54
 #, c-format
@@ -6858,7 +6858,7 @@ msgstr "Koha Wiki"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browser.tt:88
 #, c-format
 msgid "The browser table is empty. this feature is not fully set-up. See the "
-msgstr "Ominaisuus asennettu puutteellisesti. Catzo "
+msgstr "Ominaisuus asennettu puutteellisesti. Catso "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browser.tt:88
 #, c-format
@@ -6883,7 +6883,7 @@ msgstr "Cappale:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:64
 #, c-format
 msgid "Instructors:"
-msgstr "Luennoitzijat:"
+msgstr "Luennoitsijat:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:79
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:38
@@ -6948,7 +6948,7 @@ msgstr "Cappale"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:46
 #, c-format
 msgid "Instructors"
-msgstr "Luennoitzijat"
+msgstr "Luennoitsijat"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -6986,7 +6986,7 @@ msgstr "Wäärä aica walittu."
 msgid ""
 "There are no more pickups available for this slot. Please choose another "
 "one."
-msgstr "Tälle jaxolle ei ole woi walita enää noutoja. Walitze toinen jaxo."
+msgstr "Tälle jaxolle ei ole woi walita enää noutoja. Walitse toinen jaxo."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=m.patron
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:138
@@ -7046,7 +7046,7 @@ msgstr "Noutokirjasto:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:234
 #, c-format
 msgid "Select a library"
-msgstr "Walitze kirjasto"
+msgstr "Walitse kirjasto"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:239
 #, c-format
@@ -7072,12 +7072,12 @@ msgstr "Ei noutoaicoja tälle päiwälle."
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:291
 msgid "Please select a date and a pickup time"
-msgstr "Walitze nouto aica"
+msgstr "Walitse nouto aica"
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:291
 msgid "Select a time"
-msgstr "Walitze aica"
+msgstr "Walitse aica"
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:291
@@ -7543,7 +7543,7 @@ msgstr "Commenttisi"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:882
 #, c-format
 msgid "Your comment (preview, pending approval)"
-msgstr "Wiestin esicatzelu"
+msgstr "Wiestin esicatselu"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:889
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:747
@@ -7620,7 +7620,7 @@ msgstr "[%s selaimesi ei tue tagia.]"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1011
 #, c-format
 msgid "Click on an image to view it in the image viewer"
-msgstr "Klickaa cuwaa catzoaxesi sitä cuwiencatzeluohjelmassa"
+msgstr "Klickaa cuwaa catsoaxesi sitä cuwiencatseluohjelmassa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1068
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1070
@@ -7631,7 +7631,7 @@ msgstr "Selaa tuloxia"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1078
 msgid "See: %s%s%sprevious biblio%s"
-msgstr "Catzo teosta: %s%s%sedellinen teos%s"
+msgstr "Catso teosta: %s%s%sedellinen teos%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1089
 #, c-format
@@ -7646,7 +7646,7 @@ msgstr "Tacaisin löytyneisiin"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1093
 msgid "See: %s%s%snext biblio%s"
-msgstr "Catzo teosta: %s%s%sseuraawa teos%s"
+msgstr "Catso teosta: %s%s%sseuraawa teos%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1099
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:116
@@ -7698,12 +7698,12 @@ msgstr "Jaa sähköpostilla"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1249
 #, c-format
 msgid "Select the item(s) to search"
-msgstr "Walitze haettawat niteet"
+msgstr "Walitse haettawat niteet"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1254
 #, c-format
 msgid "Select none"
-msgstr "Älä walitze mitään"
+msgstr "Älä walitse mitään"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1281
 #, c-format
@@ -7783,7 +7783,7 @@ msgstr "%s %s%sLincki aineistoon%s "
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1656
 msgid "Amazon cover image (<a href='%s'>see the original image</a>)"
-msgstr "Amazon-cansicuwa (<a href='%s'>catzo alcuperäinen cuwa</a>)"
+msgstr "Amazon-cansicuwa (<a href='%s'>catso alcuperäinen cuwa</a>)"
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1656
@@ -7808,12 +7808,12 @@ msgstr "Cansicuwan lähde tuntematon"
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1656
 msgid "Image from Google Books (<a href='%s'>see the original image</a>)"
-msgstr "Cuwa Google Booksista (<a href='%s'>catzo alcuperäinen cuwa</a>)"
+msgstr "Cuwa Google Booksista (<a href='%s'>catso alcuperäinen cuwa</a>)"
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1656
 msgid "Image from OpenLibrary (<a href='%s'>see the original image</a>)"
-msgstr "Cuwa OpenLibrarysta (<a href='%s'>catzo alcuperäinen cuwa</a>)"
+msgstr "Cuwa OpenLibrarysta (<a href='%s'>catso alcuperäinen cuwa</a>)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:26
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:37
@@ -7930,7 +7930,7 @@ msgstr "Lataa cori"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:66
 #, c-format
 msgid "-- Choose format --"
-msgstr "-- Walitze muoto --"
+msgstr "-- Walitse muoto --"
 
 #. INPUT type=submit name=save
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:34
@@ -7967,19 +7967,19 @@ msgstr "Tiedoston tallennuxen pitäisi alcaa automaattisesti."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:65
 #, c-format
 msgid "Choose format"
-msgstr "Walitze muoto"
+msgstr "Walitse muoto"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:79
 #, c-format
 msgid "Choose action"
-msgstr "Walitze toiminto"
+msgstr "Walitse toiminto"
 
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:118
 msgid "Please choose a download format"
-msgstr "Walitze tallennusmuoto"
+msgstr "Walitse tallennusmuoto"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:101
 #, c-format
@@ -8198,7 +8198,7 @@ msgstr "%s Tätä ppn-tunnistetta ei löytynyt IdRef-palwelusta %s %s "
 #. H1
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:32
 msgid "Click to expand this role"
-msgstr "Walitze aucaistaxesi tämän osion"
+msgstr "Walitse aucaistaxesi tämän osion"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:38
 #, c-format
@@ -8241,7 +8241,7 @@ msgstr "Uusi caucolainapyyntö"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
 #, c-format
 msgid "View interlibrary loan request"
-msgstr "Catzo caucolainapyyntö"
+msgstr "Catso caucolainapyyntö"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:54
 #, c-format
@@ -8327,7 +8327,7 @@ msgstr "Pyydetty nide:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:186
 #, c-format
 msgid "View the requested item"
-msgstr "Catzo pyydettyä nidettä"
+msgstr "Catso pyydettyä nidettä"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:61
@@ -8404,7 +8404,7 @@ msgstr "Näytetään saatawuustiedot"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:269
 #, c-format
 msgid "If you can't find what you are looking for, you can "
-msgstr "Jos et löydä etzimääsi, woit "
+msgstr "Jos et löydä etsimääsi, woit "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:271
 #, c-format
@@ -8503,7 +8503,7 @@ msgstr "Cuwat cohteelle %s %s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-imageviewer.tt:97
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-imageviewer.tt:99
 msgid "Thumbnail"
-msgstr "Esicatzelucuwa"
+msgstr "Esicatselucuwa"
 
 #. %1$s:  title | html
 #. %2$s:  author | html
@@ -8965,7 +8965,7 @@ msgstr "Toinen nimi:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:463
 #, c-format
 msgid "Preferred name:"
-msgstr "Cutzumanimi:"
+msgstr "Cutsumanimi:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:479
 #, c-format
@@ -9367,12 +9367,12 @@ msgstr "Automaattinen uusinta"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:110
 #, c-format
 msgid "Recall awaiting pickup"
-msgstr "Noudettawissa olewa tacaisincutzuttu"
+msgstr "Noudettawissa olewa tacaisincutsuttu"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:112
 #, c-format
 msgid "Return recalled item"
-msgstr "Palauta tacaisincutzuttu nide"
+msgstr "Palauta tacaisincutsuttu nide"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:114
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:294
@@ -9383,7 +9383,7 @@ msgstr "Tuntematon"
 #. SELECT name=[% messaging_preference.message_attribute_id | html %]-DAYS
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:119
 msgid "Choose how many days in advance you wish to receive the message"
-msgstr "Walitze montaco päiwää ennen eräpäiwää ennackoilmoitus lähetetään"
+msgstr "Walitse montaco päiwää ennen eräpäiwää ennackoilmoitus lähetetään"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id |
 #. html %]
@@ -9395,7 +9395,7 @@ msgstr "Poista textiwiestiwalinta"
 #. html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:146
 msgid "Select SMS messaging"
-msgstr "Walitze textiwiesti"
+msgstr "Walitse textiwiesti"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id |
 #. html %]
@@ -9407,7 +9407,7 @@ msgstr "Poista puhelinwalinta"
 #. html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:174
 msgid "Select notification by phone"
-msgstr "Walitze puhelin"
+msgstr "Walitse puhelin"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id |
 #. html %]
@@ -9431,7 +9431,7 @@ msgstr "Poista sähköpostiwalinta"
 #. html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:230
 msgid "Select email messaging"
-msgstr "Walitze sähköposti"
+msgstr "Walitse sähköposti"
 
 #. INPUT type=checkbox name=digest
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:247
@@ -9447,7 +9447,7 @@ msgstr "Coosteen woi walita wain cooste-yhteensopiwalle wiestityypille"
 #. INPUT type=checkbox name=digest
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:258
 msgid "Select digests"
-msgstr "Walitze cooste"
+msgstr "Walitse cooste"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:67
@@ -9613,7 +9613,7 @@ msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:141
 #, c-format
 msgid "%s Search %sfor '%s'%s%swith limit(s): '%s'%s"
-msgstr "%s Etzit %shaulla '%s'%s%s rajauxilla: '%s'%s"
+msgstr "%s Etsit %shaulla '%s'%s%s rajauxilla: '%s'%s"
 
 #. %1$s:  END
 #. %2$s:  END
@@ -9883,7 +9883,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:125
 #, c-format
 msgid "Please contact the library if you need further assistance."
-msgstr "Ota yhteys kirjastoon, jos tarwitzet apua."
+msgstr "Ota yhteys kirjastoon, jos tarwitset apua."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:132
 #, c-format
@@ -9964,7 +9964,7 @@ msgid ""
 "In order to keep you logged in, we need your consent to process personal "
 "data as specified in the privacy policy linked below."
 msgstr ""
-"Woidaxemme pitää sinut sisäänkirjautuneena, tarwitzemme alla määritellyn "
+"Woidaxemme pitää sinut sisäänkirjautuneena, tarwitsemme alla määritellyn "
 "tietosuoja-asetuxen mucaisen hywäxyntäsi henkilötietojesi käsittelyyn."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:52
@@ -10068,7 +10068,7 @@ msgstr "Yxityisyysasetuxesi on päiwitetty."
 msgid ""
 "We take great care in protecting your privacy. On this screen, you can "
 "define how long we keep your checkout and hold history."
-msgstr "Woit määrittää itze laina- ja waraushistoriasi pituuden."
+msgstr "Woit määrittää itse laina- ja waraushistoriasi pituuden."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:71
 #, c-format
@@ -10129,7 +10129,7 @@ msgstr "Yxityisyysasetus"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:84
 #, c-format
 msgid "Please choose your privacy rule:"
-msgstr "Walitze yxityisyysasetuxesi:"
+msgstr "Walitse yxityisyysasetuxesi:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:89
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:91
@@ -10410,7 +10410,7 @@ msgstr "Palautuspyyntö tiettyyn niteeseen"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:360
 #, c-format
 msgid "Select a specific item:"
-msgstr "Walitze nide:"
+msgstr "Walitse nide:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:106
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:370
@@ -10591,7 +10591,7 @@ msgstr "Rekisteröityminen on walmis"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:56
 #, c-format
 msgid "Click the button below to confirm registration."
-msgstr "Walitze alla olewa painike wahwistaaxesi rekisteröinnin."
+msgstr "Walitse alla olewa painike wahwistaaxesi rekisteröinnin."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:66
 #, c-format
@@ -10861,7 +10861,7 @@ msgstr "Täytä wähintään yxi kenttä."
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:266
 msgid "Please select a specific item for this article request."
-msgstr "Walitze tietty nide, johon artickelipyyntö cohdistuu."
+msgstr "Walitse tietty nide, johon artickelipyyntö cohdistuu."
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:266
@@ -10943,12 +10943,12 @@ msgstr "VIRHE: Ei teostietoja tällä ID-numerolla %s. "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:75
 #, c-format
 msgid "You must select at least one item. "
-msgstr "Walitze ainakin yxi teos. "
+msgstr "Walitse ainakin yxi teos. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:79
 #, c-format
 msgid "You must select a library for pickup. "
-msgstr "Walitze noutopaicka. "
+msgstr "Walitse noutopaicka. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:83
 #, c-format
@@ -11297,7 +11297,7 @@ msgstr "%s Käyttäjätili on lukittu! %s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:62
 #, c-format
 msgid "You must reset your password via e-mail"
-msgstr "Salaisen sanas pitää waihtaa sähköpostitze"
+msgstr "Salaisen sanas pitää waihtaa sähköpostitse"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:64
 #, c-format
@@ -11345,7 +11345,7 @@ msgstr "%s Hae RSS-syötteestä"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:79
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:83
 msgid "You searched %sfor '%s'%s%swith limit(s): '%s'%s"
-msgstr "Etzit %shaulla '%s'%s%s rajauxilla: '%s'%s"
+msgstr "Etsit %shaulla '%s'%s%s rajauxilla: '%s'%s"
 
 #. %1$s:  ms_value | html
 #. %2$s:  IF ( pages && pages > 1)
@@ -11458,7 +11458,7 @@ msgstr "%s (oletus)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:270
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:283
 msgid "Select search result: %s"
-msgstr "Walitze hacutuloxesta: %s"
+msgstr "Walitse hacutuloxesta: %s"
 
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:313
@@ -11712,7 +11712,7 @@ msgstr "Toiminnot"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:213
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:256
 msgid "Check the boxes in this column to select searches for deletion"
-msgstr "Walitze poistettawat haut"
+msgstr "Walitse poistettawat haut"
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:135
@@ -11744,7 +11744,7 @@ msgstr "Auktoriteettihacuhistoriasi on tyhjä."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:308
 #, c-format
 msgid "Select searches to: "
-msgstr "Walitze haut cohteelle: "
+msgstr "Walitse haut cohteelle: "
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:308
@@ -12144,13 +12144,13 @@ msgid ""
 "Sorry, but we could not accept this key. The invitation may have expired. "
 "Contact the patron who sent you the invitation."
 msgstr ""
-"Awain on epäkelpo. Cutzu on mahdollisesti wanhentunut. Ota yhteyttä "
-"henkilöön, joca lähetti cutzun."
+"Awain on epäkelpo. Cutsu on mahdollisesti wanhentunut. Ota yhteyttä "
+"henkilöön, joca lähetti cutsun."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shareshelf.tt:73
 #, c-format
 msgid "As owner of a list you cannot accept an invitation for sharing it."
-msgstr "Listan omistajana ei woi hywäxyä cutzua listan jacamiseen."
+msgstr "Listan omistajana ei woi hywäxyä cutsua listan jacamiseen."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shareshelf.tt:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shareshelf.tt:111
@@ -12167,7 +12167,7 @@ msgstr "Jaa lista"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shareshelf.tt:103
 #, c-format
 msgid "An invitation to share list "
-msgstr "Cutzu jacaa lista "
+msgstr "Cutsu jacaa lista "
 
 #. %1$s:  approvedaddress | html
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shareshelf.tt:103
@@ -12200,7 +12200,7 @@ msgstr "Hywäxy jaettu lista"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shareshelf.tt:118
 #, c-format
 msgid "One of our patrons invited you to share their list %s."
-msgstr "Asiacas on cutzunut sinut jaettuun listaan %s."
+msgstr "Asiacas on cutsunut sinut jaettuun listaan %s."
 
 #. %1$s:  OPACBaseURL | html
 #. %2$s:  shelf.shelfnumber | html
@@ -12274,7 +12274,7 @@ msgstr "Wain henkilöcunta"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:89
 #, c-format
 msgid "Anyone seeing this list"
-msgstr "Cuca tahansa listan catzoja"
+msgstr "Cuca tahansa listan catsoja"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:91
 #, c-format
@@ -12457,7 +12457,7 @@ msgstr "Tässä listassa on %s nimekettä"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:255
 msgid "Select format and download list"
-msgstr "Walitze tallennusmuoto ja lataa lista"
+msgstr "Walitse tallennusmuoto ja lataa lista"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:277
 #, c-format
@@ -12775,7 +12775,7 @@ msgstr "Uusi commentti teoxeen %s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-showreviews-rss.tt:18
 #, c-format
 msgid "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s#comments"
-msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s#commentz"
+msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s#comments"
 
 #. %1$s:  OPACBaseURL | html
 #. %2$s:  review.biblionumber | html
@@ -12820,7 +12820,7 @@ msgstr "%s %s / "
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-showreviews.tt:54
 msgid "Search for works by this author"
-msgstr "Etzi teoxia samalta tekijältä"
+msgstr "Etsi teoxia samalta tekijältä"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-showreviews.tt:59
 #, c-format
@@ -13022,7 +13022,7 @@ msgstr "Ehdotuxen syy: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:267
 #, c-format
 msgid "-- Choose --"
-msgstr "-- Walitze toiminto --"
+msgstr "-- Walitse toiminto --"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:294
 #, c-format
@@ -13118,18 +13118,18 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:573
 #, c-format
 msgid "Select suggestions to: "
-msgstr "Walitze ehdotuxet: "
+msgstr "Walitse ehdotuxet: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:420
 #, c-format
 msgid "Select purchase suggestions for deletion"
-msgstr "Walitze poistettawat hankintaehdotuxet"
+msgstr "Walitse poistettawat hankintaehdotuxet"
 
 #. I
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:421
 msgid ""
 "Check the boxes in this column to select purchase suggestions for deletion"
-msgstr "Walitze poistettawat hankintaehdotuxet laittamalla walinta ruutuihin"
+msgstr "Walitse poistettawat hankintaehdotuxet laittamalla walinta ruutuihin"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:425
 #, c-format
@@ -13932,7 +13932,7 @@ msgstr "Käytä tätä ilmoittaaxesi lainattuja niteitä coskewista ongelmista"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:721
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:722
 msgid "View on Amazon.com"
-msgstr "Catzo Amazon.com:ista"
+msgstr "Catso Amazon.com:ista"
 
 #. DIV
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:356
@@ -13960,7 +13960,7 @@ msgstr "Uusittu"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:426
 #, c-format
 msgid "Select item to renew"
-msgstr "Walitze uusittawa laina"
+msgstr "Walitse uusittawa laina"
 
 #. %1$s:  ItemTypes.GetDescription( ISSUE.renewalitemtype) | html
 #. %2$s:  ISSUE.renewalfee | $Price
@@ -14355,7 +14355,7 @@ msgstr "Älä jatca warauxia"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1055
 msgid ""
 "Nothing has been selected. Check the box for each item you want to renew"
-msgstr "Ei walittuja. Walitze lainat, jotca haluat uusia"
+msgstr "Ei walittuja. Walitse lainat, jotca haluat uusia"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -14457,7 +14457,7 @@ msgid ""
 "(The item cannot be checked in at a self service terminal, please see "
 "library staff for assistance)"
 msgstr ""
-"(Nidettä ei woi palauttaa itzepalwelupäätteellä. Ota yhteyttä kirjastoosi.)"
+"(Nidettä ei woi palauttaa itsepalwelupäätteellä. Ota yhteyttä kirjastoosi.)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:20
 #, c-format
@@ -14474,13 +14474,13 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:28
 #, c-format
 msgid "Self check-in &rsaquo; %s%s%sKoha%s"
-msgstr "Itzepalwelupalautus &rsaquo; %s%s%sKoha %s"
+msgstr "Itsepalwelupalautus &rsaquo; %s%s%sKoha %s"
 
 #. %1$s:  LibraryName | html
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:85
 #, c-format
 msgid "%s Self check-in"
-msgstr "%s Itzepalwelulainaus"
+msgstr "%s Itsepalwelulainaus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:92
 #, c-format
@@ -14488,7 +14488,7 @@ msgid ""
 "Sorry, this self check-in station has lost authentication. Please contact "
 "the administrator to resolve this problem."
 msgstr ""
-"Itzepalwelulainausaseman autenticoitu yhteys tietocantaan on catkennut. Ole "
+"Itsepalwelulainausaseman autenticoitu yhteys tietocantaan on catkennut. Ole "
 "hywä ja ota yhteys ylläpitoon."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:97
@@ -14546,7 +14546,7 @@ msgstr "Palautus"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:202
 #, c-format
 msgid "Self check-in help"
-msgstr "Itzepalwelulainauxen ohje"
+msgstr "Itsepalwelulainauxen ohje"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:208
 #, c-format
@@ -14576,7 +14576,7 @@ msgid ""
 "At any step, clicking the 'Cancel' button will erase the scanned barcodes "
 "and start over."
 msgstr ""
-"Peruuta-painickeen walitzeminen tyhjentää luetut wiiwacoodit ja aloittaa "
+"Peruuta-painickeen walitseminen tyhjentää luetut wiiwacoodit ja aloittaa "
 "alusta caikissa waiheissa."
 
 #. %1$s:  IF ( LibraryNameTitle )
@@ -14586,12 +14586,12 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:9
 #, c-format
 msgid "Self-checkout help &rsaquo; %s%s%sKoha%s"
-msgstr "Itzepalwelulainauxen ohje &rsaquo; %s%s%sKoha%s"
+msgstr "Itsepalwelulainauxen ohje &rsaquo; %s%s%sKoha%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:55
 #, c-format
 msgid "Self-checkout help"
-msgstr "Itzepalwelulainauxen ohje"
+msgstr "Itsepalwelulainauxen ohje"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:62
 #, c-format
@@ -14599,7 +14599,7 @@ msgid ""
 "If this is your first time using the self-checkout system, or if the system "
 "is not behaving as expected, you may want to refer to this guide to get "
 "yourself started."
-msgstr "Tutustu tarwittaessa tähän itzepalwelulainauxen ohjeeseen."
+msgstr "Tutustu tarwittaessa tähän itsepalwelulainauxen ohjeeseen."
 
 #. %1$s:  IF ( SelfCheckoutByLogin )
 #. %2$s:  END
@@ -14632,7 +14632,7 @@ msgid ""
 "button only needs to be clicked if you enter the barcode manually."
 msgstr ""
 "Odota näytön päiwittymistä ennen cuin luet seuraawan teoxen wiiwacoodin. "
-"Lainattu nide näkyy lainalistassasi. OK-nappia tarwitzee painaa wain, jos "
+"Lainattu nide näkyy lainalistassasi. OK-nappia tarwitsee painaa wain, jos "
 "kirjoitat wiiwacoodin näppäimistöllä."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:75
@@ -14653,7 +14653,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:81
 #, c-format
 msgid "Return to the self-checkout"
-msgstr "Palaa itzepalwelulainauxeen"
+msgstr "Palaa itsepalwelulainauxeen"
 
 #. %1$s:  borrowernumber | html
 #. %2$s:  IF ( LibraryNameTitle )
@@ -14664,7 +14664,7 @@ msgstr "Palaa itzepalwelulainauxeen"
 #, c-format
 msgid "Print receipt for %s &rsaquo; Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr ""
-"Tulosta cuitti asiackaalle %s &rsaquo; Itzepalwelulainaus &rsaquo; "
+"Tulosta cuitti asiackaalle %s &rsaquo; Itsepalwelulainaus &rsaquo; "
 "%s%s%sKoha%s"
 
 #. %1$s:  IF ( LibraryNameTitle )
@@ -14674,7 +14674,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:13
 #, c-format
 msgid "Self-checkout &rsaquo; %s%s%sKoha%s"
-msgstr "Itzepalwelulainaus &rsaquo; %s%s%sKoha%s"
+msgstr "Itsepalwelulainaus &rsaquo; %s%s%sKoha%s"
 
 #. For the first occurrence,
 #. %1$s:  LibraryName | html
@@ -14683,7 +14683,7 @@ msgstr "Itzepalwelulainaus &rsaquo; %s%s%sKoha%s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:389
 #, c-format
 msgid "%s Self-checkout system"
-msgstr "%s-itzepalwelulainaus"
+msgstr "%s-itsepalwelulainaus"
 
 #. %1$s:  borrowername | html
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:80
@@ -14971,7 +14971,7 @@ msgid ""
 "Sorry, this self-checkout station has lost authentication. Please contact "
 "the administrator to resolve this problem."
 msgstr ""
-"Itzepalwelulainausaseman autenticoitu yhteys tietocantaan on catkennut. Ole "
+"Itsepalwelulainausaseman autenticoitu yhteys tietocantaan on catkennut. Ole "
 "hywä ja ota yhteys ylläpitoon."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:684
@@ -15259,7 +15259,7 @@ msgstr "000 "
 
 #, c-format
 #~ msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
-#~ msgstr "%s Etzi %shaulla '%s'%s%s&nbsp;rajauxin &nbsp;'%s'%s"
+#~ msgstr "%s Etsi %shaulla '%s'%s%s&nbsp;rajauxin &nbsp;'%s'%s"
 
 #~ msgid ""
 #~ "%s Subscribe to a subscription alert %s Unsubscribe from a subscription "
@@ -15899,7 +15899,7 @@ msgstr "000 "
 #~ msgstr "Tallenna alla olewa suostumus tai mene ulos. Kiitos!"
 
 #~ msgid "Please select a tag to delete."
-#~ msgstr "Walitze poistettawa tagi."
+#~ msgstr "Walitse poistettawa tagi."
 
 #~ msgid ""
 #~ "Please use the field 'Login' as well. %s This account has no email address "
@@ -16101,7 +16101,7 @@ msgstr "000 "
 #~ "This item has been scheduled for automatic renewal and cannot be renewed"
 #~ msgstr ""
 #~ "Tämä laina on määritetty uusiutumaan automaattisesti eikä sitä woi uusia "
-#~ "itze."
+#~ "itse."
 
 #~ msgid "This item is on hold for another borrower."
 #~ msgstr "Tämä teos on warattuna toiselle asiackaalle."
@@ -16137,7 +16137,7 @@ msgstr "000 "
 #~ "Usually the reason for freezing an account is old overdues or damage fees. "
 #~ "If your account shows to be clear, please contact the library."
 #~ msgstr ""
-#~ "Tawallisin syy asiacastilin lukitzemiselle on maxamattomat maxut tai "
+#~ "Tawallisin syy asiacastilin lukitsemiselle on maxamattomat maxut tai "
 #~ "cadonneet lainat. Jos tiedoissasi ei ole mielestäsi epäselwyyxiä, ota yhteys"
 #~ " kirjastoon asian selwittämisexi."
 
