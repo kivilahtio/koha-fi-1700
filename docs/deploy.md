@@ -62,33 +62,25 @@ and the README in `misc/translator/po/fi-17/`. No Koha core changes.
        :root { --fraktur-font: "QTFraktur"; }
        /* alternatives: "Fruktur", "UnifrakturMaguntia"                  */
 
-       html[lang="fi-17"] body { font-family: var(--fraktur-font), serif !important; }
-       html[lang="fi-17"] a, html[lang="fi-17"] span,
-       html[lang="fi-17"] legend, html[lang="fi-17"] label,
-       html[lang="fi-17"] select, html[lang="fi-17"] input,
-       html[lang="fi-17"] textarea, html[lang="fi-17"] button,
+       html[lang="fi-17"] body {
+         font-family: var(--fraktur-font), serif !important; }
+
+       /* <option> does not inherit the body font (native control);      */
+       /* form controls kept for engines that set an explicit font:      */
+       html[lang="fi-17"] option, html[lang="fi-17"] optgroup,
+       html[lang="fi-17"] button, html[lang="fi-17"] input,
+       html[lang="fi-17"] select, html[lang="fi-17"] textarea,
        html[lang="fi-17"] .btn, html[lang="fi-17"] .form-control,
-       html[lang="fi-17"] .form-select, html[lang="fi-17"] .dropdown-item,
-       html[lang="fi-17"] .nav-link, html[lang="fi-17"] .page-link,
-       html[lang="fi-17"] table, html[lang="fi-17"] th,
-       html[lang="fi-17"] td, html[lang="fi-17"] li, html[lang="fi-17"] p,
-       html[lang="fi-17"] small, html[lang="fi-17"] strong,
-       html[lang="fi-17"] em, html[lang="fi-17"] b, html[lang="fi-17"] i,
-       html[lang="fi-17"] h1, html[lang="fi-17"] h2, html[lang="fi-17"] h3,
-       html[lang="fi-17"] h4, html[lang="fi-17"] h5, html[lang="fi-17"] h6,
-       html[lang="fi-17"] .badge, html[lang="fi-17"] .alert,
-       html[lang="fi-17"] .card, html[lang="fi-17"] .modal-title,
-       html[lang="fi-17"] .navbar-brand {
+       html[lang="fi-17"] .form-select {
          font-family: var(--fraktur-font), serif; }
 
        /* QTFraktur draws small; scale wanha-suomi text up if wanted:    */
        /* html[lang="fi-17"] body { font-size: 1.1em; }                  */
 
-   (Icon fonts such as Font Awesome keep their own family — class selectors
-   outrank these element selectors. NOTE: the classic "Fraktur"
-   Plain/Regular/Medium files circulating via font-aggregator sites carry
-   no licence and must not be committed or redistributed — local trial
-   only. Deployed variants are SIL OFL.)
+   (Icon fonts: do NOT add element rules for i/span/b — html[lang] i
+   outranks Font Awesome's .fa and destroys the glyphs; the body rule
+   covers all normally-inheriting text already. The closed <select>
+   dropdown is a native control that CSS cannot style on every engine.)
 
 ## What stays modern
 
