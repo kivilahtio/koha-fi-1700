@@ -1819,7 +1819,7 @@ msgstr "Hae hacusanalla"
 #. INPUT type=text name=q
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:295
 msgid "Searching in %s only"
-msgstr "Haetaan wastasta %s wasta"
+msgstr "Etsimässä %s wain"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:315
 #, c-format
@@ -2069,7 +2069,7 @@ msgstr "Hywäxy wälttämättömät ewästeet"
 #. BUTTON
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:552
 msgid "Click to view more information about your cookie consents"
-msgstr "Painake nähdäksesi lisätietoja ewästeasetuksistasi"
+msgstr "Paina nähdäksesi lisätietoja ewästeasetuksistasi"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:552
 #, c-format
@@ -3893,7 +3893,7 @@ msgstr "Esimerckisijainti"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:195
 #, c-format
 msgid "ilsdi.pl?service=GetAvailability&amp;id=1+2+99999&amp;id_type=item "
-msgstr "ilsdi.pl?serwice=GetAvailability&amp;id=1+2+99999&amp;id_type=item "
+msgstr "ilsdi.pl?service=GetAvailability&amp;id=1+2+99999&amp;id_type=item "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:197
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:271
@@ -4019,7 +4019,7 @@ msgstr "Esimerckisijainti"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:269
 #, c-format
 msgid "ilsdi.pl?service=GetRecords&amp;id=1+2+99999 "
-msgstr "ilsdi.pl?serwice=GetRecords&amp;id=1+2+99999 "
+msgstr "ilsdi.pl?service=GetRecords&amp;id=1+2+99999 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:272
 #, c-format
@@ -4316,7 +4316,7 @@ msgstr "määrittää metadataa palautettawista tietueista, mahdolliset arwot: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:480
 #, c-format
 msgid "ilsdi.pl?service=GetAuthorityRecords&amp;id=1+2+99999 "
-msgstr "ilsdi.pl?serwice=GetAuthorityRecords&amp;id=1+2+99999 "
+msgstr "ilsdi.pl?service=GetAuthorityRecords&amp;id=1+2+99999 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:483
 #, c-format
@@ -4417,7 +4417,7 @@ msgstr "firstname"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:542
 #, c-format
 msgid "ilsdi.pl?service=LookupPatron&amp;id=815&amp;id_type=cardnumber "
-msgstr "ilsdi.pl?serwice=LookupPatron&amp;id=815&amp;id_type=cardnumber "
+msgstr "ilsdi.pl?service=LookupPatron&amp;id=815&amp;id_type=cardnumber "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:545
 #, c-format
@@ -4463,7 +4463,7 @@ msgstr "Käyttäjän salainen sana"
 msgid ""
 "ilsdi.pl?service=AuthenticatePatron&amp;username=john9&amp;password=soul "
 msgstr ""
-"ilsdi.pl?serwice=AuthenticatePatron&amp;username=john9&amp;password=soul "
+"ilsdi.pl?service=AuthenticatePatron&amp;username=john9&amp;password=soul "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:565
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:723
@@ -4585,7 +4585,7 @@ msgid ""
 "ilsdi.pl?service=GetPatronInfo&amp;patron_id=1&amp;show_contact=0&amp;show_loans=1"
 " "
 msgstr ""
-"ilsdi.pl?serwice=GetPatronInfo&amp;patron_id=1&amp;show_contact=0&amp;show_loans=1"
+"ilsdi.pl?service=GetPatronInfo&amp;patron_id=1&amp;show_contact=0&amp;show_loans=1"
 " "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:599
@@ -4779,7 +4779,7 @@ msgstr "Palauttaa asiackaan tilatiedon Kohasta."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:721
 #, c-format
 msgid "ilsdi.pl?service=GetPatronStatus&amp;patron_id=1 "
-msgstr "ilsdi.pl?serwice=GetPatronStatus&amp;patron_id=1 "
+msgstr "ilsdi.pl?service=GetPatronStatus&amp;patron_id=1 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:724
 #, c-format
@@ -4818,7 +4818,7 @@ msgstr "järjestelmän niteen tunniste"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:745
 #, c-format
 msgid "ilsdi.pl?service=GetServices&amp;patron_id=1&amp;item_id=1 "
-msgstr "ilsdi.pl?serwice=GetServices&amp;patron_id=1&amp;item_id=1 "
+msgstr "ilsdi.pl?service=GetServices&amp;patron_id=1&amp;item_id=1 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:748
 #, c-format
@@ -4851,7 +4851,7 @@ msgstr "Palautuspäiwätoiwe"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:770
 #, c-format
 msgid "ilsdi.pl?service=RenewLoan&amp;patron_id=1&amp;item_id=1 "
-msgstr "ilsdi.pl?serwice=RenewLoan&amp;patron_id=1&amp;item_id=1 "
+msgstr "ilsdi.pl?service=RenewLoan&amp;patron_id=1&amp;item_id=1 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:773
 #, c-format
@@ -4945,7 +4945,7 @@ msgid ""
 "ilsdi.pl?service=HoldTitle&amp;patron_id=1&amp;bib_id=1&amp;request_location=127.0.0.1"
 " "
 msgstr ""
-"ilsdi.pl?serwice=HoldTitle&amp;patron_id=1&amp;bib_id=1&amp;request_location=127.0.0.1"
+"ilsdi.pl?service=HoldTitle&amp;patron_id=1&amp;bib_id=1&amp;request_location=127.0.0.1"
 " "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:805
@@ -4980,7 +4980,7 @@ msgstr "tietocannan tunniste tietystä niteestä, mihin pyyntö cohdistui"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:834
 #, c-format
 msgid "ilsdi.pl?service=HoldItem&amp;patron_id=1&amp;bib_id=1&amp;item_id=1 "
-msgstr "ilsdi.pl?serwice=HoldItem&amp;patron_id=1&amp;bib_id=1&amp;item_id=1 "
+msgstr "ilsdi.pl?service=HoldItem&amp;patron_id=1&amp;bib_id=1&amp;item_id=1 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:847
 #, c-format
@@ -4994,12 +4994,12 @@ msgid ""
 "element 'reserve_id')"
 msgstr ""
 "järjestelmän warauxen tunniste (palautetaan GetRecords ja GetPatronInfo "
-"-toiminnoilla 'reserwe_id'-elementtiin)"
+"-toiminnoilla 'reserve_id'-elementtiin)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:858
 #, c-format
 msgid "ilsdi.pl?service=CancelHold&amp;patron_id=1&amp;item_id=1 "
-msgstr "ilsdi.pl?serwice=CancelHold&amp;patron_id=1&amp;item_id=1 "
+msgstr "ilsdi.pl?service=CancelHold&amp;patron_id=1&amp;item_id=1 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:861
 #, c-format
@@ -7092,7 +7092,7 @@ msgstr "Tiedot niteestä: "
 #. ABBR
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:182
 msgid "koha:biblionumber:%s"
-msgstr "coha:biblionumber:%s"
+msgstr "koha:biblionumber:%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:216
@@ -7190,7 +7190,7 @@ msgstr "Content Cafe"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1038
 #, c-format
 msgid "Novelist Select: "
-msgstr "Nowelist Select: "
+msgstr "Novelist Select: "
 
 #. %1$s:  Branches.GetLoggedInBranchname | html
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:440
@@ -7278,7 +7278,7 @@ msgstr "Commentit%s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1175
 #, c-format
 msgid "Novelist Select"
-msgstr "Nowelist Select"
+msgstr "Novelist Select"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:541
 #, c-format
@@ -12207,7 +12207,7 @@ msgstr "Asiacas on cutsunut sinut jaettuun listaan %s."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves-rss.tt:7
 #, c-format
 msgid "%s/cgi-bin/koha/opac-shelves.pl?rss=1&amp;viewshelf=%s"
-msgstr "%s/cgi-bin/koha/opac-shelves.pl?rss=1&amp;wiewshelf=%s"
+msgstr "%s/cgi-bin/koha/opac-shelves.pl?rss=1&amp;viewshelf=%s"
 
 #. %1$s:  shelf.shelfname | html
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves-rss.tt:9
@@ -12783,7 +12783,7 @@ msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s#comments"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-showreviews-rss.tt:53
 #, c-format
 msgid "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s&amp;reviewid=%s"
-msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s&amp;rewiewid=%s"
+msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s&amp;reviewid=%s"
 
 #. %1$s:  IF ( LibraryNameTitle )
 #. %2$s:  LibraryNameTitle | html
@@ -15066,7 +15066,7 @@ msgstr "000 "
 #~ "tabname= \"tab_name_1\" bt_active= 1 ] "
 #~ msgstr ""
 #~ "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item "
-#~ "tabname= \"tab_name_1\" bt_actiwe= 1 ] "
+#~ "tabname= \"tab_name_1\" bt_active= 1 ] "
 
 #~ msgid "%s %s %s %s %s%s%sKoha online%s catalog &rsaquo; Your payment %s %s%s "
 #~ msgstr "%s %s %s %s %s%s%sKohan werckokirjasto%s &rsaquo; Maxusi %s %s%s "
@@ -16332,7 +16332,7 @@ msgstr "000 "
 #~ msgstr "Ei löytynyt tietocannasta. Yritä uudelleen."
 
 #~ msgid "width=device-width, initial-scale=1"
-#~ msgstr "width=dewice-width, initial-scale=1"
+#~ msgstr "width=device-width, initial-scale=1"
 
 #~ msgid "your charges"
 #~ msgstr "Maxut"

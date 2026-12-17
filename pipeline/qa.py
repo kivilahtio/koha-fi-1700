@@ -9,7 +9,7 @@ import sys, os, re, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import polib
 
-NAMES = ['opac-bootstrap', 'messages', 'messages-js']
+NAMES = ['opac-bootstrap', 'messages', 'messages-js', 'staff-prog', 'pref', 'marc-MARC21', 'marc-UNIMARC', 'installer', 'installer-MARC21', 'installer-UNIMARC']
 
 def placeholders(s):
     return sorted(re.findall(r'%\d+\$?[sd]|%s|%\.1f|\[%[^]]*%\]|_\w+_', s))

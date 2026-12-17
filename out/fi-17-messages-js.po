@@ -3670,7 +3670,7 @@ msgstr "Päiwitä nimeketietue"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:291
 msgid "Bibliographic record"
-msgstr "Bibliografinen tietue %s"
+msgstr "Bibliografinen tietue"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:395
 msgid "Remove this package"

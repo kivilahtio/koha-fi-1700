@@ -56,14 +56,14 @@ CURATED = {
     "Accept essential cookies": "Hywäxy wälttämättömät ewästeet",
     "Accept selected non-essential cookies": "Hywäxy walitut ewästeet",
     "View and amend cookies you have consented to": "Tarkastele ja muokkaa ewästeasetuksias",
-    "Click to view more information about your cookie consents": "Painake nähdäksesi lisätietoja ewästeasetuksistasi",
+    "Click to view more information about your cookie consents": "Paina nähdäksesi lisätietoja ewästeasetuksistasi",
     "Cookies policy": "Ewästeiden käyttö",
     "Consent to cookie": "Suostumus ewästeelle",
 
     # ---- misc visible
     "Your lists": "Listas",
     "Search the catalog in %s": "Hae kirjastosta %s",
-    "Searching in %s only": "Haetaan wastasta %s wasta",
+    "Searching in %s only": "Etsimässä %s wain",
     "Search the catalog": "Hae hakusanalla",
     "Search history": "Hakuhistoria",
     "View your search history": "Hakuhistoria",
@@ -77,6 +77,7 @@ CURATED = {
     # ---- upstream fi-FI drafts had placeholders dropped (were 'fuzzy',
     #      invisible to msgfmt until we un-fuzzy them). Restore them.
     "Item %s %s": "Nide %s %s",
+    "Ignore hold and transfer to %s": "Wahista waraus ja siirrä %s:lle",
     "Item %s": "Nide %s",
 }
 

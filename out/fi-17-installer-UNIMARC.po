@@ -19,15 +19,15 @@ msgstr ""
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1
 msgid "fixed length control field"
-msgstr "kiinteämittainen kontrollikenttä"
+msgstr "kiinteämittainen controllikenttä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:2
 msgid "control field"
-msgstr "kontrollikenttä"
+msgstr "controllikenttä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:5
 msgid "Interfield linking data"
-msgstr "Kenttien välinen linkitysdata"
+msgstr "Kenttien wälinen linkitysdata"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:6
 msgid "Number (ISNI)"
@@ -39,7 +39,7 @@ msgstr "Peruttu ISNI-tunnus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:8
 msgid "Erroneous ISNI"
-msgstr "Virheellinen ISNI"
+msgstr "Wirheellinen ISNI"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:9
 msgid "tag 015"
@@ -47,7 +47,7 @@ msgstr "kenttä 015"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:10
 msgid "System Code"
-msgstr "Järjestelmäkoodi"
+msgstr "Järjestelmäcoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:11
 msgid "Identifier"
@@ -59,27 +59,27 @@ msgstr "Qualification"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:13
 msgid "Erroneous Identifier"
-msgstr "Virheellinen tunniste"
+msgstr "Wirheellinen tunniste"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:15
 msgid "Cancelled or Invalid Persistent Record Identifier"
-msgstr "Peruttu tai virheellinen pysyvä tunniste (PID)"
+msgstr "Peruttu tai wirheellinen pysywä tunniste (PID)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:16
 msgid "System control number"
-msgstr "Järjestelmän tuottama kontrollinumero"
+msgstr "Järjestelmän tuottama controllinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:17
 msgid "Cancelled or invalid control number"
-msgstr "Peruttu tai virheellinen kontrollinumero"
+msgstr "Peruttu tai wirheellinen controllinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:18
 msgid "System code"
-msgstr "Järjestelmäkoodi"
+msgstr "Järjestelmäcoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:19
 msgid "Number of work"
-msgstr "Teoksen numero"
+msgstr "Teoxen numero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:20
 msgid "Number of movement"
@@ -103,15 +103,15 @@ msgstr "Movement caption/heading"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:25
 msgid "Key or mode"
-msgstr "Sävellaji"
+msgstr "Säwellaji"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:26
 msgid "Clef"
-msgstr "Nuottiavain"
+msgstr "Nuottiawain"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:27
 msgid "Key signature"
-msgstr "Sävellajimerkintä"
+msgstr "Säwellajimerkintä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:28
 msgid "Time signature"
@@ -131,7 +131,7 @@ msgstr "Codified note"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:32
 msgid "Text incipit"
-msgstr "Alkusanat"
+msgstr "Alcusanat"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:33
 msgid "Uniform Resource Identifier"
@@ -139,7 +139,7 @@ msgstr "URL-osoite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:34
 msgid "Language of text"
-msgstr "Tekstin kieli"
+msgstr "Textin kieli"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:35
 msgid "Number"
@@ -147,11 +147,11 @@ msgstr "Numero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:36
 msgid "Erroneous ISTC"
-msgstr "Virheellinen ISTC"
+msgstr "Wirheellinen ISTC"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:38
 msgid "Erroneous ISWC"
-msgstr "Virheellinen ISWC"
+msgstr "Wirheellinen ISWC"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:40
 msgid "Erroneous ISAN"
@@ -223,7 +223,7 @@ msgstr "Coded data: personal names"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:57
 msgid "Time period, 9999 B.C. to present"
-msgstr "Aikaväli, vuodesta 9999 eKr. nykypäivään"
+msgstr "Aicawäli, wuodesta 9999 eKr. nykypäiwään"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:58
 msgid "Source"
@@ -299,7 +299,7 @@ msgstr "Conference or meeting code"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:72
 msgid "Cataloguing rules"
-msgstr "Kuvailusäännöt"
+msgstr "Cuwailusäännöt"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:73
 msgid "Subject system"
@@ -339,7 +339,7 @@ msgstr "Käsikirjoitus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:83
 msgid "Geographic area code"
-msgstr "Maantieteellisen alueen koodi"
+msgstr "Maantieteellisen alueen coodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:84
 msgid "Form or Genre or Physical Characteristics Code"
@@ -347,7 +347,7 @@ msgstr "Form or Genre or Physical Characteristics Code"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:85
 msgid "Relator code"
-msgstr "Funktiokoodi"
+msgstr "Funktiocoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:87
 msgid "Script of cataloguing and script of the base access point"
@@ -375,7 +375,7 @@ msgstr "Roomalaiset numerot"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:93
 msgid "Dates"
-msgstr "Päivämäärät"
+msgstr "Päiwämäärät"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:94
 msgid "Expansion of initials of forename"
@@ -383,7 +383,7 @@ msgstr "Expansion of initials of forename"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:95
 msgid "Form subdivision"
-msgstr "Muotoa ilmaiseva lisämääre"
+msgstr "Muotoa ilmaisewa lisämääre"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:96
 msgid "Attribution qualifier"
@@ -399,7 +399,7 @@ msgstr "Geographical subdivision"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:99
 msgid "Chronological subdivision"
-msgstr "Aikaa ilmaiseva lisämääre"
+msgstr "Aicaa ilmaisewa lisämääre"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:105
 msgid "Subdivision"
@@ -415,11 +415,11 @@ msgstr "Number of meeting and/or number of part of meeting"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:108
 msgid "Location of meeting"
-msgstr "Kokouksen paikka"
+msgstr "Cocouxen paicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:109
 msgid "Date of meeting"
-msgstr "Kokouksen aika"
+msgstr "Cocouxen aica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:110
 msgid "Inverted element"
@@ -447,11 +447,11 @@ msgstr "Standard citation"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:137
 msgid "Size"
-msgstr "Koko"
+msgstr "Coco"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:138
 msgid "Date"
-msgstr "Pvm"
+msgstr "Pwm"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:139
 msgid "Iconographic term"
@@ -459,7 +459,7 @@ msgstr "Iconographic term"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:149
 msgid "Type of family"
-msgstr "Suvun tyyppi"
+msgstr "Suwun tyyppi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:150
 msgid "Places associated with the family"
@@ -491,7 +491,7 @@ msgstr "Osan tai osion nimi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:167
 msgid "Date of publication"
-msgstr "Julkaisuaika"
+msgstr "Julcaisuaica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:169
 msgid "Language"
@@ -515,11 +515,11 @@ msgstr "Numeric designation (for music)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:174
 msgid "Key (for music)"
-msgstr "Sävellaji"
+msgstr "Säwellaji"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:175
 msgid "Arranged statement (for music)"
-msgstr "Musiikin sovitusmerkintö"
+msgstr "Musiikin sowitusmerkintö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:179
 msgid "Script of cataloguing and script of the base access point."
@@ -527,11 +527,11 @@ msgstr "Script of cataloguing and script of the base access point."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:182
 msgid "Form of work"
-msgstr "Teoksen muoto"
+msgstr "Teoxen muoto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:183
 msgid "Date of work"
-msgstr "Teoksen julkaisuaika"
+msgstr "Teoxen julcaisuaica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:184
 msgid "Place of origin of work"
@@ -539,7 +539,7 @@ msgstr "Place of origin of work"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:185
 msgid "Original language of the work"
-msgstr "Teoksen alkuperäinen kieli"
+msgstr "Teoxen alcuperäinen kieli"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:189
 msgid "Other distinguishing characteristics of a work"
@@ -559,7 +559,7 @@ msgstr "Form of work [Work]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:201
 msgid "Date of work [Work]"
-msgstr "Teoksen julkaisuaika [Teos]"
+msgstr "Teoxen julcaisuaica [Teos]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:202
 msgid "Place of origin of work [Work]"
@@ -567,7 +567,7 @@ msgstr "Place of origin of work [Work]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:203
 msgid "Original language of the work [Work]"
-msgstr "Teoksen alkuperäinen kieli [Teos]"
+msgstr "Teoxen alcuperäinen kieli [Teos]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:204
 msgid "Number of section or part [Work]"
@@ -607,7 +607,7 @@ msgstr "Numeric designation (for music) [Work]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:214
 msgid "Key (for music) [Work]"
-msgstr "Sävellaji [Teos]"
+msgstr "Säwellaji [Teos]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:215
 msgid "Medium of performance (for music) [Expression]"
@@ -619,11 +619,11 @@ msgstr "Other characteristics of expression [Expression]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:222
 msgid "Collective title"
-msgstr "Kollektiivinen nimeke"
+msgstr "Collektiiwinen nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:224
 msgid "Collective subtitle"
-msgstr "Kokoava alanimeke"
+msgstr "Cocoawa alanimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:237
 msgid "Name"
@@ -659,11 +659,11 @@ msgstr "Date of legal issue or version, or date of signing"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:297
 msgid "Form subheading"
-msgstr "Muotoa kuvaava kokoava nimeke"
+msgstr "Muotoa cuwaawa cocoawa nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:299
 msgid "Conventional title"
-msgstr "Vakiintunut nimeke"
+msgstr "Wakiintunut nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:313
 msgid "Topical subject or subject category"
@@ -675,7 +675,7 @@ msgstr "Subject category subdivision code"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:316
 msgid "Subject category code"
-msgstr "Aihealuekoodi"
+msgstr "Aihealuecoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:317
 msgid "Topical subdivision or subject category subdivision text"
@@ -699,11 +699,11 @@ msgstr "City, etc."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:326
 msgid "Venue"
-msgstr "Tapahtumapaikka"
+msgstr "Tapahtumapaicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:328
 msgid "Season"
-msgstr "Vuodenaika"
+msgstr "Wuodenaica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:329
 msgid "Occasion"
@@ -715,7 +715,7 @@ msgstr "Final date"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:331
 msgid "Subsection of city, etc."
-msgstr "Kaupunginosa, kylä jne."
+msgstr "Caupunginosa, kylä jne."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:332
 msgid "Other geographical regions or features"
@@ -731,7 +731,7 @@ msgstr "Geographical area"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:341
 msgid "Chronological Subdivision"
-msgstr "Aikaa ilmaiseva lisämääre"
+msgstr "Aicaa ilmaisewa lisämääre"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:343
 msgid "Script of cataloguing and base access point"
@@ -747,7 +747,7 @@ msgstr "Instruction phrase"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:348
 msgid "Access point referred to"
-msgstr "Viittauksen kohteena oleva otsikkomuoto"
+msgstr "Wiittauxen cohteena olewa otsickomuoto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:355
 msgid "General explanatory reference note"
@@ -927,7 +927,7 @@ msgstr "Intermediate Political Jurisdiction."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1142
 msgid "Subsection of City, etc."
-msgstr "Kaupunginosa, kylä jne."
+msgstr "Caupunginosa, kylä jne."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1143
 msgid "Other Geographical Regions or Features"
@@ -971,7 +971,7 @@ msgstr "County"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1190
 msgid "City"
-msgstr "Kaupunki/Kunta"
+msgstr "Caupunki/Kunta"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1192
 msgid "Date of beginning or unique date"
@@ -1047,7 +1047,7 @@ msgstr "Saatu tieto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1529
 msgid "Citations"
-msgstr "Lainaukset"
+msgstr "Lainauxet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1530
 msgid "Note text"
@@ -1091,19 +1091,19 @@ msgstr "Replaced access point"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1545
 msgid "Host name"
-msgstr "Palvelimen nimi"
+msgstr "Palwelimen nimi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1546
 msgid "Access number"
-msgstr "Palvelimen numeerinen osoite"
+msgstr "Palwelimen numeerinen osoite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1547
 msgid "Compression information"
-msgstr "Tiedoston pakkausmenetelmä"
+msgstr "Tiedoston packausmenetelmä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1548
 msgid "Path"
-msgstr "Tiedoston hakemistopolku"
+msgstr "Tiedoston hakemistopolcu"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1549
 msgid "Date and hour of consultation and access"
@@ -1127,11 +1127,11 @@ msgstr "Ohjeet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1554
 msgid "Bits per second"
-msgstr "Bittiä sekunnissa"
+msgstr "Bittiä secunnissa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1555
 msgid "Password"
-msgstr "Salasana"
+msgstr "Salainen sana"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1556
 msgid "Logon/login"
@@ -1147,7 +1147,7 @@ msgstr "Name of location of host in subfield $a"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1559
 msgid "Operating system"
-msgstr "Palvelimen käyttöjärjestelmä"
+msgstr "Palwelimen käyttöjärjestelmä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1560
 msgid "Port"
@@ -1159,11 +1159,11 @@ msgstr "Tiedoston muoto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1562
 msgid "Settings"
-msgstr "Asetukset"
+msgstr "Asetuxet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1563
 msgid "File size"
-msgstr "Tiedoston koko"
+msgstr "Tiedoston coco"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1564
 msgid "Terminal emulation"
@@ -1175,15 +1175,15 @@ msgstr "Uniform Resource Locator"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1566
 msgid "Hours access method available"
-msgstr "Aineisto tavoitettavissa, aukioloaika"
+msgstr "Aineisto tawoitettawissa, aukioloaica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1567
 msgid "Record control number"
-msgstr "Tietueen kontrollinumero"
+msgstr "Tietueen controllinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1568
 msgid "Nonpublic note"
-msgstr "Viesti virkailijalle"
+msgstr "Wiesti wircailijalle"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_subfield_structure:3:row:1569
 msgid "Access method"
@@ -1203,7 +1203,7 @@ msgstr "Indicators and subfields of the source format field"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_tag_structure:2:row:1
 msgid "Header"
-msgstr "Otsikko"
+msgstr "Otsicko"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_tag_structure:2:row:2
 msgid "Record Identifier"
@@ -1411,11 +1411,11 @@ msgstr "Information Note"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_tag_structure:2:row:50
 msgid "Textual See Also Reference Note"
-msgstr "Tekstimuotoinen katso myös -huomautus"
+msgstr "Textimuotoinen catso mys -huomautus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_tag_structure:2:row:51
 msgid "Textual See Reference Note"
-msgstr "Tekstimuotoinen katso-huomautus"
+msgstr "Textimuotoinen catso-huomautus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_tag_structure:2:row:52
 msgid "General Explanatory Reference Note"
@@ -1890,7 +1890,7 @@ msgstr "[215a][ -- 215x][ -- 215y][ -- 215z]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_types:1:row:5
 msgid "Trademark"
-msgstr "Tavaramerkki"
+msgstr "Tawaramercki"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_types:1:row:5
 msgid "[216a][  (216f)][ ; 216c][ -- 216j][ -- 216x][ -- 216y][ -- 216z]"
@@ -1914,7 +1914,7 @@ msgstr "[220a][  (220f)][ -- 220j][ -- 220x][ -- 220y][ -- 220z]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_types:1:row:8
 msgid "Character"
-msgstr "Merkki"
+msgstr "Mercki"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_types:1:row:8
 msgid "[223a][ -- 223b][ -- 223c]"
@@ -1958,7 +1958,7 @@ msgstr ""
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_types:1:row:12
 msgid "Collective Title"
-msgstr "Kokoava nimeke"
+msgstr "Cocoawa nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/authorities_normal_unimarc.yml:auth_types:1:row:12
 msgid ""
@@ -2038,7 +2038,7 @@ msgstr "UNIMARC oletusstandardoidut auktoriteettien oletustyypit:"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:1
 msgid "vocal a cappella music"
-msgstr "a cappella -laulumusiikki"
+msgstr "a cappella -laulumusiicki"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:2
 msgid "instrumental music"
@@ -2046,7 +2046,7 @@ msgstr "instrumental music"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:3
 msgid "vocal and instrumental music"
-msgstr "laulu- ja soitinmusiikki"
+msgstr "laulu- ja soitinmusiicki"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:4
 msgid "electroacoustic music"
@@ -2066,39 +2066,39 @@ msgstr "muu"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:8
 msgid "cartographic tactile image"
-msgstr "Kartografinen taktiili kuva"
+msgstr "Cartografinen taktiili cuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:9
 msgid "computer dataset"
-msgstr "tietokoneaineisto"
+msgstr "tietoconeaineisto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:10
 msgid "computer program"
-msgstr "tietokoneohjelma"
+msgstr "tietoconeohjelma"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:11
 msgid "cartographic dataset"
-msgstr "kartografinen aineisto"
+msgstr "cartografinen aineisto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:12
 msgid "cartographic three-dimensional form"
-msgstr "kartografinen kolmiulotteinen aineisto"
+msgstr "cartografinen colmiulotteinen aineisto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:13
 msgid "cartographic image"
-msgstr "kartografinen kuva"
+msgstr "cartografinen cuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:14
 msgid "cartographic moving image"
-msgstr "kartografinen liikkuva kuva"
+msgstr "cartografinen liickuwa cuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:15
 msgid "cartographic tactile three-dimensional form"
-msgstr "kartografinen kolmiulotteinen aineisto"
+msgstr "cartografinen colmiulotteinen aineisto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:16
 msgid "notated music"
-msgstr "Musiikkinotaatio"
+msgstr "Musiickinotaatio"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:17
 msgid "notated movement"
@@ -2118,7 +2118,7 @@ msgstr "spoken word"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:21
 msgid "still image"
-msgstr "valokuva"
+msgstr "walocuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:22
 msgid "tactile three-dimensional form"
@@ -2126,7 +2126,7 @@ msgstr "tactile three-dimensional form"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:23
 msgid "tactile image"
-msgstr "taktiili kuva"
+msgstr "taktiili cuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:24
 msgid "tactile notated music"
@@ -2146,15 +2146,15 @@ msgstr "three-dimensional form"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:28
 msgid "two-dimensional moving image"
-msgstr "Kaksiuloitteinen liikkuva kuva"
+msgstr "Caxiuloitteinen liickuwa cuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:29
 msgid "three-dimensional moving image"
-msgstr "kolmiulotteinen liikkuva kuva"
+msgstr "colmiulotteinen liickuwa cuwa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:30
 msgid "text"
-msgstr "teksti"
+msgstr "texti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:authorised_values:2:row:32
 msgid "audio"
@@ -2218,11 +2218,11 @@ msgstr "undetermined"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:biblio_framework:13:row:1
 msgid "Acquisition framework"
-msgstr "Hankinta-kuvailupohja"
+msgstr "Hankinta-cuwailupohja"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:description:1
 msgid "Default UNIMARC bibligraphic framework in English."
-msgstr "UNIMARC-oletuskuvailupohja englanniksi."
+msgstr "UNIMARC-oletuscuwailupohja englannixi."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:1
 msgid "Withdrawn status"
@@ -2230,23 +2230,23 @@ msgstr "Pois kierrosta"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:2
 msgid "Damaged status"
-msgstr "Vahingoittunut-tila"
+msgstr "Wahingoittunut-tila"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:3
 msgid "Lost status"
-msgstr "Kadonnut-tila"
+msgstr "Cadonnut-tila"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:4
 msgid "Use restrictions"
-msgstr "Käyttörajoitukset"
+msgstr "Käyttörajoituxet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:6
 msgid "Date acquired"
-msgstr "Hankintapvm"
+msgstr "Hankintapwm"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:7
 msgid "Copy number"
-msgstr "Kappaleen numero"
+msgstr "Cappaleen numero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:8
 msgid "Uniform resource identifier"
@@ -2254,7 +2254,7 @@ msgstr "Uniform resource identifier"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:9
 msgid "Coded location qualifier"
-msgstr "Poikkeava sijainti koodina"
+msgstr "Poickeawa sijainti coodina"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:10
 msgid "Koha itemnumber (autogenerated)"
@@ -2262,11 +2262,11 @@ msgstr "Kohan nidenumero (luodaan automaattisesti)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:11
 msgid "Source of acquisition"
-msgstr "Hankintapaikka"
+msgstr "Hankintapaicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:12
 msgid "Home library"
-msgstr "Kotikirjasto"
+msgstr "Cotikirjasto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:13
 msgid "Current library"
@@ -2274,15 +2274,15 @@ msgstr "Nykyinen kirjasto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:14
 msgid "Shelving location"
-msgstr "Hyllypaikka"
+msgstr "Hyllypaicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:15
 msgid "Barcode"
-msgstr "Viivakoodi"
+msgstr "Wiiwacoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:16
 msgid "Cost, replacement price"
-msgstr "Korvaushinta"
+msgstr "Corwaushinta"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:17
 msgid "Collection"
@@ -2290,11 +2290,11 @@ msgstr "Collection"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:18
 msgid "Price effective from"
-msgstr "Hinta voimassa alkaen"
+msgstr "Hinta woimassa alcaen"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:19
 msgid "Inventory number"
-msgstr "Inventaarionumero"
+msgstr "Inwentaarionumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:20
 msgid "Full call number"
@@ -2306,7 +2306,7 @@ msgstr "Osien määrä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:22
 msgid "Date last checked out"
-msgstr "Viimeisin lainauspvm"
+msgstr "Wiimeisin lainauspwm"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:23
 msgid "Checked out"
@@ -2314,7 +2314,7 @@ msgstr "Lainassa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:24
 msgid "Not for loan"
-msgstr "Ei lainattavissa"
+msgstr "Ei lainattawissa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:25
 msgid "Cost, normal purchase price"
@@ -2322,7 +2322,7 @@ msgstr "Ostohinta"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:26
 msgid "Shelving control number"
-msgstr "Hyllytyksen kontrollinumero"
+msgstr "Hyllytyxen controllinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:29
 msgid "Total holds"
@@ -2342,7 +2342,7 @@ msgstr "Total renewals"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:34
 msgid "Date last seen"
-msgstr "Viimeisin havaintopvm"
+msgstr "Wiimeisin hawaintopwm"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:10:row:35
 msgid "Non-public note"
@@ -2350,7 +2350,7 @@ msgstr "Sisäinen huomautus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2
 msgid "[Obsolete] Instruments or Voices for Ensembles"
-msgstr "[Poistettu] Kokoonpano, soitin tai ääni"
+msgstr "[Poistettu] Cocoonpano, soitin tai ääni"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:3
 msgid "[Obsolete] Instruments or Voices for Soloists"
@@ -2366,7 +2366,7 @@ msgstr "Numero (ISBN)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:11
 msgid "Terms of Availability and/or Price"
-msgstr "Saatavuuden ja/tai hinnoittelun ehdot"
+msgstr "Saatawuuden ja/tai hinnoittelun ehdot"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:12
 msgid "Erroneous ISBN"
@@ -2418,7 +2418,7 @@ msgstr "Numero (ISRN)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:34
 msgid "Cancelled/Invalid/Erroneous ISRN"
-msgstr "Peruttu tai virheellinen ISRN-tunnus"
+msgstr "Peruttu tai wirheellinen ISRN-tunnus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:35
 msgid "Number (ISRC)"
@@ -2426,11 +2426,11 @@ msgstr "Numero (ISRC)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:37
 msgid "Terms of Availability and/or Price [Obsolete]"
-msgstr "Saatavuuden ja/tai hinnoittelun ehdot [Poistettu]"
+msgstr "Saatawuuden ja/tai hinnoittelun ehdot [Poistettu]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:44
 msgid "Country Code"
-msgstr "Maakoodi"
+msgstr "Maacoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:46
 msgid "Erroneous number"
@@ -2446,11 +2446,11 @@ msgstr "System Control Number"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:56
 msgid "Cancelled or Invalid Control Number"
-msgstr "Peruttu tai virheellinen kontrollinumero"
+msgstr "Peruttu tai wirheellinen controllinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:57
 msgid "System code for musical notation"
-msgstr "Nuotinnoksen järjestelmäkoodi"
+msgstr "Nuotinnoxen järjestelmäcoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:74
 msgid "CODEN"
@@ -2462,7 +2462,7 @@ msgstr "Erroneous CODEN"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:79
 msgid "Terms of availability and/or price"
-msgstr "Saatavuuden ja/tai hinnoittelun ehdot"
+msgstr "Saatawuuden ja/tai hinnoittelun ehdot"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:80
 msgid "Erroneous publisher's number"
@@ -2474,7 +2474,7 @@ msgstr "Standardinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:83
 msgid "Additional codes following standard number or code"
-msgstr "Standarditunnuksen lisäkoodi"
+msgstr "Standarditunnuxen lisäcoodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:85
 msgid "Erroneous Number or Code"
@@ -2482,7 +2482,7 @@ msgstr "Erroneous Number or Code"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:92
 msgid "Language of Text, Soundtrack etc."
-msgstr "Tekstin, ääniraidan jne. kieli"
+msgstr "Textin, ääniraidan jne. kieli"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:93
 msgid ""
@@ -2570,7 +2570,7 @@ msgstr "Coded Data for Three-Dimensional Artefacts and Realia"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:113
 msgid "Cartographic Material Coded Data (General)"
-msgstr "Kartografisen aineiston koodattu tieto (yleinen)"
+msgstr "Cartografisen aineiston coodattu tieto (yleinen)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:114
 msgid "Cartographic Material Coded Data: Physical attributes (General)"
@@ -2610,7 +2610,7 @@ msgstr "Co-ordinates - Southernmost Latitude"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:124
 msgid "Angular Scale"
-msgstr "Astemittakaava"
+msgstr "Astemittacaawa"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:125
 msgid "Declination - Northern Limit"
@@ -2630,7 +2630,7 @@ msgstr "Right ascension - Western Limits"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:129
 msgid "Equinox"
-msgstr "Ekvinokti"
+msgstr "Ekwinokti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:130
 msgid "Epoch"
@@ -2654,19 +2654,19 @@ msgstr "Presentation Technique for Photographic or Non-Photographic Image"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:135
 msgid "Position of Platform for Photographic or Remote Sensing Image"
-msgstr "Valokuvamaisen materiaalin tai kaukokartoituskuvan alustan sijainti"
+msgstr "Walocuwamaisen materiaalin tai caucocartoituscuwan alustan sijainti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:136
 msgid "Category of Satellite for Remote Sensing Image"
-msgstr "Kaukokartoituskuvan satelliittikategoria"
+msgstr "Caucocartoituscuwan satelliitticategoria"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:137
 msgid "Name of Satellite for Remote Sensing Image"
-msgstr "Kaukokartoituskuvan satelliitin nimi"
+msgstr "Caucocartoituscuwan satelliitin nimi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:138
 msgid "Recording Technique for Remote Sensing Image"
-msgstr "Kaukokartoituskuvan tallennustekniikka"
+msgstr "Caucocartoituscuwan tallennustekniicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:139
 msgid "Format of Notated Music"
@@ -2850,7 +2850,7 @@ msgstr "Other Coding for Content Form"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:190
 msgid "ISBD Media Type Code"
-msgstr "ISBD mediatyypin koodi"
+msgstr "ISBD mediatyypin coodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:191
 msgid "Other Coding for Media Type"
@@ -2898,11 +2898,11 @@ msgstr "Name of a Part"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:206
 msgid "Inclusive dates"
-msgstr "Sisällön kattama ajankohta tai ajanjakso"
+msgstr "Sisällön cattama ajancohta tai ajanjaxo"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:207
 msgid "Bulk dates"
-msgstr "Sisällön merkittävimmän osan kattama ajankohta tai ajanjakso"
+msgstr "Sisällön merkittäwimmän osan cattama ajancohta tai ajanjaxo"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:208
 msgid ""
@@ -2950,7 +2950,7 @@ msgstr "Mathematical Data Statement"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:220
 msgid "Statement of scale"
-msgstr "Mittakaavamerkintö"
+msgstr "Mittacaawamerkintö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:221
 msgid "Statement of projection"
@@ -2958,7 +2958,7 @@ msgstr "Projektiomerkintö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:222
 msgid "Statement of coordinates"
-msgstr "Koordinaattimerkintö"
+msgstr "Coordinaattimerkintö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:223
 msgid "Right ascension and declination"
@@ -2966,7 +2966,7 @@ msgstr "Right ascension and declination"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:224
 msgid "Statement of equinox"
-msgstr "Ekvinoktimerkintö"
+msgstr "Ekwinoktimerkintö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:225
 msgid "Numbering: Dates and Volume Designations"
@@ -2986,31 +2986,31 @@ msgstr "Parallel Printed Music Specific Statement(s)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:229
 msgid "Place of Publication, Distribution, etc."
-msgstr "Julkaisu-/kustannus-, jakelu- jne. paikka"
+msgstr "Julcaisu-/kustannus-, jakelu- jne. paicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:230
 msgid "Address of Publisher, Distributor, etc."
-msgstr "Julkaisijan/kustantajan, jakajan jne. osoite"
+msgstr "Julcaisijan/kustantajan, jacajan jne. osoite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:231
 msgid "Name of Publisher, Distributor, etc."
-msgstr "Julkaisijan/kustantajan, jakajan jne. nimi"
+msgstr "Julcaisijan/kustantajan, jacajan jne. nimi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:232
 msgid "Date of Publication, Distribution, etc."
-msgstr "Julkaisu-, jakelu- jne. aika"
+msgstr "Julcaisu-, jakelu- jne. aica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:233
 msgid "Place of Manufacture"
-msgstr "Valmistuspaikka"
+msgstr "Walmistuspaicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:234
 msgid "Address of Manufacturer"
-msgstr "Valmistajan osoite"
+msgstr "Walmistajan osoite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:235
 msgid "Name of Manufacturer"
-msgstr "Valmistajan nimi"
+msgstr "Walmistajan nimi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:236
 msgid "Date of Manufacture"
@@ -3032,23 +3032,23 @@ msgstr ""
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:240
 msgid "Place of Publication, Production, Distribution or Manufacture"
-msgstr "Julkaisu-/kustannus-, jakelu- tai valmistuspaikka"
+msgstr "Julcaisu-/kustannus-, jakelu- tai walmistuspaicka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:241
 msgid "Address of Publisher, Producer, Distributor or Manufacturer"
-msgstr "Tuottajan, julkaisijan/kustantajan, jakajan tai valmistajan osoite"
+msgstr "Tuottajan, julcaisijan/kustantajan, jacajan tai walmistajan osoite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:242
 msgid "Name of Publisher, Producer, Distributor or Manufacturer"
-msgstr "Tuottajan, julkaisijan/kustantajan, jakajan tai valmistajan nimi"
+msgstr "Tuottajan, julcaisijan/kustantajan, jacajan tai walmistajan nimi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:243
 msgid ""
 "Date of Publication, Production, Distribution or Manufacture or Copyright "
 "Notice"
 msgstr ""
-"Tuotanto-, julkaisu-, kustannus-, jakelu- tai valmistusaika tai "
-"tekijänoikeusvuosi"
+"Tuotanto-, julcaisu-, custannus-, jakelu- tai walmistusaica tai "
+"tekijänoikeuswuosi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:244
 msgid ""
@@ -3130,11 +3130,11 @@ msgstr "Resoluutio"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:270
 msgid "Regional encoding"
-msgstr "Alueellinen koodaus"
+msgstr "Alueellinen coodaus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:271
 msgid "Encoded bitrate"
-msgstr "Koodattu bittinopeus"
+msgstr "Coodattu bittinopeus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:272
 msgid "Organization"
@@ -3142,7 +3142,7 @@ msgstr "Yhteisö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:273
 msgid "Arrangement"
-msgstr "Sovitus"
+msgstr "Sowitus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:274
 msgid "Level"
@@ -3174,7 +3174,7 @@ msgstr "Time of Action"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:307
 msgid "Action Interval"
-msgstr "Toimenpiteiden ajanjakso"
+msgstr "Toimenpiteiden ajanjaxo"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:308
 msgid "Contingency for Action"
@@ -3186,7 +3186,7 @@ msgstr "Authorisation"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:310
 msgid "Jurisdiction"
-msgstr "Vastuullinen taho"
+msgstr "Wastuullinen taho"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:311
 msgid "Method of Action."
@@ -3230,7 +3230,7 @@ msgstr "Dates of Coverage"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:326
 msgid "Location within source"
-msgstr "Viittauksen sijainti lähteessä"
+msgstr "Wiittauxen sijainti lähteessä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:327
 msgid "Uniform Resource Identifier (URI)"
@@ -3242,7 +3242,7 @@ msgstr "International Standard Number"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:332
 msgid "Text of Unstructured Note"
-msgstr "Rakenteettoman huomautuksen sisältö"
+msgstr "Rakenteettoman huomautuxen sisältö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:333
 msgid "Type of reproduction"
@@ -3250,11 +3250,11 @@ msgstr "Jäljenteen tyyppi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:334
 msgid "Place of reproduction"
-msgstr "Jäljenteen julkaisu-/kustannuspaikka"
+msgstr "Jäljenteen julcaisu-/kustannuspaikka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:335
 msgid "Agency Responsible for the Reproduction"
-msgstr "Jäljenteen julkaisija/kustantaja"
+msgstr "Jäljenteen julcaisija/kustantaja"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:336
 msgid "Date of publication for the reproduction"
@@ -3262,7 +3262,7 @@ msgstr "Date of publication for the reproduction"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:337
 msgid "Physical description of the reproduction"
-msgstr "Jäljenteen ulkoasu"
+msgstr "Jäljenteen ulcoasu"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:338
 msgid "Series statement for the reproduction"
@@ -3302,7 +3302,7 @@ msgstr "ISBN of the reproduction"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:347
 msgid "Date when the URL in $u was found to be invalid"
-msgstr "Aika, jolloin URL osakentässä $u huomattiin toimimattomaksi"
+msgstr "Aica, jolloin URL osakentässä $u huomattiin toimimattomaxi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:348
 msgid "Frequency"
@@ -3354,7 +3354,7 @@ msgstr "Other information concerning a subdivision"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:363
 msgid "Dissertation or thesis details and type of degree"
-msgstr "Väitöskirjan tai opinnäytetyön kuvatus ja tutkintotyyppi"
+msgstr "Wäitöskirjan tai opinnäytetyön cuwatus ja tutkintotyyppi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:364
 msgid "Discipline of degree"
@@ -3370,11 +3370,11 @@ msgstr "Body granting the degree"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:367
 msgid "Title of other edition of dissertation or thesis"
-msgstr "Väitöskirjan tai opinnäytetyön muun painoksen nimeke"
+msgstr "Wäitöskirjan tai opinnäytetyön muun painoxen nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:368
 msgid "Text preceding or following the note"
-msgstr "Huomautusta edeltävä tai seuraava teksti"
+msgstr "Huomautusta edeltäwä tai seuraawa texti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:370
 msgid "Preferred Citation"
@@ -3382,7 +3382,7 @@ msgstr "Preferred Citation"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:372
 msgid "Text of awards note"
-msgstr "Palkintoa koskevan huomautuksen teksti"
+msgstr "Palkintoa coskewan huomautuxen texti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:373
 msgid "Name of award"
@@ -3402,7 +3402,7 @@ msgstr "Identification of the Holder"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:381
 msgid "Control number"
-msgstr "Kontrollinumero"
+msgstr "Controllinumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:387
 msgid "Funding Organization"
@@ -3426,11 +3426,11 @@ msgstr "Project Acronym"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:393
 msgid "Source for Acquisition/Subscription Address"
-msgstr "Tilauksen osoitteen lähde"
+msgstr "Tilauxen osoitteen lähde"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:394
 msgid "Stock Number"
-msgstr "Varastonumero"
+msgstr "Warastonumero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:395
 msgid "Medium"
@@ -3470,11 +3470,11 @@ msgstr "Place of Publication"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:449
 msgid "Date of Publication"
-msgstr "Julkaisuaika"
+msgstr "Julcaisuaica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:455
 msgid "Parallel title"
-msgstr "Rinnakkaisnimeke"
+msgstr "Rinnackaisnimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:456
 msgid "International Standard Music Number"
@@ -3486,7 +3486,7 @@ msgstr "Other title information."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:459
 msgid "Physical description"
-msgstr "Ulkoasun tiedot"
+msgstr "Ulcoasun tiedot"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:460
 msgid "International standard identifier for a work"
@@ -3538,7 +3538,7 @@ msgstr "Numeric Designation (for Music)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1498
 msgid "Key (for Music)"
-msgstr "Sävellaji"
+msgstr "Säwellaji"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1500
 msgid "Additional Elements (for Music)"
@@ -3546,15 +3546,15 @@ msgstr "Lisäelementit (musiikille)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1506
 msgid "Collective Uniform Title"
-msgstr "Kokoava yhtenäistetty nimeke"
+msgstr "Cocoawa yhtenäistetty nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1508
 msgid "Collective Uniform Subtitle"
-msgstr "Kokoava yhtenäistetty alanimeke"
+msgstr "Cocoawa yhtenäistetty alanimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1510
 msgid "Date of Publication, etc."
-msgstr "Julkaisun-/kustannus- jne. aika"
+msgstr "Julcaisun-/kustannus- jne. aica"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1511
 msgid "Language (when part of heading)"
@@ -3590,7 +3590,7 @@ msgstr "Osan nimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1527
 msgid "Year"
-msgstr "Vuosi"
+msgstr "Wuosi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1528
 msgid "Numeration (Arabic)"
@@ -3614,7 +3614,7 @@ msgstr "Auktoriteettitietueen numero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1566
 msgid "Parallel Title"
-msgstr "Rinnakkaisnimeke"
+msgstr "Rinnackaisnimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1568
 msgid "Number of Part"
@@ -3638,11 +3638,11 @@ msgstr "Half title"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1576
 msgid "Added Title-page Title"
-msgstr "Nimeke lisätyllä nimiösivulla"
+msgstr "Nimeke lisätyllä nimiösiwulla"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1585
 msgid "Variant Title"
-msgstr "Varianttinimeke"
+msgstr "Warianttinimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1587
 msgid ""
@@ -3664,7 +3664,7 @@ msgstr "ISSN of Former Title"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1595
 msgid "Key Title"
-msgstr "Avainnimeke"
+msgstr "Awainnimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1596
 msgid "Qualifier"
@@ -3716,7 +3716,7 @@ msgstr "Entry Element Name"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1726
 msgid "Arranged Statement (for Music)"
-msgstr "Musiikin sovitusmerkintö"
+msgstr "Musiikin sowitusmerkintö"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1761
 msgid "Subject Category Entry Element Text"
@@ -3756,11 +3756,11 @@ msgstr "Building, vehicle, etc."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1813
 msgid "Date 1"
-msgstr "Julkaisuvuosi 1"
+msgstr "Julcaisuwuosi 1"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1816
 msgid "Date 2"
-msgstr "Julkaisuvuosi 2"
+msgstr "Julcaisuwuosi 2"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1818
 msgid "Other geographic regions or features"
@@ -3768,7 +3768,7 @@ msgstr "Other geographic regions or features"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1819
 msgid "Extraterrestrial area"
-msgstr "Maapallon ulkopuolinen alue"
+msgstr "Maapallon ulcopuolinen alue"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1826
 msgid "Make and Model of Machines"
@@ -3788,7 +3788,7 @@ msgstr "Muoto"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1848
 msgid "Code"
-msgstr "Koodi"
+msgstr "Coodi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1850
 msgid "Subject Indicator Number"
@@ -3796,7 +3796,7 @@ msgstr "Subject Indicator Number"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1851
 msgid "String"
-msgstr "Merkkijono"
+msgstr "Merckijono"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:1852
 msgid "Reference Indicator Number"
@@ -3880,7 +3880,7 @@ msgstr "ISSN Centre Code"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2056
 msgid "Text of note"
-msgstr "Huomautusteksti"
+msgstr "Huomautustexti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2057
 msgid "Code of Institution"
@@ -3904,11 +3904,11 @@ msgstr "Non-coded Location Qualifier"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2064
 msgid "Call Number Prefix"
-msgstr "Luokituksen etuliite"
+msgstr "Luokituxen etuliite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2065
 msgid "Call Number"
-msgstr "Luokka"
+msgstr "Luocka"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2066
 msgid "Shelving Form of Title, Author, Author/Title"
@@ -3916,7 +3916,7 @@ msgstr "Shelving Form of Title, Author, Author/Title"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2067
 msgid "Call Number Suffix"
-msgstr "Luokituksen loppuliite"
+msgstr "Luokituxen loppuliite"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2068
 msgid "Item Identifier"
@@ -3936,7 +3936,7 @@ msgstr "Non-public Note."
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2074
 msgid "Link text"
-msgstr "Linkin teksti"
+msgstr "Linkin texti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:12:row:2079
 msgid "Date and Hour of Consultation and Access"
@@ -3964,15 +3964,15 @@ msgstr "Kohan biblioitem numero"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:6:row:1
 msgid "Koha biblio creation date"
-msgstr "Kohan tietueen luontipvm"
+msgstr "Kohan tietueen luontipwm"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:6:row:2
 msgid "Koha biblio modification date"
-msgstr "Kohan tietueen muokkauspvm"
+msgstr "Kohan tietueen muockauspwm"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:6:row:3
 msgid "Serial"
-msgstr "Kausijulkaisu"
+msgstr "Causijulcaisu"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:6:row:4
 msgid "Koha item type"
@@ -3984,7 +3984,7 @@ msgstr "Number of issues"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:8:row:1
 msgid "Koha issues (borrowed), all copies"
-msgstr "Koha-lainat, kaikki niteet"
+msgstr "Koha-lainat, caicki niteet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:8:row:2
 msgid "Source of classification or shelving scheme"
@@ -3992,11 +3992,11 @@ msgstr "Luokitusjärjestelmä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:8:row:3
 msgid "Koha normalized classification for sorting"
-msgstr "Kohan normalisoitu luokitus järjestämistä varten"
+msgstr "Kohan normalisoitu luokitus järjestämistä warten"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_subfield_structure:8:row:5
 msgid "Serial record"
-msgstr "Sarjajulkaisu"
+msgstr "Sarjajulcaisu"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:1
 msgid "Record Label"
@@ -4220,11 +4220,11 @@ msgstr "Production, Publication, Distribution, Manufacture statements"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:60
 msgid "Physical Description"
-msgstr "Ulkoasun tiedot"
+msgstr "Ulcoasun tiedot"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:61
 msgid "Series"
-msgstr "Sarjajulkaisu"
+msgstr "Sarjajulcaisu"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:62
 msgid "Material Specific Area: Electronic Resource Characteristics"
@@ -4244,7 +4244,7 @@ msgstr "Tallennetyyppi"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:66
 msgid "General Notes"
-msgstr "Yleiset huomautukset"
+msgstr "Yleiset huomautuxet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:67
 msgid "Notes Pertaining to Identification Numbers"
@@ -4268,7 +4268,7 @@ msgstr "Notes Pertaining to Edition and Bibliographic History"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:72
 msgid "Notes Pertaining to Publication, Distribution, etc."
-msgstr "Julkaisijaan/kustantajaan jne. liittyvät huomautukset"
+msgstr "Julcaisijaan/kustantajaan jne. liittywät huomautuxet"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:73
 msgid "Notes Pertaining to Physical Description"
@@ -4310,7 +4310,7 @@ msgstr "Note Relating to the Copy in Hand"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:82
 msgid "Provenance Note"
-msgstr "Alkuperähuomautus"
+msgstr "Alcuperähuomautus"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:83
 msgid "Action Note"
@@ -4354,7 +4354,7 @@ msgstr "Dissertation (Thesis) Note"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:93
 msgid "Summary or Abstract"
-msgstr "Tiivistelmä tai abstrakti"
+msgstr "Tiiwistelmä tai abstrakti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:94
 msgid "Preferred Citation of Described Materials"
@@ -4374,7 +4374,7 @@ msgstr "Type of Electronic Resource Note"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:99
 msgid "System Requirements Note (Electronic Resources)"
-msgstr "Huomautus järjestelmävaatimuksista (elektroniset aineistot)"
+msgstr "Huomautus järjestelmäwaatimuxista (elektroniset aineistot)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:100
 msgid "Funding Information Note"
@@ -4430,19 +4430,19 @@ msgstr "Continues in Part"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:114
 msgid "Supersedes"
-msgstr "Korvaa julkaisun"
+msgstr "Corwaa julcaisun"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:115
 msgid "Supersedes in Part"
-msgstr "Korvaa osittain julkaisun"
+msgstr "Corwaa osittain julcaisun"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:116
 msgid "Absorbed"
-msgstr "Julkaisuun on sulautunut:"
+msgstr "Julcaisuun on sulautunut:"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:117
 msgid "Absorbed in Part"
-msgstr "Julkaisuun on osittain sulautunut:"
+msgstr "Julcaisuun on osittain sulautunut:"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:118
 msgid "Formed by Merger of"
@@ -4450,7 +4450,7 @@ msgstr "Formed by Merger of"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:119
 msgid "Separated from"
-msgstr "Eronnut julkaisusta"
+msgstr "Eronnut julcaisusta"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:120
 msgid "Continued by"
@@ -4462,19 +4462,19 @@ msgstr "Continued in Part by"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:122
 msgid "Superseded by"
-msgstr "Korvattu nimellä"
+msgstr "Corwattu nimellä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:123
 msgid "Superseded in Part by"
-msgstr "Korvattu osittain nimellä"
+msgstr "Corwattu osittain nimellä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:124
 msgid "Absorbed by"
-msgstr "Sulautunut julkaisuun:"
+msgstr "Sulautunut julcaisuun:"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:125
 msgid "Absorbed in Part by"
-msgstr "Sulautunut osittain julkaisuun:"
+msgstr "Sulautunut osittain julcaisuun:"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:126
 msgid "Split into"
@@ -4486,7 +4486,7 @@ msgstr "Merged with XXX to Form"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:128
 msgid "Changed Back to"
-msgstr "Jatkaa aikaisemmalla nimellä:"
+msgstr "Jatcaa aicaisemmalla nimellä:"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:129
 msgid "Other Edition in the Same Medium"
@@ -4566,7 +4566,7 @@ msgstr "Preferred Access Point - Identification of an Expression"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:148
 msgid "Parallel Title Proper"
-msgstr "Rinnakkainen päänimeke"
+msgstr "Rinnackainen päänimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:149
 msgid "Half Title"
@@ -4578,11 +4578,11 @@ msgstr "Cover Title"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:151
 msgid "Added Title-Page Title"
-msgstr "Nimeke lisätyllä nimiösivulla"
+msgstr "Nimeke lisätyllä nimiösiwulla"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:152
 msgid "Caption Title"
-msgstr "Otsikkonimeke"
+msgstr "Otsickonimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:153
 msgid "Running Title"
@@ -4594,7 +4594,7 @@ msgstr "Selkänimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:155
 msgid "Other Variant Titles"
-msgstr "Muu varianttinimeke"
+msgstr "Muu warianttinimeke"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:156
 msgid "Title in Standard Modern Spelling"
@@ -4606,11 +4606,11 @@ msgstr "Former Title (Continuing Resources)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:158
 msgid "Key Title (Continuing Resources)"
-msgstr "Avainnimeke (Jatkuvat julkaisut)"
+msgstr "Awainnimeke (Jatcuwat julcaisut)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:159
 msgid "Abbreviated Title (Continuing Resources)"
-msgstr "Lyhennetty nimeke (Jatkuvat julkaisut)"
+msgstr "Lyhennetty nimeke (Jatcuwat julcaisut)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:160
 msgid "Expanded Title"
@@ -4674,7 +4674,7 @@ msgstr "Form, Genre or Physical Characteristics Heading"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:175
 msgid "Uncontrolled Subject Terms"
-msgstr "Kontrolloimattomat asiasanat"
+msgstr "Controlloimattomat asiasanat"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:176
 msgid "Subject Category (Provisional)"
@@ -4698,7 +4698,7 @@ msgstr "Place and Date of Provenance"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:182
 msgid "Technical Details Access (Electronic Resources) [Obsolete]"
-msgstr "Pääsyn tekniset vaatimukset (elektroniset aineistot) [Poistettu]"
+msgstr "Pääsyn tekniset waatimuxet (elektroniset aineistot) [Poistettu]"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:183
 msgid "Occupation"
@@ -4706,7 +4706,7 @@ msgstr "Ammatti"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:184
 msgid "Function"
-msgstr "Tehtävä"
+msgstr "Tehtäwä"
 
 #: installer/data/mysql/en/marcflavour/unimarc/mandatory/unimarc_framework_DEFAULT.yml:marc_tag_structure:11:row:186
 msgid "Time Period Code"
@@ -4838,20 +4838,18 @@ msgstr "Location and item information (Koha)"
 
 #: installer/data/mysql/en/marcflavour/unimarc/optional/unimarc_sample_fastadd_framework.yml:biblio_framework:1:row:1
 msgid "Fast Add Framework"
-msgstr "Pikakuvailun pohja"
+msgstr "Picacuwailun pohja"
 
 #: installer/data/mysql/en/marcflavour/unimarc/optional/unimarc_sample_fastadd_framework.yml:description:1
 msgid ""
 "'FA', a 'Fast Add' minimal UNIMARC framework suitable for ILL or on-the-fly "
 "cataloguing."
 msgstr ""
-"'FA', 'Pikakuvailu', minikuvailupohja MARC21-kuvailuun esim. kaukolainojen "
-"kuvailua tai \"lennossa\" kuvailua varten."
+"'FA', 'Picacuwailu', minicuwailupohja MARC21-cuwailuun esim. caucolainojen "
+"cuwailua tai \"lennossa\" cuwailua warten."
 
-#, fuzzy
 #~ msgid "Current Location"
 #~ msgstr "Nykyinen sijainti"
 
-#, fuzzy
 #~ msgid "Permanent Location"
-#~ msgstr "Pysyvä hyllypaikka"
+#~ msgstr "Pysywä hyllypaicka"

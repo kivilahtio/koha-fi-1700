@@ -15,9 +15,26 @@ import polib
 from curated import CURATED, FLAGS_DROP
 from archaic import transform_text, period_pass
 
-NAMES = ['opac-bootstrap', 'messages', 'messages-js']
-COMPANIONS = ['pref', 'staff-prog', 'installer', 'installer-MARC21',
-              'installer-UNIMARC', 'marc-MARC21', 'marc-UNIMARC']
+NAMES = ['opac-bootstrap', 'messages', 'messages-js', 'staff-prog', 'pref',
+         'marc-MARC21', 'marc-UNIMARC', 'installer', 'installer-MARC21',
+         'installer-UNIMARC']
+
+SPEC_RE = re.compile(r'%(\d+\$)?[sdf]')
+
+def fix_format_specs(e):
+    """Upstream fuzzy drafts sometimes carry spurious trailing printf specs
+    that msgfmt rejects once un-fuzzied. Drop extras beyond the msgid count."""
+    if e.msgstr_plural or not e.msgstr:
+        return
+    n_mid = len(SPEC_RE.findall(e.msgid))
+    n_str = len(SPEC_RE.findall(e.msgstr))
+    for _ in range(n_str - n_mid):
+        new = re.sub(r'^\s*%(\d+\$)?[sdf]\s*', '', e.msgstr, count=1)
+        if new == e.msgstr:
+            new = re.sub(r'\s*%(\d+\$)?[sdf][ .]*\s*$', '', e.msgstr, count=1)
+        if new == e.msgstr:
+            break
+        e.msgstr = new
 
 def placeholders(s):
     return sorted(re.findall(r'%\d+\$?[sd]|%s|%\.1f|\[%[^]]*%\]|<[a-zA-Z/][^>]*>|\{\w+\}|_\w+_', s))
@@ -42,6 +59,8 @@ def main(wd):
             strs = vals(e)
             if not any(strs):
                 continue  # untranslated -> falls back to English
+            if not e.msgstr_plural and e.msgstr == e.msgid:
+                continue  # English kept verbatim by upstream: leave as-is
             curated = CURATED.get(e.msgid)
             if curated is not None:
                 finals = [curated] * len(strs)
@@ -54,6 +73,7 @@ def main(wd):
                 e.msgstr_plural = {i: f for i, f in zip(sorted(e.msgstr_plural), finals)}
             else:
                 e.msgstr = finals[0]
+            fix_format_specs(e)
         out_fn = f'out/fi-17-{name}.po'
         p.metadata['Language'] = 'fi-17'
         p.save(out_fn)
@@ -66,16 +86,6 @@ def main(wd):
                     bad += 1
         total_bad += bad
         print(f"{name}: {changed} rendered, {len(src)} entries, mismatches {bad}")
-
-    # companion PO files (pref, staff-prog, installer*, marc*) are verbatim
-    # upstream fi-FI copies; koha-translate requires their existence.
-    for name in COMPANIONS:
-        src_fn = f'orig/fi-FI-{name}.po'
-        dst_fn = f'out/fi-17-{name}.po'
-        src = polib.pofile(src_fn)
-        src.metadata['Language'] = 'fi-17'
-        src.save(dst_fn)
-        print(f"{dst_fn}: companion copy")
 
     print("TOTAL mismatches:", total_bad)
     return total_bad

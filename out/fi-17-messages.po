@@ -170,7 +170,7 @@ msgstr "dulzian"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:77
 msgid "dvojnice"
-msgstr "dwojnice"
+msgstr "dvojnice"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:78
 msgid "english horn"
@@ -254,7 +254,7 @@ msgstr "saxofoni"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:98
 msgid "shakuhachi"
-msgstr "shacuhachi"
+msgstr "shakuhachi"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:99
 msgid "zurna"
@@ -275,7 +275,7 @@ msgstr "puupuhallin - määrittelemätön"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:103
 msgid "vox humana"
-msgstr "wox humana"
+msgstr "vox humana"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:104
 msgid "woodwind - other"
@@ -547,11 +547,11 @@ msgstr "kithara"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:187
 msgid "kora"
-msgstr "cora"
+msgstr "kora"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:188
 msgid "koto"
-msgstr "coto"
+msgstr "koto"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:189
 msgid "lute (family)"
@@ -611,7 +611,7 @@ msgstr "ud"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:203
 msgid "ukulele"
-msgstr "uculele"
+msgstr "ukulele"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:204
 msgid "strings, plucked - unspecified"
@@ -960,7 +960,7 @@ msgstr "wibrafoni"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:300
 msgid "vibra-slap"
-msgstr "wibra-slap"
+msgstr "vibra-slap"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:301
 msgid "whip"
@@ -1072,7 +1072,7 @@ msgstr "soittorasia"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:339
 msgid "chekker"
-msgstr "checker"
+msgstr "chekker"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:340
 msgid "musical clock"
@@ -3430,7 +3430,7 @@ msgstr "Bhutan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:6
 msgid "Bolivia"
-msgstr "Boliwia"
+msgstr "Bolivia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:6
 msgid "Bosnia Herz."
@@ -3466,7 +3466,7 @@ msgstr "Cambodža"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:7
 msgid "Cameroon"
-msgstr "Camerun"
+msgstr "Kamerun"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:7
 msgid "Canada"
@@ -3494,11 +3494,11 @@ msgstr "Kiina"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:8
 msgid "Colombia"
-msgstr "Columbia"
+msgstr "Kolumbia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:8
 msgid "Comoros"
-msgstr "Comorit"
+msgstr "Komorit"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:8
 msgid "Congo"
@@ -3514,7 +3514,7 @@ msgstr "Kroatia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:9
 msgid "Cuba"
-msgstr "Cuuba"
+msgstr "Kuuba"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:9
 msgid "Cyprus"
@@ -3554,7 +3554,7 @@ msgstr "Egypti"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:10
 msgid "El Salvador"
-msgstr "El Salwador"
+msgstr "El Salvador"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:10
 msgid "Equator. Guinea"
@@ -3690,7 +3690,7 @@ msgstr "Jordania"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:15
 msgid "Kazakhstan"
-msgstr "Cazaxtan"
+msgstr "Kazakstan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:15
 msgid "Kenya"
@@ -3702,19 +3702,19 @@ msgstr "Kiribati"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:15
 msgid "Korea North"
-msgstr "Pohjois-Corea"
+msgstr "Pohjois-Korea"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:15
 msgid "Korea South"
-msgstr "Etelä-Corea"
+msgstr "Etelä-Korea"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:15
 msgid "Kosovo"
-msgstr "Cosowo"
+msgstr "Kosovo"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:15
 msgid "Kuwait"
-msgstr "Cuwait"
+msgstr "Kuwait"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:16
 msgid "Kyrgyzstan"
@@ -3726,7 +3726,7 @@ msgstr "Laos"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:16
 msgid "Latvia"
-msgstr "Latwia"
+msgstr "Latvia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:16
 msgid "Lebanon"
@@ -3806,7 +3806,7 @@ msgstr "Mikronesia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:19
 msgid "Moldova"
-msgstr "Moldowa"
+msgstr "Moldova"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:19
 msgid "Monaco"
@@ -3974,11 +3974,11 @@ msgstr "Singapore"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:24
 msgid "Slovakia"
-msgstr "Slowakia"
+msgstr "Slovakia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:24
 msgid "Slovenia"
-msgstr "Slowenia"
+msgstr "Slovenia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:25
 msgid "Solomon Islands"
@@ -3998,7 +3998,7 @@ msgstr "Espanja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:25
 msgid "Sri Lanka"
-msgstr "Sri Lanca"
+msgstr "Sri Lanka"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:25
 msgid "Sudan"
@@ -4066,7 +4066,7 @@ msgstr "Turkmenistan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:28
 msgid "Tuvalu"
-msgstr "Tuwalu"
+msgstr "Tuvalu"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:28
 msgid "UAE"
@@ -4098,7 +4098,7 @@ msgstr "Uzbekistan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:29
 msgid "Vanuatu"
-msgstr "Wanuatu"
+msgstr "Vanuatu"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:29
 msgid "Vatican City"
@@ -4106,11 +4106,11 @@ msgstr "Waticaaniwaltio"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:29
 msgid "Venezuela"
-msgstr "Wenezuela"
+msgstr "Venezuela"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:29
 msgid "Vietnam"
-msgstr "Wietnam"
+msgstr "Vietnam"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:29
 msgid "Yemen"

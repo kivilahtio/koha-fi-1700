@@ -35,6 +35,7 @@ _PROTECT = re.compile(
     | \b[A-Z]{2,}\b               # ALL-CAPS identifiers (_MAX_, ILS, DI)
     | \.[a-zA-Z0-9]{1,5}\b        # file extensions .csv .tsv .ods
     | \{\w+\}                     # {named} placeholders
+    | \b\w*_\w*\b                 # snake_case identifiers (pref names, fields)
     """,
     re.VERBOSE,
 )
@@ -46,6 +47,10 @@ _BRANDS = {
     "Koha", "Facebook", "Twitter", "Instagram", "Bibliocommons",
     "Shibboleth", "Nuvo", "Elasticsearch", "Zebra", "Memcached", "MariaDB",
     "Plack", "Apache", "Linux", "Debian",
+    # country names with k/v - proper nouns, keep modern spelling
+    "Kuwait", "Kenia", "Kolumbia", "Komorit", "Kroatia", "Kuuba",
+    "Kazakstan", "Kirgisia", "Korea", "Kosovo", "Kambodza", "Kamerun",
+    "Vietnam", "Vanuatu", "Wales", "Exlibris",
 }
 
 # Transformable token: Finnish letters, optional internal hyphen.
