@@ -37,9 +37,11 @@ strings:
 
 - `k` → `c` before back vowels (a, o, u) and `ck` for geminate `kk` after
   back vowels: kansa→*cansa*, kokous→*cocouxi*, rikkaat→*riccat*. (1642
-  Bible norm. In UI text use selectively — `cocouxi` delights, `caxi`
-  everywhere gets noisy.)
-- `ts` → `tz` (or `dz`): itse→*itze*, pitsi→*pitzi*. Optional; rare.
+  Bible norm; the question suffix -ko→-co is attested in the Bible:
+  *pelco*, *epäusco*.)
+- `ts` → `tz`: **do not use** — the 1642 Bible contains no tz forms (it
+  wrote dz in some editions, but our corpus shows plain ts). Verified
+  against the Raamattu 1642 corpus 2026-12-17.
 - Long vowels in unstressed syllables may double: viisaat→*wijsat*, poikaa→
   *poica*, menee→*mene*. Optional flavour, never in comprehension-critical
   strings.

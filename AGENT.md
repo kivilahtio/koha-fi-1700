@@ -75,6 +75,18 @@ You are continuing the translation of Koha's OPAC into 17th-century Finnish
 - **Coverage caveat**: the online VKS publishes only a–pööveli; words
   starting with r/s/t/u/v/y/ä/ö are pending publication. The
   `hakusanat-prefix` endpoint errors for those — use the index walker.
+- **Raamattu 1642** (`corpus/raamattu1642/`, public domain; OCR via
+  Projekt Runeberg / National Library of Finland) — period running text,
+  attestation source for the letters VKS does not yet cover.
+- **`pipeline/vks_articles.py`** — resumable wholesale crawl of all 36,408
+  VKS main articles building `lexicon/vks-articles.jsonl` (citation quotes
+  = inflected-form evidence). Run under nohup; ~12 h; safe to stop/resume.
+- **`pipeline/spellcheck.py`** — informational QA: checks every rendered
+  token against the three attestation sources, classifying
+  attested / accepted-modern / unattested. Run after every render and
+  review `lexicon/spellcheck-unattested.txt` — new *unexplained* forms
+  there usually mean either a rule regression or a genuinely invented
+  spelling.
 - When adding new vocabulary, look it up in VKS first; only hand-craft
   when there is no headword (modern coinages) — and say so in the report.
 - The teaching-text corpus (Vvks, CC BY-ND-NC) is mirrored in the local
