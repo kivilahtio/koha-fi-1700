@@ -36,11 +36,27 @@ and the README in `misc/translator/po/fi-17/`. No Koha core changes.
    Then flush the cache: `printf 'flush_all\r\n' | nc 127.0.0.1 11211`
    and restart Plack: `koha-plack --restart <instance>`.
 
-4. Optional Fraktur (opt-in per instance, no code coupling) — set the
-   `OPACUserCSS` system preference to:
+4. Optional Fraktur (opt-in per interface, no code coupling) — `QTFraktur.otf`
+   (SIL OFL, Peter Wiegel) ships in BOTH `opac-tmpl/bootstrap/css/fonts/`
+   (OPAC) and `intranet-tmpl/prog/css/fonts/` (staff client).
+
+   OPAC — set the `OPACUserCSS` system preference to:
 
        @font-face { font-family: "QTFraktur";
          src: url("/opac-tmpl/bootstrap/css/fonts/QTFraktur.otf") format("opentype");
+         font-display: swap; }
+       body { font-family: "QTFraktur", serif !important; }
+       a, span, legend, label, select, input, textarea, button, .btn,
+       .form-control, .form-select, .dropdown-item, .nav-link, .page-link,
+       table, th, td, li, p, small, strong, em, b, i, h1, h2, h3, h4, h5, h6,
+       .badge, .alert, .card, .modal-title, .navbar-brand {
+         font-family: "QTFraktur", serif; }
+
+   Staff client — set the `IntranetUserCSS` system preference to the same
+   CSS with the intranet font URL:
+
+       @font-face { font-family: "QTFraktur";
+         src: url("/intranet-tmpl/prog/css/fonts/QTFraktur.otf") format("opentype");
          font-display: swap; }
        body { font-family: "QTFraktur", serif !important; }
        a, span, legend, label, select, input, textarea, button, .btn,
