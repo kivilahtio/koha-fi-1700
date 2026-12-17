@@ -140,7 +140,13 @@ def transform_text(text: str) -> str:
     return _rewrite(text, transform_token)
 
 def _period_token(word: str) -> str:
-    """1642-norm deep features only: kk->ck, k->c before back vowels, ts->tz."""
+    """1642-norm deep features only: kk->ck, k->c before back vowels.
+
+    Note: ts->tz was deliberately NOT included - the 1642 Bible itself does
+    not use tz (Vvks/Kollanius spellings like 'itze' are a different, mostly
+    Agricola-era tradition), and the Raamattu 1642 corpus contains no tz
+    forms. Verified against the Bible corpus 2026-12-17.
+    """
     # hyphenated compounds: protect brand/tech segments, transform the rest
     if "-" in word[1:-1] and word.count("-") and not word.endswith("-"):
         segs = word.split("-")
@@ -157,8 +163,6 @@ def _period_token(word: str) -> str:
         if rest is not None and (rest == "" or (rest.isalpha() and rest.islower())):
             return word
     out = word
-    # ts -> tz
-    out = re.sub(r"[Tt]s", lambda m: ("TZ" if m.group(0)[0].isupper() else "tz"), out)
     # geminate kk -> ck (must precede the single-k rule)
     out = re.sub(r"[Kk]k", lambda m: ("CK" if m.group(0)[0].isupper() else "ck"), out)
     # single k -> c before back vowels, but never the k of a just-made "ck"
