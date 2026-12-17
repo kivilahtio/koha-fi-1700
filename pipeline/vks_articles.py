@@ -15,6 +15,7 @@ Data: Vanhan kirjasuomen sanakirja (Kotus), CC BY 4.0 - attribution required.
 """
 import json
 import sys
+import urllib.parse
 import time
 from pathlib import Path
 
@@ -39,7 +40,7 @@ def main(workdir='.'):
                 continue
             try:
                 art = get(BASE + "?p=article&vks_id=" + rec['vks_id'] +
-                          "&word=" + rec['hakusana'])
+                          "&word=" + urllib.parse.quote(rec['hakusana']))
                 s = summarize(clean_article(art))
             except Exception as e:
                 print(f"! {rec['hakusana']}: {e}", flush=True)
