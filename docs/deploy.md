@@ -36,37 +36,59 @@ and the README in `misc/translator/po/fi-17/`. No Koha core changes.
    Then flush the cache: `printf 'flush_all\r\n' | nc 127.0.0.1 11211`
    and restart Plack: `koha-plack --restart <instance>`.
 
-4. Optional Fraktur (opt-in per interface, no code coupling) — `QTFraktur.otf`
-   (SIL OFL, Peter Wiegel) ships in BOTH `opac-tmpl/bootstrap/css/fonts/`
-   (OPAC) and `intranet-tmpl/prog/css/fonts/` (staff client).
+4. Optional Fraktur (follows the language automatically, no code coupling).
+   Koha sets `<html lang="fi-17">` on every page when wanha suomi is
+   active, so the styling is scoped with `html[lang="fi-17"]` and switches
+   on/off with the language choice. `QTFraktur.otf` (SIL OFL, Peter
+   Wiegel), `Fruktur.ttf` (SIL OFL, Fruktur Project) and
+   `UnifrakturMaguntia.ttf` (SIL OFL, Unifraktur Project) ship in BOTH
+   `opac-tmpl/bootstrap/css/fonts/` (OPAC) and
+   `intranet-tmpl/prog/css/fonts/` (staff client).
 
-   OPAC — set the `OPACUserCSS` system preference to:
+   OPAC — set the `OPACUserCSS` system preference to (staff: the same with
+   `/intranet-tmpl/prog/css/fonts/` URLs in `IntranetUserCSS`):
 
        @font-face { font-family: "QTFraktur";
          src: url("/opac-tmpl/bootstrap/css/fonts/QTFraktur.otf") format("opentype");
          font-display: swap; }
-       body { font-family: "QTFraktur", serif !important; }
-       a, span, legend, label, select, input, textarea, button, .btn,
-       .form-control, .form-select, .dropdown-item, .nav-link, .page-link,
-       table, th, td, li, p, small, strong, em, b, i, h1, h2, h3, h4, h5, h6,
-       .badge, .alert, .card, .modal-title, .navbar-brand {
-         font-family: "QTFraktur", serif; }
-
-   Staff client — set the `IntranetUserCSS` system preference to the same
-   CSS with the intranet font URL:
-
-       @font-face { font-family: "QTFraktur";
-         src: url("/intranet-tmpl/prog/css/fonts/QTFraktur.otf") format("opentype");
+       @font-face { font-family: "Fruktur";
+         src: url("/opac-tmpl/bootstrap/css/fonts/Fruktur.ttf") format("truetype");
          font-display: swap; }
-       body { font-family: "QTFraktur", serif !important; }
-       a, span, legend, label, select, input, textarea, button, .btn,
-       .form-control, .form-select, .dropdown-item, .nav-link, .page-link,
-       table, th, td, li, p, small, strong, em, b, i, h1, h2, h3, h4, h5, h6,
-       .badge, .alert, .card, .modal-title, .navbar-brand {
-         font-family: "QTFraktur", serif; }
+       @font-face { font-family: "UnifrakturMaguntia";
+         src: url("/opac-tmpl/bootstrap/css/fonts/UnifrakturMaguntia.ttf") format("truetype");
+         font-display: swap; }
+
+       /* Fraktur variant: change the font name to switch.               */
+       :root { --fraktur-font: "QTFraktur"; }
+       /* alternatives: "Fruktur", "UnifrakturMaguntia"                  */
+
+       html[lang="fi-17"] body { font-family: var(--fraktur-font), serif !important; }
+       html[lang="fi-17"] a, html[lang="fi-17"] span,
+       html[lang="fi-17"] legend, html[lang="fi-17"] label,
+       html[lang="fi-17"] select, html[lang="fi-17"] input,
+       html[lang="fi-17"] textarea, html[lang="fi-17"] button,
+       html[lang="fi-17"] .btn, html[lang="fi-17"] .form-control,
+       html[lang="fi-17"] .form-select, html[lang="fi-17"] .dropdown-item,
+       html[lang="fi-17"] .nav-link, html[lang="fi-17"] .page-link,
+       html[lang="fi-17"] table, html[lang="fi-17"] th,
+       html[lang="fi-17"] td, html[lang="fi-17"] li, html[lang="fi-17"] p,
+       html[lang="fi-17"] small, html[lang="fi-17"] strong,
+       html[lang="fi-17"] em, html[lang="fi-17"] b, html[lang="fi-17"] i,
+       html[lang="fi-17"] h1, html[lang="fi-17"] h2, html[lang="fi-17"] h3,
+       html[lang="fi-17"] h4, html[lang="fi-17"] h5, html[lang="fi-17"] h6,
+       html[lang="fi-17"] .badge, html[lang="fi-17"] .alert,
+       html[lang="fi-17"] .card, html[lang="fi-17"] .modal-title,
+       html[lang="fi-17"] .navbar-brand {
+         font-family: var(--fraktur-font), serif; }
+
+       /* QTFraktur draws small; scale wanha-suomi text up if wanted:    */
+       /* html[lang="fi-17"] body { font-size: 1.1em; }                  */
 
    (Icon fonts such as Font Awesome keep their own family — class selectors
-   outrank these element selectors.)
+   outrank these element selectors. NOTE: the classic "Fraktur"
+   Plain/Regular/Medium files circulating via font-aggregator sites carry
+   no licence and must not be committed or redistributed — local trial
+   only. Deployed variants are SIL OFL.)
 
 ## What stays modern
 
