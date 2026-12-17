@@ -26,7 +26,10 @@ You are continuing the translation of Koha's OPAC into 17th-century Finnish
 
     cd koha-fi-1700
     venv/bin/python pipeline/render.py .    # orig/ → out/  (exits 1 on mismatches)
-    venv/bin/python pipeline/qa.py .        # must report QA PROBLEMS: 0
+    venv/bin/python pipeline/qa.py .        # must report QA PROBLEMS: 1 = only
+                                            # the two accepted Item %s fixes
+    venv/bin/python pipeline/spellcheck.py .  # informational: must report
+                                              # "unattested: 0" after review
 
 - The two reported `Item %s` / `Item %s %s` mismatches are **intentional**
   placeholder restorations (upstream drafts dropped them); accepted.

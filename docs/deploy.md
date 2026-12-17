@@ -59,6 +59,20 @@ and the README in `misc/translator/po/fi-17/`. No Koha core changes.
 - DB content: record metadata, item type descriptions, notices.
 - A few untagged template strings.
 
+## Staff client
+
+All ten PO files (including `staff-prog`, `pref`, `marc-*`, `installer-*`)
+are rendered through the pipeline, so the staff interface can be enabled
+too. Per instance:
+
+    koha-mysql <instance> -e "UPDATE systempreferences
+      SET value='en,fi-FI,fi-17,sv-SE' WHERE variable='StaffInterfaceLanguages';"
+
+Staff-side strings are served from the same `fi_17` catalog and
+`intranet-tmpl/prog/fi-17/` templates installed by the same
+`koha-translate --install fi-17` step. Recommended default remains modern
+fi-FI for staff; fi-17 is opt-in per user (language menu).
+
 ## Rollback
 
     koha-translate --remove fi-17
